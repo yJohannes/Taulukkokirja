@@ -306,7 +306,7 @@ export class FileExplorer {
         this.searchResults.replaceChildren();
 
         if (matches.length === 0) {
-            this.searchResults.innerHTML = '<pre class="ps-2">Ei tuloksia</pre>'
+            this.searchResults.innerHTML = '<p class="ps-2">Ei tuloksia</p>'
             return;
         }
 

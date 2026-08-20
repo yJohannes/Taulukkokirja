@@ -14,7 +14,7 @@ function createTabsFromList(pathsList, container, deleteTargetListName=null) {
 
     if (pathsList.length === 0) {
         container.innerHTML = `
-            <pre>Ei sisältöä</pre>
+            Ei sisältöä
         `
     }
 
@@ -58,7 +58,7 @@ export function updateBookmarks() {
 
     const bookmarks = StorageHelper.getFromStorageList('bookmarks');
     const recents = StorageHelper.getFromStorageList('recently-viewed');
-    
+
     createTabsFromList(bookmarks, bookmarksContainer, 'bookmarks');
     createTabsFromList(recents, recentsContainer);
 }
@@ -79,7 +79,7 @@ export function addBookmarkToHeader(header, path, { justify = 'space-between', a
 export function createBookmarkButton(path) {
     const button = document.createElement('button');
     button.classList.add('btn', 'icon-button', 'rounded-circle', 'ripple', 'ripple-dark', 'ripple-centered', 'hover-glow');
-    
+
     const headerWrapper = document.createElement('h1');
     headerWrapper.classList.add('p-0', 'm-0');
     headerWrapper.style.color = 'inherit';
@@ -91,7 +91,7 @@ export function createBookmarkButton(path) {
         if (icon.classList.toggle('bi-bookmark')) {
             StorageHelper.removeFromStorageList('bookmarks', path)
         }
-        
+
         if (icon.classList.toggle('bi-bookmark-fill')) {
             StorageHelper.addToStorageList('bookmarks', path, true)
         }
@@ -100,7 +100,7 @@ export function createBookmarkButton(path) {
     });
 
     const bookmarks = StorageHelper.getFromStorageList('bookmarks');
-    
+
     if (bookmarks.includes(path)) {
         icon.classList.add('bi', 'bi-bookmark-fill');
     } else {

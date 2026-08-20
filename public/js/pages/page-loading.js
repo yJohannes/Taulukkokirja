@@ -43,7 +43,7 @@ async function fetchPageStructure() {
         console.error('Failed to fetch the page structure, using fallback.');
         return defaultStructure;
     }
-    
+
     const structure = await response.json();
     console.log(structure)
     return structure;
@@ -51,10 +51,10 @@ async function fetchPageStructure() {
 
 function extractPageStructurePaths(obj, basePath = '') {
     const paths = [];
-    
+
     for (const [key, value] of Object.entries(obj)) {
         const currentPath = basePath ? `${basePath}/${key}` : key;
-        
+
         if (value === null) {
             // It's a file
             paths.push(currentPath);
@@ -63,7 +63,7 @@ function extractPageStructurePaths(obj, basePath = '') {
             paths.push(...extractPageStructurePaths(value, currentPath));
         }
     }
-    
+
     return paths;
 }
 
@@ -87,12 +87,12 @@ async function loadPageToElement(path, element, bookMarkable=true) {
             <div class="error">
                 <h1>Page Load Failed</h1>
                 <hr>
-                <pre>${error.message || 'Unknown error occurred.'}</pre>
+                <p>${error.message || 'Unknown error occurred.'}</p>
             </div>
         `;
         return;
     }
-    
+
     document.title = Pages.formatting.formatPathToTitle(path);
 
     if (bookMarkable) {
@@ -111,7 +111,7 @@ async function loadPageToElement(path, element, bookMarkable=true) {
 /**
  * Execute any inline scripts within injected HTML.
  * Scripts will get the class 'injected'.
- * @param {HTMLElement} container 
+ * @param {HTMLElement} container
  */
 function injectPageScripts(container) {
     clearInjectedScripts()
@@ -139,7 +139,7 @@ function clearInjectedScripts() {
 function updateHistory(path) {
     const recents = StorageHelper.getFromStorageList('recently-viewed');
     let idx = recents.indexOf(path);
-    
+
     // If the path already exists, remove it
     if (idx !== -1)
         recents.splice(idx, 1);
