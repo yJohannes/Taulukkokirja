@@ -8,12 +8,12 @@ export const SplitGrid = {
 
 function init() {
     SplitGrid.ref = document.getElementById('content-grid');
-    
+
     const data = JSON.parse(localStorage.getItem('grid-data'));
     if (data) {
         SplitGrid.ref.style.gridTemplateColumns = data.columns;
         SplitGrid.ref.style.gridTemplateRows = data.rows;
-    }    
+    }
 
     Split({
         columnGutters: [{
@@ -44,7 +44,7 @@ function init() {
         },
 
         rowMinSizes: {
-            2: 0, // Editor 
+            2: 0, // Editor
         },
 
         // hard-hide provides an optimization during resizing.
@@ -68,6 +68,7 @@ function init() {
             saveGridState();
         }
     });
+
 }
 
 function saveGridState() {

@@ -27,7 +27,7 @@ export class GridManager {
     setRow(i, isVisible) {
         const rowChildren = GridManager.getDirectionChildren(this.gridElement, i, 'row');
         const rows = GridManager.extractTemplateSizes(this.gridElement, 'row');
-        
+
         // Build the new sizes on newRows
         const newRows = [...rows];
         if (!isVisible) {
@@ -46,7 +46,7 @@ export class GridManager {
                 child.classList.remove('d-none');
             }
         }
-        
+
         this.gridElement.style.gridTemplateRows = newRows.join(' ');
         this.saveData();
     }
@@ -54,7 +54,7 @@ export class GridManager {
     setCol(i, isVisible) {
         const colChildren = GridManager.getDirectionChildren(this.gridElement, i, 'col');
         const cols = GridManager.extractTemplateSizes(this.gridElement, 'col');
-        
+
         // Build the new sizes on newcols
         const newCols = [...cols];
         if (!isVisible) {
@@ -73,7 +73,7 @@ export class GridManager {
                 child.classList.remove('d-none');
             }
         }
-        
+
         this.gridElement.style.gridTemplateColumns = newCols.join(' ');
         this.saveData();
     }
@@ -85,7 +85,7 @@ export class GridManager {
     }
 
     /**
-     * 
+     *
      * @param {string} direction row/col
      * @returns {HTMLElement[]}
      */
@@ -108,7 +108,7 @@ export class GridManager {
     }
 
     /**
-     * 
+     *
      * @param {string} direction - row/col
      * @param {HTMLElement} grid
      */
