@@ -13,6 +13,17 @@ export default defineConfig({
   plugins: [taulukkokirja({ contentDir: path.resolve(import.meta.dirname, 'content') })],
   build: {
     target: 'es2023',
+    // MathJax and its font parts (formula editor only, loaded on first use) are large chunks.
+    chunkSizeWarningLimit: 1600,
+  },
+  optimizeDeps: {
+    // Not pre-bundled in dev: MathJax's font parts (loaded on demand from node_modules) must
+    // register on the same font class the renderer imports, not on a pre-bundled copy.
+    exclude: [
+      '@mathjax/src',
+      '@mathjax/mathjax-newcm-font',
+      '@mathjax/mathjax-mhchem-font-extension',
+    ],
   },
   server: {
     port: 5500,

@@ -1,6 +1,7 @@
 import { PAGE_CHANGE } from '../router.ts';
 import { currentPage } from '../lib/site.ts';
 import { getSettings, save, updateSettings } from '../lib/storage.ts';
+import { initResizer } from './resizer.ts';
 
 const MIN_WIDTH = 220;
 const MAX_WIDTH = 560;
@@ -57,37 +58,19 @@ function setAutoCollapse(on: boolean): void {
   if (on) syncTree(false);
 }
 
-function initResizer(): void {
+function initSidebarResizer(): void {
   const handle = document.querySelector<HTMLElement>('.sidebar-resizer');
   const sidebar = document.getElementById('sidebar');
   if (!handle || !sidebar) return;
-
-  const apply = (w: number) => {
-    const width = Math.round(Math.min(MAX_WIDTH, Math.max(MIN_WIDTH, w)));
-    root.style.setProperty('--sidebar-width', `${width}px`);
-    return width;
-  };
-
-  handle.addEventListener('pointerdown', (e) => {
-    e.preventDefault();
-    handle.setPointerCapture(e.pointerId);
-    handle.classList.add('dragging');
-    const left = sidebar.getBoundingClientRect().left;
-    const move = (ev: PointerEvent) => apply(ev.clientX - left);
-    const up = (ev: PointerEvent) => {
-      handle.classList.remove('dragging');
-      handle.removeEventListener('pointermove', move);
-      handle.removeEventListener('pointerup', up);
-      updateSettings({ sidebarWidth: apply(ev.clientX - left) });
-    };
-    handle.addEventListener('pointermove', move);
-    handle.addEventListener('pointerup', up);
-  });
-
-  handle.addEventListener('keydown', (e) => {
-    if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
-    const now = getSettings().sidebarWidth ?? sidebar.getBoundingClientRect().width;
-    updateSettings({ sidebarWidth: apply(now + (e.key === 'ArrowRight' ? 16 : -16)) });
+  initResizer({
+    handle,
+    property: '--sidebar-width',
+    min: MIN_WIDTH,
+    max: () => MAX_WIDTH,
+    widthAt: (x) => x - sidebar.getBoundingClientRect().left,
+    current: () => sidebar.getBoundingClientRect().width,
+    save: (sidebarWidth) => updateSettings({ sidebarWidth }),
+    direction: 1,
   });
 }
 
@@ -136,7 +119,7 @@ export function initSidebar(): void {
     setSidebarOpen(false);
   });
 
-  initResizer();
+  initSidebarResizer();
   initTreePersistence(tree);
   syncTree(true);
 }

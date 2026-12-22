@@ -112,7 +112,7 @@ ${this.blocks(page.blocks)}
     const notes = table.notes?.length
       ? `<ul class="table-notes">${table.notes.map((n) => `<li>${this.md.inline(n)}</li>`).join('')}</ul>`
       : '';
-    return `<div class="table-wrap"><table>${caption}${thead.length ? `<thead>${thead.join('')}</thead>` : ''}<tbody>${tbody.join('')}</tbody></table>${notes}</div>`;
+    return `<div class="table-block"><div class="table-wrap"><table>${caption}${thead.length ? `<thead>${thead.join('')}</thead>` : ''}<tbody>${tbody.join('')}</tbody></table>${notes}</div></div>`;
   }
 
   private equation(eq: Equation): string {
