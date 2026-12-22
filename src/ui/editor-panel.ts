@@ -1,4 +1,4 @@
-import { load, save, updateSettings } from '../lib/storage.ts';
+import { getSettings, load, save, updateSettings } from '../lib/storage.ts';
 import { onPanelOpen } from './panel.ts';
 import { initResizer } from './resizer.ts';
 
@@ -49,6 +49,8 @@ async function mount(container: HTMLElement): Promise<void> {
       // The site already has the KaTeX fonts (katex.min.css).
       loadFonts: false,
       onChange: (text) => save(STORAGE_KEY, text),
+      shortcuts: getSettings().editorShortcuts ?? true,
+      onShortcutsChange: (on) => updateSettings({ editorShortcuts: on }),
     });
   } catch (error) {
     container.textContent = 'Editorin lataaminen epäonnistui.';

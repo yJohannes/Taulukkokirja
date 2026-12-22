@@ -27,6 +27,7 @@ export interface MountOptions extends EditorOptions {
 export interface EditorHandle {
   getValue(): string;
   setValue(value: string): void;
+  setShortcuts(on: boolean): void;
   focus(): void;
   destroy(): void;
 }
@@ -37,6 +38,7 @@ export function mountEditor(host: HTMLElement, options: MountOptions = {}): Edit
   return {
     getValue: () => editor.getValue(),
     setValue: (value) => editor.setValue(value),
+    setShortcuts: (on) => editor.setShortcuts(on),
     focus: () => editor.focus(),
     destroy: () => editor.destroy(),
   };

@@ -3,6 +3,7 @@ import undoIcon from 'bootstrap-icons/icons/arrow-counterclockwise.svg?raw';
 import redoIcon from 'bootstrap-icons/icons/arrow-clockwise.svg?raw';
 import copyIcon from 'bootstrap-icons/icons/clipboard.svg?raw';
 import clearIcon from 'bootstrap-icons/icons/trash3.svg?raw';
+import shortcutsIcon from 'bootstrap-icons/icons/magic.svg?raw';
 import {
   caretOffset,
   chipLatex,
@@ -23,12 +24,28 @@ MathfieldElement.soundsDirectory = null;
 MathfieldElement.keypressSound = null;
 MathfieldElement.plonkSound = null;
 
+/**
+ * Styles inside each math field's shadow root, for what MathLive exposes no variable or part
+ * for: a taller caret (its default is 0.76em, shorter than the letters).
+ */
+const fieldStyles = new CSSStyleSheet();
+fieldStyles.replaceSync(`
+  .ML__caret::after, .ML__text-caret::after { height: 1.15em; bottom: -0.25em; }
+`);
+
+/** MathLive's built-in typing shortcuts (pi → π, sqrt → √ …), read from the first field. */
+let defaultShortcuts: MathfieldElement['inlineShortcuts'] | null = null;
+
 export interface EditorOptions {
   /** Text with `$…$` formulas. */
   value?: string;
   placeholder?: string;
   /** Called after every change with the new value. */
   onChange?: (value: string) => void;
+  /** Typing shortcuts in formulas (pi → π, sqrt → √ …). Default true. */
+  shortcuts?: boolean;
+  /** Called when the user switches the typing shortcuts on or off. */
+  onShortcutsChange?: (on: boolean) => void;
 }
 
 interface Snapshot {
@@ -62,10 +79,12 @@ export class FormulaEditor {
   private history: Snapshot[] = [];
   private historyIndex = -1;
   private historyTimer = 0;
+  private shortcuts: boolean;
   private readonly onSelectionChange = () => this.rememberRange();
 
   constructor(host: HTMLElement, options: EditorOptions = {}) {
     this.options = options;
+    this.shortcuts = options.shortcuts ?? true;
     this.element = document.createElement('div');
     this.element.className = 'fe';
 
@@ -95,6 +114,13 @@ export class FormulaEditor {
       iconButton(copyIcon, 'Kopioi kaikki tekstinä', 'copy'),
       iconButton(clearIcon, 'Tyhjennä', 'clear'),
     );
+    const shortcutsButton = iconButton(
+      shortcutsIcon,
+      'Pikakirjoitus kaavoissa (esim. pi → π, sqrt → √)',
+      'shortcuts',
+    );
+    shortcutsButton.setAttribute('aria-pressed', String(this.shortcuts));
+    actions.prepend(shortcutsButton);
 
     this.palette = document.createElement('div');
     this.palette.className = 'fe-palette';
@@ -138,6 +164,20 @@ export class FormulaEditor {
     this.content.replaceChildren(...nodesFor(parse(value)));
     ensureCaretStops(this.content);
     this.updateEmpty();
+  }
+
+  /** Switches the typing shortcuts in formulas on or off (also in the formula being edited). */
+  setShortcuts(on: boolean): void {
+    this.shortcuts = on;
+    this.element
+      .querySelector('[data-action="shortcuts"]')
+      ?.setAttribute('aria-pressed', String(on));
+    if (this.editing) this.applyShortcuts(this.editing.field);
+  }
+
+  private applyShortcuts(field: MathfieldElement): void {
+    defaultShortcuts ??= field.inlineShortcuts;
+    field.inlineShortcuts = this.shortcuts ? defaultShortcuts : {};
   }
 
   focus(): void {
@@ -211,7 +251,10 @@ export class FormulaEditor {
   private runAction(action: string, button: HTMLButtonElement): void {
     if (action === 'undo') this.step(-1);
     else if (action === 'redo') this.step(1);
-    else if (action === 'clear') {
+    else if (action === 'shortcuts') {
+      this.setShortcuts(!this.shortcuts);
+      this.options.onShortcutsChange?.(this.shortcuts);
+    } else if (action === 'clear') {
       this.flushHistory();
       this.setValue('');
       this.changed(true);
@@ -359,6 +402,10 @@ export class FormulaEditor {
     field.popoverPolicy = 'auto';
     field.menuItems = [];
     field.mathVirtualKeyboardPolicy = 'auto';
+    this.applyShortcuts(field);
+    if (field.shadowRoot) {
+      field.shadowRoot.adoptedStyleSheets = [...field.shadowRoot.adoptedStyleSheets, fieldStyles];
+    }
     field.value = value;
     this.editing = { chip, field };
 

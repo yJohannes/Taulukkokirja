@@ -33,6 +33,8 @@ export interface Settings {
   treeAutoCollapse?: boolean;
   /** Width of the side panel when it shows the formula editor. */
   editorWidth?: number;
+  /** Typing shortcuts in the formula editor (pi → π …). Default on. */
+  editorShortcuts?: boolean;
 }
 
 export const getSettings = () => load<Settings>('settings', {});

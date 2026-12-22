@@ -22,7 +22,7 @@
   font-family: var(--fe-font, inherit);
 
   /* MathLive's own colours (caret, selection, highlighted group). */
-  --caret-color: var(--_focus);
+  --caret-color: var(--_text);
   --selection-background-color: var(--_selection);
   --selection-color: var(--_text);
   --contains-highlight-background-color: var(--_hover);
@@ -119,6 +119,7 @@
   white-space: pre-wrap;
   overflow-wrap: anywhere;
   line-height: 1.7;
+  caret-color: var(--_text);
   outline: none;
   cursor: text;
   &:focus-within {
@@ -161,9 +162,15 @@
   font-size: 1em;
   outline: none;
   vertical-align: middle;
-  &::part(container),
+  /* MathLive gives the container a minimum height with the formula at its bottom, which leaves
+     more room above the formula than below it. */
+  &::part(container) {
+    min-height: 0;
+    padding: 0.1em 0;
+    align-items: center;
+  }
   &::part(content) {
-    padding: 0;
+    padding: 0 0.1em;
   }
   &::part(menu-toggle) {
     display: none;
@@ -177,6 +184,12 @@
       display: flex;
     }
   }
+}
+
+/* Pikakirjoitus toggle: pressed = on. */
+.fe-icon-button[aria-pressed='true'] {
+  color: var(--_accent);
+  background: var(--_hover);
 }
 
 .fe-hint {
