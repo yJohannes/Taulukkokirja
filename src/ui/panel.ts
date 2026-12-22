@@ -8,14 +8,9 @@ const MAX_RECENT = 20;
 const root = document.documentElement;
 const desktop = matchMedia('(width >= 900px)');
 
-const listeners = new Map<string, () => void>();
-
-/** Called the first time a panel view is opened (used to load the editor lazily). */
-export function onPanelOpen(view: string, fn: () => void): void {
-  listeners.set(view, fn);
-}
-
 export function setPanel(view: string | null): void {
+  // Ignore views that no longer exist (e.g. an old saved setting).
+  if (view && !document.querySelector(`.panel-view[data-view="${CSS.escape(view)}"]`)) view = null;
   if (view) root.dataset.panel = view;
   else delete root.dataset.panel;
   for (const section of document.querySelectorAll<HTMLElement>('.panel-view')) {
@@ -26,10 +21,6 @@ export function setPanel(view: string | null): void {
   }
   if (desktop.matches) updateSettings({ panel: view ?? undefined });
   else if (view) setSidebarOpen(false);
-  if (view) {
-    listeners.get(view)?.();
-    listeners.delete(view);
-  }
 }
 
 // --- Bookmarks and history ------------------------------------------------------------

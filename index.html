@@ -19,6 +19,9 @@
           document.documentElement.style.setProperty('--sidebar-width', s.sidebarWidth + 'px');
         if (s.panel && matchMedia('(width >= 900px)').matches)
           document.documentElement.dataset.panel = s.panel;
+        if (s.editorHeight)
+          document.documentElement.style.setProperty('--editor-height', s.editorHeight + 'px');
+        if (s.editorOpen) document.documentElement.classList.add('editor-open');
       } catch {}
     </script>
     <script type="module" src="/src/main.ts"></script>
@@ -54,7 +57,8 @@
           <button
             type="button"
             class="rail-button"
-            data-panel-toggle="editor"
+            id="editor-toggle"
+            aria-controls="editor-dock"
             aria-pressed="false"
             title="Kaavaeditori"
             aria-label="Kaavaeditori"
@@ -173,59 +177,78 @@
         tabindex="0"
       ></div>
 
-      <div class="content" id="content">
-        <main id="main" tabindex="-1"><!--ssr:main--></main>
-        <footer class="footer">
-          <div class="footer-col">
-            <p class="footer-title">Taulukkokirja</p>
-            <p>Kaavoja, taulukoita ja vakioita matematiikasta, fysiikasta ja kemiasta.</p>
-          </div>
-          <div class="footer-col">
-            <p class="footer-title">Linkit</p>
-            <ul>
-              <li><a href="/lahteet/">Lähteet</a></li>
-              <li><a href="/hyodyllisia-linkkeja/">Hyödyllisiä linkkejä</a></li>
-            </ul>
-          </div>
-          <div class="footer-col">
-            <p class="footer-title">Laskimet</p>
-            <ul>
-              <li>
-                <a href="https://www.wolframalpha.com" target="_blank" rel="noopener"
-                  >Wolfram Alpha</a
-                >
-              </li>
-              <li>
-                <a href="https://www.geogebra.org/calculator" target="_blank" rel="noopener"
-                  >GeoGebra</a
-                >
-              </li>
-              <li>
-                <a href="https://www.desmos.com/calculator" target="_blank" rel="noopener"
-                  >Desmos</a
-                >
-              </li>
-              <li>
-                <a href="https://www.desmos.com/3d" target="_blank" rel="noopener">Desmos 3D</a>
-              </li>
-            </ul>
-          </div>
-          <div class="footer-col">
-            <p class="footer-title">Lähdekoodi</p>
-            <ul>
-              <li>
-                <a
-                  href="https://github.com/yJohannes/Taulukkokirja"
-                  target="_blank"
-                  rel="noopener"
-                  class="with-icon"
-                  ><!--icon:github-->
-                  GitHub</a
-                >
-              </li>
-            </ul>
-          </div>
-        </footer>
+      <div class="content-area">
+        <div class="content" id="content">
+          <main id="main" tabindex="-1"><!--ssr:main--></main>
+          <footer class="footer">
+            <div class="footer-col">
+              <p class="footer-title">Taulukkokirja</p>
+              <p>Kaavoja, taulukoita ja vakioita matematiikasta, fysiikasta ja kemiasta.</p>
+            </div>
+            <div class="footer-col">
+              <p class="footer-title">Linkit</p>
+              <ul>
+                <li><a href="/lahteet/">Lähteet</a></li>
+                <li><a href="/hyodyllisia-linkkeja/">Hyödyllisiä linkkejä</a></li>
+              </ul>
+            </div>
+            <div class="footer-col">
+              <p class="footer-title">Laskimet</p>
+              <ul>
+                <li>
+                  <a href="https://www.wolframalpha.com" target="_blank" rel="noopener"
+                    >Wolfram Alpha</a
+                  >
+                </li>
+                <li>
+                  <a href="https://www.geogebra.org/calculator" target="_blank" rel="noopener"
+                    >GeoGebra</a
+                  >
+                </li>
+                <li>
+                  <a href="https://www.desmos.com/calculator" target="_blank" rel="noopener"
+                    >Desmos</a
+                  >
+                </li>
+                <li>
+                  <a href="https://www.desmos.com/3d" target="_blank" rel="noopener">Desmos 3D</a>
+                </li>
+              </ul>
+            </div>
+            <div class="footer-col">
+              <p class="footer-title">Lähdekoodi</p>
+              <ul>
+                <li>
+                  <a
+                    href="https://github.com/yJohannes/Taulukkokirja"
+                    target="_blank"
+                    rel="noopener"
+                    class="with-icon"
+                    ><!--icon:github-->
+                    GitHub</a
+                  >
+                </li>
+              </ul>
+            </div>
+          </footer>
+        </div>
+
+        <section class="editor-dock" id="editor-dock" aria-labelledby="editor-title">
+          <div
+            class="editor-resizer"
+            role="separator"
+            aria-orientation="horizontal"
+            aria-label="Muuta editorin korkeutta"
+            tabindex="0"
+          ></div>
+          <header class="editor-bar">
+            <h2 class="editor-title" id="editor-title">Kaavaeditori</h2>
+            <button type="button" class="icon-button" id="editor-close" aria-label="Sulje editori">
+              <!--icon:x-lg-->
+            </button>
+          </header>
+          <div class="editor-root" id="editor-root"></div>
+        </section>
       </div>
 
       <aside class="panel" id="panel" aria-label="Lisäpaneeli">
@@ -261,10 +284,6 @@
               <label><input type="radio" name="theme" value="dark" /> Tumma</label>
             </div>
           </div>
-        </section>
-        <section class="panel-view" data-view="editor" hidden>
-          <h2 class="panel-title">Kaavaeditori</h2>
-          <div id="editor-root"></div>
         </section>
         <button type="button" class="icon-button panel-close" aria-label="Sulje paneeli">
           <!--icon:x-lg-->

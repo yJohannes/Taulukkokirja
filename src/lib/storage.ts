@@ -29,6 +29,8 @@ export interface Settings {
   fontScale?: number;
   sidebarWidth?: number;
   panel?: string;
+  editorOpen?: boolean;
+  editorHeight?: number;
 }
 
 export const getSettings = () => load<Settings>('settings', {});
