@@ -29,7 +29,10 @@ MathfieldElement.plonkSound = null;
  * - a caret as tall as the letters (its default is 0.76em); the negative margin keeps it from
  *   making the line taller;
  * - the formula's height from its own struts, not from a line height (MathLive's 1.2 leaves
- *   more room above the formula than below).
+ *   more room above the formula than below);
+ * - a minimum height, so a short formula gets a comfortable box. MathLive's own stylesheet sets
+ *   `min-height: auto !important` here, which a ::part() rule from outside cannot beat. The
+ *   formula is centred in it (see the container part in editor.css).
  */
 const fieldStyles = new CSSStyleSheet();
 fieldStyles.replaceSync(`
@@ -37,6 +40,7 @@ fieldStyles.replaceSync(`
     height: 1.15em; margin-top: -1.15em; bottom: -0.25em;
   }
   .ML__content .ML__latex { line-height: 0; }
+  .ML__container { min-height: 2.4em !important; }
 `);
 
 /** MathLive's built-in typing shortcuts (pi → π, sqrt → √ …), read from the first field. */
