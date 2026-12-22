@@ -31,8 +31,6 @@ export interface Settings {
   panel?: string;
   /** Opening a folder in the page tree closes the other open folders beside it. */
   treeAutoCollapse?: boolean;
-  /** Width of the side panel when it shows the formula editor. */
-  editorWidth?: number;
 }
 
 export const getSettings = () => load<Settings>('settings', {});

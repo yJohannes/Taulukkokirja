@@ -42,8 +42,7 @@ build/                              build-time code (Node)
   vite-plugin.ts                    dev middleware, build output, preview server
 src/                                browser code: router, sidebar, panel, search, settings
   shared/                           code used by both build and browser (slugify, search options)
-  editor/                           formula editor: loads static/vendor/rich-text-editor, renders its formulas with MathJax
-static/                             copied to dist/ as is (favicon; vendor/: third-party editor files, see its README)
+static/                             copied to dist/ as is (favicon)
 scripts/convert-legacy.ts           one-time converter from the old HTML site; already run, do not re-run (it would overwrite manual fixes)
 legacy/                             the old site, kept for reference until the rewrite is finished
 ```
