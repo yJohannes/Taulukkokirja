@@ -25,12 +25,18 @@ MathfieldElement.keypressSound = null;
 MathfieldElement.plonkSound = null;
 
 /**
- * Styles inside each math field's shadow root, for what MathLive exposes no variable or part
- * for: a taller caret (its default is 0.76em, shorter than the letters).
+ * Styles inside each math field's shadow root, for what MathLive exposes no variable or part for:
+ * - a caret as tall as the letters (its default is 0.76em); the negative margin keeps it from
+ *   making the line taller;
+ * - the formula's height from its own struts, not from a line height (MathLive's 1.2 leaves
+ *   more room above the formula than below).
  */
 const fieldStyles = new CSSStyleSheet();
 fieldStyles.replaceSync(`
-  .ML__caret::after, .ML__text-caret::after { height: 1.15em; bottom: -0.25em; }
+  .ML__caret::after, .ML__text-caret::after {
+    height: 1.15em; margin-top: -1.15em; bottom: -0.25em;
+  }
+  .ML__content .ML__latex { line-height: 0; }
 `);
 
 /** MathLive's built-in typing shortcuts (pi → π, sqrt → √ …), read from the first field. */

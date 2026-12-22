@@ -38,19 +38,31 @@ function legacyNotes(): string {
   return out.replace(/\u00a0/g, ' ').trim();
 }
 
+let editor: import('../editor/index.ts').EditorHandle | null = null;
+
+const shortcutsOn = () => getSettings().editorShortcuts ?? true;
+
+/** Saves the typing-shortcuts choice and shows it in the settings panel and the editor. */
+function setShortcuts(on: boolean): void {
+  updateSettings({ editorShortcuts: on });
+  const input = document.getElementById('editor-shortcuts') as HTMLInputElement | null;
+  if (input) input.checked = on;
+  editor?.setShortcuts(on);
+}
+
 async function mount(container: HTMLElement): Promise<void> {
   container.setAttribute('aria-busy', 'true');
   try {
     const { mountEditor } = await import('../editor/index.ts');
     const value = load<string | null>(STORAGE_KEY, null) ?? legacyNotes();
-    mountEditor(container, {
+    editor = mountEditor(container, {
       value,
       placeholder: 'Kirjoita tekstiä ja kaavoja…',
       // The site already has the KaTeX fonts (katex.min.css).
       loadFonts: false,
       onChange: (text) => save(STORAGE_KEY, text),
-      shortcuts: getSettings().editorShortcuts ?? true,
-      onShortcutsChange: (on) => updateSettings({ editorShortcuts: on }),
+      shortcuts: shortcutsOn(),
+      onShortcutsChange: setShortcuts,
     });
   } catch (error) {
     container.textContent = 'Editorin lataaminen epäonnistui.';
@@ -62,6 +74,13 @@ async function mount(container: HTMLElement): Promise<void> {
 
 /** The formula editor in the side panel: loaded on first open, width adjustable. Call before initPanel. */
 export function initEditorPanel(): void {
+  // The same setting in the settings panel.
+  const input = document.getElementById('editor-shortcuts') as HTMLInputElement | null;
+  if (input) {
+    input.checked = shortcutsOn();
+    input.addEventListener('change', () => setShortcuts(input.checked));
+  }
+
   onPanelOpen('editor', () => {
     const container = document.getElementById('editor-root');
     if (container) void mount(container);
