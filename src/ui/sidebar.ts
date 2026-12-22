@@ -11,7 +11,12 @@ export function setSidebarOpen(open: boolean): void {
   document.getElementById('sidebar-toggle')?.setAttribute('aria-expanded', String(open));
 }
 
-/** Marks the current page in the tree and opens the folders above it. */
+const autoCollapse = () => getSettings().treeAutoCollapse === true;
+
+/**
+ * Marks the current page in the tree and opens the folders above it. With automatic closing
+ * on, every other folder is closed so only the path to the current page stays open.
+ */
 function syncTree(scroll: boolean): void {
   const tree = document.getElementById('tree')!;
   const slug = currentPage()?.slug ?? '';
@@ -26,10 +31,30 @@ function syncTree(scroll: boolean): void {
     }
   }
   if (!current) return;
+  const ancestors = new Set<HTMLDetailsElement>();
   for (let el = current.parentElement; el && el !== tree; el = el.parentElement) {
-    if (el instanceof HTMLDetailsElement) el.open = true;
+    if (el instanceof HTMLDetailsElement) ancestors.add(el);
+  }
+  for (const d of tree.querySelectorAll('details')) {
+    if (ancestors.has(d)) d.open = true;
+    else if (autoCollapse()) d.open = false;
   }
   if (scroll) current.scrollIntoView({ block: 'nearest' });
+}
+
+/** When a folder is about to open in auto mode, close the other open folders beside it. */
+function closeSiblingsOf(details: HTMLDetailsElement): void {
+  const list = details.parentElement?.parentElement; // <ul> containing this folder's <li>
+  if (!list) return;
+  for (const other of list.querySelectorAll('details[open]')) {
+    if (other !== details && !details.contains(other)) (other as HTMLDetailsElement).open = false;
+  }
+}
+
+function setAutoCollapse(on: boolean): void {
+  updateSettings({ treeAutoCollapse: on || undefined });
+  document.querySelector('[data-tree="auto"]')?.setAttribute('aria-pressed', String(on));
+  if (on) syncTree(false);
 }
 
 function initResizer(): void {
@@ -69,14 +94,38 @@ function initResizer(): void {
 export function initSidebar(): void {
   const tree = document.getElementById('tree')!;
 
-  document.querySelector('.tree-tools')?.addEventListener('click', (e) => {
-    const action = (e.target as Element).closest<HTMLElement>('[data-tree]')?.dataset.tree;
+  const runTool = (action: string | undefined) => {
     if (action === 'reveal') return syncTree(true);
+    if (action === 'auto') return setAutoCollapse(!autoCollapse());
     if (action === 'expand' || action === 'collapse') {
       for (const d of tree.querySelectorAll('details')) d.open = action === 'expand';
       if (action === 'collapse') syncTree(false);
     }
+  };
+  document.querySelector('.tree-tools')?.addEventListener('click', (e) => {
+    runTool((e.target as Element).closest<HTMLElement>('[data-tree]')?.dataset.tree);
   });
+  // Alt+1 / Alt+2 / Alt+3, as in the original site.
+  document.addEventListener('keydown', (e) => {
+    if (!e.altKey || e.ctrlKey || e.metaKey) return;
+    const action = { Digit1: 'expand', Digit2: 'collapse', Digit3: 'auto' }[e.code];
+    if (!action) return;
+    e.preventDefault();
+    runTool(action);
+  });
+
+  // A click on a folder's <summary> toggles it right after this handler; when it is about to
+  // open in auto mode, close its siblings first. (Keyboard Enter/Space also fires click.)
+  tree.addEventListener('click', (e) => {
+    const summary = (e.target as Element).closest('summary');
+    const details = summary?.parentElement;
+    if (details instanceof HTMLDetailsElement && !details.open && autoCollapse()) {
+      closeSiblingsOf(details);
+    }
+  });
+  document
+    .querySelector('[data-tree="auto"]')
+    ?.setAttribute('aria-pressed', String(autoCollapse()));
 
   document.getElementById('sidebar-toggle')?.addEventListener('click', () => {
     setSidebarOpen(!root.classList.contains('sidebar-open'));

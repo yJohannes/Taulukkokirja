@@ -2,7 +2,7 @@
 // block rendering instead of arriving after the script.
 import { initRouter } from './router.ts';
 import { initSearch } from './search/search.ts';
-import { initEditorDock } from './ui/editor-dock.ts';
+import { initTables } from './ui/tables.ts';
 import { initMath } from './ui/math.ts';
 import { initPanel } from './ui/panel.ts';
 import { initSettings } from './ui/settings.ts';
@@ -13,7 +13,7 @@ if (initRouter()) {
   initSettings();
   initSidebar();
   initPanel();
-  initEditorDock();
+  initTables();
   initMath();
   initSearch();
 }

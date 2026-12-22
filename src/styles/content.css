@@ -105,8 +105,9 @@
 
   /* --- Math ---------------------------------------------------------------------------- */
   .math {
+    /* Plain arrow: no copy/pointer cursor, also inside clickable table headers. */
+    cursor: default;
     border-radius: var(--radius-sm);
-    cursor: copy;
     transition: background var(--duration) var(--ease);
     &:hover {
       background: var(--math-hover);
@@ -134,7 +135,15 @@
   }
 
   /* --- Tables ------------------------------------------------------------------------- */
+  /*
+   * Sticky headers: a horizontally scrolling wrapper would capture position: sticky, so
+   * src/ui/tables.ts sorts tables into two cases. `.fits`: no own scrolling, the header sticks
+   * below the page title while the page scrolls. `.is-wide`: wider than the page, so the wrapper
+   * scrolls both ways (with a max height) and the header sticks inside it.
+   * Without JavaScript the wrapper just scrolls horizontally.
+   */
   .table-wrap {
+    --radius-inner: calc(var(--radius) - 1px);
     max-width: 100%;
     margin: 0 0 1.75rem;
     overflow-x: auto;
@@ -143,10 +152,23 @@
     background: var(--bg-raised);
     box-shadow: var(--shadow);
     width: fit-content;
+    &.fits {
+      overflow: visible;
+    }
+    &.is-wide {
+      --table-sticky-top: 0px;
+      scroll-margin-top: calc(var(--page-header-height, 0px) + 0.5rem);
+      overflow: auto;
+      /* Fits below the sticky page title, so its own sticky header can be seen. */
+      max-height: min(80dvh, calc(100dvh - var(--page-header-height, 0px) - 2rem));
+      overscroll-behavior: contain;
+    }
   }
 
   table {
-    border-collapse: collapse;
+    /* separate (not collapse): with collapsed borders, sticky header cells lose theirs. */
+    border-collapse: separate;
+    border-spacing: 0;
     font-variant-numeric: tabular-nums;
   }
 
@@ -165,24 +187,47 @@
     border-bottom: 1px solid var(--border);
   }
 
-  td + td,
-  th + th,
-  th + td,
-  td + th,
-  [rowspan] {
+  /* data-col is each cell's grid column, computed at build time (merged cells included). */
+  [data-col]:not([data-col='0']) {
     border-left: 1px solid var(--border);
   }
 
   thead th {
     position: sticky;
-    top: 0;
+    /* --page-header-height is set on #content by src/ui/tables.ts. */
+    top: var(--table-sticky-top, var(--page-header-height, 0px));
+    z-index: 2;
     background: var(--table-head-bg);
     color: var(--table-head-text);
     font-weight: 500;
     border-color: color-mix(in srgb, var(--table-head-text) 15%, transparent);
+    cursor: pointer;
+    user-select: none;
+    transition: background var(--duration) var(--ease);
+    &:hover {
+      background: color-mix(in srgb, var(--table-head-bg) 85%, var(--table-head-text));
+    }
+    &.is-selected {
+      background: color-mix(in srgb, var(--table-head-bg) 70%, var(--table-head-text));
+      box-shadow: inset 0 -3px 0 var(--table-head-text);
+    }
     .katex {
       color: inherit;
     }
+  }
+
+  /* The wrapper no longer clips its corners, so round the corner cells themselves. */
+  thead tr:first-child > :first-child {
+    border-top-left-radius: var(--radius-inner);
+  }
+  thead tr:first-child > :last-child {
+    border-top-right-radius: var(--radius-inner);
+  }
+  tbody tr:last-child > :first-child {
+    border-bottom-left-radius: var(--radius-inner);
+  }
+  tbody tr:last-child > :last-child {
+    border-bottom-right-radius: var(--radius-inner);
   }
 
   tbody {
@@ -198,6 +243,14 @@
     th {
       font-weight: 600;
       background: var(--bg-sunken);
+    }
+    /* Selected rows and columns (click a cell / a header; Shift adds). */
+    tr.is-selected-row > *,
+    .is-selected-col {
+      background: var(--table-select);
+    }
+    tr.is-selected-row > .is-selected-col {
+      background: var(--table-select-strong);
     }
   }
 

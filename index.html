@@ -19,9 +19,6 @@
           document.documentElement.style.setProperty('--sidebar-width', s.sidebarWidth + 'px');
         if (s.panel && matchMedia('(width >= 900px)').matches)
           document.documentElement.dataset.panel = s.panel;
-        if (s.editorHeight)
-          document.documentElement.style.setProperty('--editor-height', s.editorHeight + 'px');
-        if (s.editorOpen) document.documentElement.classList.add('editor-open');
       } catch {}
     </script>
     <script type="module" src="/src/main.ts"></script>
@@ -57,8 +54,7 @@
           <button
             type="button"
             class="rail-button"
-            id="editor-toggle"
-            aria-controls="editor-dock"
+            data-panel-toggle="editor"
             aria-pressed="false"
             title="Kaavaeditori"
             aria-label="Kaavaeditori"
@@ -131,7 +127,7 @@
               type="button"
               class="icon-button"
               data-tree="expand"
-              title="Avaa kaikki"
+              title="Avaa kaikki (Alt+1)"
               aria-label="Avaa kaikki"
             >
               <!--icon:arrows-expand-->
@@ -140,10 +136,20 @@
               type="button"
               class="icon-button"
               data-tree="collapse"
-              title="Sulje kaikki"
+              title="Sulje kaikki (Alt+2)"
               aria-label="Sulje kaikki"
             >
               <!--icon:arrows-collapse-->
+            </button>
+            <button
+              type="button"
+              class="icon-button"
+              data-tree="auto"
+              aria-pressed="false"
+              title="Sulje muut kansiot automaattisesti (Alt+3)"
+              aria-label="Sulje muut kansiot automaattisesti"
+            >
+              <!--icon:list-nested-->
             </button>
           </div>
         </div>
@@ -232,26 +238,13 @@
             </div>
           </footer>
         </div>
-
-        <section class="editor-dock" id="editor-dock" aria-labelledby="editor-title">
-          <div
-            class="editor-resizer"
-            role="separator"
-            aria-orientation="horizontal"
-            aria-label="Muuta editorin korkeutta"
-            tabindex="0"
-          ></div>
-          <header class="editor-bar">
-            <h2 class="editor-title" id="editor-title">Kaavaeditori</h2>
-            <button type="button" class="icon-button" id="editor-close" aria-label="Sulje editori">
-              <!--icon:x-lg-->
-            </button>
-          </header>
-          <div class="editor-root" id="editor-root"></div>
-        </section>
       </div>
 
       <aside class="panel" id="panel" aria-label="Lisäpaneeli">
+        <section class="panel-view" data-view="editor" hidden>
+          <h2 class="panel-title">Kaavaeditori</h2>
+          <div class="editor-root" id="editor-root"></div>
+        </section>
         <section class="panel-view" data-view="recent" hidden>
           <h2 class="panel-title">Viimeksi selatut</h2>
           <ul class="link-list" id="recent-list"></ul>

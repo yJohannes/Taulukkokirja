@@ -29,8 +29,8 @@ export interface Settings {
   fontScale?: number;
   sidebarWidth?: number;
   panel?: string;
-  editorOpen?: boolean;
-  editorHeight?: number;
+  /** Opening a folder in the page tree closes the other open folders beside it. */
+  treeAutoCollapse?: boolean;
 }
 
 export const getSettings = () => load<Settings>('settings', {});

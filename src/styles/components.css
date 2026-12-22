@@ -13,6 +13,11 @@
       background: var(--bg-hover);
       color: var(--text);
     }
+    /* Toggle buttons that are on (filled, as in the original explorer). */
+    &[aria-pressed='true'] {
+      background: var(--accent);
+      color: var(--accent-text);
+    }
   }
 
   /* --- Search ------------------------------------------------------------------ */

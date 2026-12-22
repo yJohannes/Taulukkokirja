@@ -1,5 +1,5 @@
 /*
- * App layout: icon rail | sidebar (resizable) | content (+ editor dock below it) | optional panel.
+ * App layout: icon rail | sidebar (resizable) | content | optional panel.
  * The app fills the viewport exactly and only the content area scrolls.
  * Below 900px the rail moves to the bottom and the sidebar and panel become drawers.
  */
@@ -176,58 +176,6 @@
     scroll-padding-top: 1rem;
   }
 
-  /* --- Editor dock (bottom of the content column) ------------------------------- */
-  .editor-dock {
-    display: none;
-    flex-direction: column;
-    flex: none;
-    position: relative;
-    /* --editor-height is set on <html> when the user has resized the dock. */
-    height: min(var(--editor-height, 300px), 75%);
-    min-height: 8rem;
-    background: var(--bg-raised);
-    border-top: 1px solid var(--border);
-    box-shadow: 0 -4px 16px light-dark(rgb(0 0 0 / 0.05), rgb(0 0 0 / 0.3));
-  }
-
-  :root.editor-open .editor-dock {
-    display: flex;
-  }
-
-  .editor-resizer {
-    position: absolute;
-    inset: -4px 0 auto;
-    height: 8px;
-    cursor: row-resize;
-    z-index: 1;
-    transition: background var(--duration) var(--ease);
-    &:hover,
-    &:focus-visible,
-    &.dragging {
-      background: color-mix(in srgb, var(--focus) 35%, transparent);
-    }
-  }
-
-  .editor-bar {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 0.4rem 0.5rem 0.4rem 1rem;
-    border-bottom: 1px solid var(--border);
-  }
-
-  .editor-title {
-    margin: 0;
-    font-size: 0.95rem;
-  }
-
-  .editor-root {
-    flex: 1;
-    min-height: 0;
-    overflow: auto;
-    padding: 0.75rem 1rem;
-  }
-
   main {
     flex: 1;
     width: 100%;
@@ -296,6 +244,10 @@
     display: block;
   }
 
+  :root[data-panel='editor'] {
+    --panel-width: min(520px, 40vw);
+  }
+
   .panel-close {
     position: absolute;
     top: 1rem;
@@ -353,6 +305,9 @@
     }
     :root[data-panel] .panel {
       transform: none;
+    }
+    :root[data-panel='editor'] {
+      --panel-width: 100vw;
     }
     .panel {
       width: min(var(--panel-width), 100vw);

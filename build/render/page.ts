@@ -81,25 +81,33 @@ ${this.blocks(page.blocks)}
     return `<div class="embed"><iframe${attrs({ src, title, loading: 'lazy', allowfullscreen: true, style: height ? `height:${height}px` : undefined })}></iframe></div>`;
   }
 
-  private cell(cell: Cell, tag: 'td' | 'th'): string {
-    if (typeof cell === 'string')
-      return `<${tag}>${this.md.inline(cell, { displayStyle: true })}</${tag}>`;
-    const t = cell.head ? 'th' : tag;
+  /** `col` is the cell's first grid column (rowspans and colspans accounted for). */
+  private cell(cell: Cell, tag: 'td' | 'th', col: number): string {
+    const obj = typeof cell === 'string' ? undefined : cell;
+    const t = obj?.head ? 'th' : tag;
     const a = attrs({
-      colspan: cell.colspan,
-      rowspan: cell.rowspan,
-      class: cell.align ? `align-${cell.align}` : undefined,
+      colspan: obj?.colspan,
+      rowspan: obj?.rowspan,
+      class: obj?.align ? `align-${obj.align}` : undefined,
+      'data-col': col,
     });
-    return `<${t}${a}>${this.md.inline(cell.v, { displayStyle: true })}</${t}>`;
+    return `<${t}${a}>${this.md.inline(obj ? obj.v : (cell as string), { displayStyle: true })}</${t}>`;
+  }
+
+  private rows(rows: Cell[][], tag: 'td' | 'th'): string[] {
+    return layoutRows(rows).map(
+      (r) => `<tr>${r.map(({ cell, col }) => this.cell(cell, tag, col)).join('')}</tr>`,
+    );
   }
 
   table(table: Table): string {
     const head = table.head ?? [];
     const headRows = (head.length && Array.isArray(head[0]) ? head : [head]) as Cell[][];
-    const thead = headRows
-      .filter((r) => r.length)
-      .map((r) => `<tr>${r.map((c) => this.cell(c, 'th')).join('')}</tr>`);
-    const tbody = table.rows.map((r) => `<tr>${r.map((c) => this.cell(c, 'td')).join('')}</tr>`);
+    const thead = this.rows(
+      headRows.filter((r) => r.length),
+      'th',
+    );
+    const tbody = this.rows(table.rows, 'td');
     const caption = table.caption ? `<caption>${this.md.inline(table.caption)}</caption>` : '';
     const notes = table.notes?.length
       ? `<ul class="table-notes">${table.notes.map((n) => `<li>${this.md.inline(n)}</li>`).join('')}</ul>`
@@ -187,4 +195,26 @@ ${sections}
 
 function allPages(f: NavFolder): Page[] {
   return [...f.pages, ...f.folders.flatMap(allPages)];
+}
+
+/**
+ * Places each cell on the table grid: returns every cell with the index of the first column it
+ * occupies, skipping columns still covered by rowspans from rows above.
+ */
+export function layoutRows(rows: Cell[][]): { cell: Cell; col: number }[][] {
+  const covered: number[] = []; // rows each column stays covered for, below the current one
+  return rows.map((row) => {
+    let col = 0;
+    const placed = row.map((cell) => {
+      while ((covered[col] ?? 0) > 0) col++;
+      const colspan = typeof cell === 'object' ? (cell.colspan ?? 1) : 1;
+      const rowspan = typeof cell === 'object' ? (cell.rowspan ?? 1) : 1;
+      const at = col;
+      for (let c = at; c < at + colspan; c++) covered[c] = rowspan;
+      col += colspan;
+      return { cell, col: at };
+    });
+    for (let c = 0; c < covered.length; c++) if (covered[c]! > 0) covered[c]!--;
+    return placed;
+  });
 }
