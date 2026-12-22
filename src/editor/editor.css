@@ -168,10 +168,11 @@
   outline: none;
   vertical-align: middle;
   /* MathLive gives the container a minimum height with the formula at its bottom, which leaves
-     more room above the formula than below it. */
+     more room above the formula than below it. Instead: the formula's own height (see the
+     shadow styles in editor.ts) plus the same padding above and below. */
   &::part(container) {
     min-height: 0;
-    padding: 0.1em 0;
+    padding: 0.3em 0.1em;
     align-items: center;
   }
   &::part(content) {
