@@ -1,6 +1,6 @@
 import { PAGE_CHANGE } from '../router.ts';
 import { currentPage } from '../lib/site.ts';
-import { getSettings, updateSettings } from '../lib/storage.ts';
+import { getSettings, save, updateSettings } from '../lib/storage.ts';
 
 const MIN_WIDTH = 220;
 const MAX_WIDTH = 560;
@@ -88,5 +88,42 @@ export function initSidebar(): void {
   });
 
   initResizer();
+  initTreePersistence(tree);
   syncTree(true);
+}
+
+/**
+ * Remembers which folders are open (localStorage, across visits) and how far the tree is
+ * scrolled (sessionStorage, per tab). The inline script after #tree in index.html restores
+ * both before first paint.
+ */
+function initTreePersistence(tree: HTMLElement): void {
+  let pending = false;
+  const saveOpen = () => {
+    if (pending) return;
+    pending = true;
+    // Expand/collapse all toggles every folder at once: save once per frame.
+    requestAnimationFrame(() => {
+      pending = false;
+      const open = [...tree.querySelectorAll<HTMLElement>('details[open][data-slug]')];
+      save(
+        'tree-open',
+        open.map((d) => d.dataset.slug),
+      );
+    });
+  };
+  // `toggle` does not bubble, so listen in the capture phase.
+  tree.addEventListener('toggle', saveOpen, true);
+
+  const saveScroll = () => {
+    try {
+      sessionStorage.setItem('tk:tree-scroll', String(Math.round(tree.scrollTop)));
+    } catch {
+      // Storage disabled: nothing to restore next time.
+    }
+  };
+  window.addEventListener('pagehide', saveScroll);
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'hidden') saveScroll();
+  });
 }

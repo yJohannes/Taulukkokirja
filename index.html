@@ -151,6 +151,19 @@
           hidden
         ></div>
         <nav class="tree" id="tree" aria-label="Sisällys"><!--ssr:nav--></nav>
+        <script>
+          // Restore the explorer before first paint: folders the user left open, and the scroll
+          // position (per tab). Kept in sync by src/ui/sidebar.ts.
+          try {
+            const tree = document.getElementById('tree');
+            const open = new Set(JSON.parse(localStorage.getItem('tk:tree-open') || '[]'));
+            for (const d of tree.querySelectorAll('details[data-slug]')) {
+              if (open.has(d.dataset.slug)) d.open = true;
+            }
+            const top = sessionStorage.getItem('tk:tree-scroll');
+            if (top) tree.scrollTop = Number(top);
+          } catch {}
+        </script>
       </aside>
       <div
         class="sidebar-resizer"
