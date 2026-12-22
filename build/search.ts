@@ -15,7 +15,8 @@ export function plainText(text: string): string {
     .trim();
 }
 
-function blockText(block: Block, content: Content): string[] {
+/** Raw rich text of a block (Markdown with LaTeX), including referenced data. */
+export function blockText(block: Block, content: Content): string[] {
   if ('heading' in block) return [block.heading];
   if ('text' in block) return [block.text];
   if ('table' in block) {

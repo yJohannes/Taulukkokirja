@@ -4,6 +4,7 @@ import { slugify } from '../../src/shared/slug.ts';
 import { attrs, escapeHtml } from './html.ts';
 import { createMarkdown, type Markdown } from './markdown.ts';
 import { renderMath, type MathErrorHandler } from './math.ts';
+import { relatedPages } from '../related.ts';
 
 export interface RenderOptions {
   /** Site base path with trailing slash. */
@@ -24,6 +25,7 @@ export class Renderer {
   private readonly md: Markdown;
   private readonly base: string;
   private readonly onMathError?: MathErrorHandler;
+  private readonly related: Map<string, Page[]>;
 
   constructor(
     private readonly content: Content,
@@ -32,6 +34,7 @@ export class Renderer {
     this.base = opts.base;
     this.onMathError = opts.onMathError;
     this.md = createMarkdown(opts);
+    this.related = relatedPages(content);
   }
 
   /** The `<article>` shown in the main area. */
@@ -43,7 +46,21 @@ ${crumbs ? `<ol class="breadcrumbs">${crumbs}</ol>` : ''}
 <div class="page-title"><h1>${escapeHtml(page.title)}</h1><button type="button" class="bookmark-toggle" aria-pressed="false" aria-label="Kirjanmerkki" title="Lisää kirjanmerkki"><span class="when-off"><!--icon:bookmark--></span><span class="when-on"><!--icon:bookmark-fill--></span></button></div>
 </header>
 ${this.blocks(page.blocks)}
+${this.seeAlso(page)}
 </article>`;
+  }
+
+  /** "Katso myös": related pages, computed from the content (see build/related.ts). */
+  private seeAlso(page: Page): string {
+    const related = this.related.get(page.slug) ?? [];
+    if (!related.length) return '';
+    const items = related
+      .map(
+        (p) =>
+          `<li><a href="${pageUrl(this.base, p.slug)}">${escapeHtml(p.title)}</a><span class="see-also-section">${escapeHtml(p.breadcrumbs.join(' › '))}</span></li>`,
+      )
+      .join('');
+    return `<nav class="see-also" aria-labelledby="see-also-title"><h2 class="see-also-title" id="see-also-title">Katso myös</h2><ul>${items}</ul></nav>`;
   }
 
   blocks(blocks: Block[]): string {

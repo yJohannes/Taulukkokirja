@@ -39,6 +39,7 @@ build/                              build-time code (Node)
   render/                           KaTeX, Markdown, blocks → HTML, icons
   site.ts                           fills the shell (index.html) per page
   search.ts                         MiniSearch index, built at build time
+  related.ts                        "Katso myös" list per page: related pages by text and shared data (TF-IDF)
   vite-plugin.ts                    dev middleware, build output, preview server
 src/                                browser code: router, sidebar, panel, search, settings
   shared/                           code used by both build and browser (slugify, search options)
