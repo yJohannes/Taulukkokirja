@@ -137,8 +137,8 @@
   /* --- Tables ------------------------------------------------------------------------- */
   /*
    * Sticky headers: a horizontally scrolling wrapper would capture position: sticky, so
-   * src/ui/tables.ts sorts tables into two cases. `.fits`: no own scrolling, the header cells
-   * stick below the page title while the page scrolls. `.is-wide`: wider than the page, so the
+   * src/ui/tables.ts sorts tables into two cases. `.fits`: no own scrolling, the header
+   * sticks below the page title while the page scrolls. `.is-wide`: wider than the page, so the
    * wrapper scrolls sideways and a copy of the header (.table-sticky) sticks in its place,
    * following the horizontal scroll. Without JavaScript the wrapper just scrolls horizontally.
    */
@@ -160,6 +160,15 @@
     }
   }
 
+  /* The whole header sticks, so a header of several rows stays together. Only in .fits: inside
+     a scrolling wrapper it would stick to the wrapper and sit too low. */
+  .table-wrap.fits thead {
+    position: sticky;
+    /* --page-header-height is set on #content by src/ui/tables.ts. */
+    top: var(--page-header-height, 0px);
+    z-index: 2;
+  }
+
   /* Zero height, so it takes no space; its contents hang down over the table. */
   .table-sticky {
     position: sticky;
@@ -179,9 +188,6 @@
     border-inline: 1px solid transparent;
     overflow: hidden;
     box-shadow: 0 6px 12px -6px light-dark(rgb(0 0 0 / 0.25), rgb(0 0 0 / 0.6));
-    thead th {
-      position: static;
-    }
   }
 
   table {
@@ -212,10 +218,6 @@
   }
 
   thead th {
-    position: sticky;
-    /* --page-header-height is set on #content by src/ui/tables.ts. */
-    top: var(--page-header-height, 0px);
-    z-index: 2;
     background: var(--table-head-bg);
     color: var(--table-head-text);
     font-weight: 500;
