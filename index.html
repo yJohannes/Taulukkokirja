@@ -17,6 +17,8 @@
         if (s.fontScale) document.documentElement.style.setProperty('--font-scale', s.fontScale);
         if (s.sidebarWidth)
           document.documentElement.style.setProperty('--sidebar-width', s.sidebarWidth + 'px');
+        if (s.editorWidth)
+          document.documentElement.style.setProperty('--editor-width', s.editorWidth + 'px');
         if (s.panel && matchMedia('(width >= 900px)').matches)
           document.documentElement.dataset.panel = s.panel;
       } catch {}
@@ -50,6 +52,16 @@
             aria-label="Kirjanmerkit"
           >
             <!--icon:bookmarks-->
+          </button>
+          <button
+            type="button"
+            class="rail-button"
+            data-panel-toggle="editor"
+            aria-pressed="false"
+            title="Kaavaeditori"
+            aria-label="Kaavaeditori"
+          >
+            <!--icon:pen-->
           </button>
         </nav>
         <div class="rail-group">
@@ -230,7 +242,19 @@
         </div>
       </div>
 
+      <div
+        class="panel-resizer"
+        role="separator"
+        aria-orientation="vertical"
+        aria-label="Muuta editorin leveyttä"
+        tabindex="0"
+      ></div>
+
       <aside class="panel" id="panel" aria-label="Lisäpaneeli">
+        <section class="panel-view editor-view" data-view="editor" hidden>
+          <h2 class="panel-title" id="editor-title">Kaavaeditori</h2>
+          <div class="editor-root" id="editor-root"></div>
+        </section>
         <section class="panel-view" data-view="recent" hidden>
           <h2 class="panel-title">Viimeksi selatut</h2>
           <ul class="link-list" id="recent-list"></ul>

@@ -3,6 +3,7 @@
 import { initRouter } from './router.ts';
 import { initSearch } from './search/search.ts';
 import { initTables } from './ui/tables.ts';
+import { initEditorPanel } from './ui/editor-panel.ts';
 import { initMath } from './ui/math.ts';
 import { initPanel } from './ui/panel.ts';
 import { initSettings } from './ui/settings.ts';
@@ -12,6 +13,7 @@ import { initSidebar } from './ui/sidebar.ts';
 if (initRouter()) {
   initSettings();
   initSidebar();
+  initEditorPanel();
   initPanel();
   initTables();
   initMath();

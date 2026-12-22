@@ -1,0 +1,186 @@
+/*
+ * Formula editor styles. Theme with the --fe-* custom properties (see index.ts); the fallbacks
+ * below make it usable without any.
+ */
+.fe {
+  --_bg: var(--fe-bg, Canvas);
+  --_surface: var(--fe-surface, Canvas);
+  --_text: var(--fe-text, CanvasText);
+  --_muted: var(--fe-muted, GrayText);
+  --_border: var(--fe-border, color-mix(in srgb, CanvasText 20%, transparent));
+  --_accent: var(--fe-accent, AccentColor);
+  --_hover: var(--fe-hover, color-mix(in srgb, CanvasText 7%, transparent));
+  --_focus: var(--fe-focus, Highlight);
+  --_selection: var(--fe-selection, color-mix(in srgb, var(--_focus) 25%, transparent));
+  --_radius: var(--fe-radius, 0.5rem);
+
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  min-height: 100%;
+  color: var(--_text);
+  font-family: var(--fe-font, inherit);
+
+  /* MathLive's own colours (caret, selection, highlighted group). */
+  --caret-color: var(--_focus);
+  --selection-background-color: var(--_selection);
+  --selection-color: var(--_text);
+  --contains-highlight-background-color: var(--_hover);
+  --primary-color: var(--_accent);
+  --smart-fence-color: var(--_muted);
+  --placeholder-color: var(--_muted);
+}
+
+/* --- Toolbar ------------------------------------------------------------------------------ */
+.fe-toolbar {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.25rem 0.5rem;
+  padding: 0.35rem;
+  background: var(--_surface);
+  border: 1px solid var(--_border);
+  border-radius: var(--_radius);
+}
+
+.fe-tabs,
+.fe-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.125rem;
+}
+
+.fe-palette {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.125rem;
+  padding-top: 0.35rem;
+  border-top: 1px solid var(--_border);
+}
+
+.fe-tab,
+.fe-button {
+  display: inline-grid;
+  place-items: center;
+  min-width: 2rem;
+  min-height: 2rem;
+  padding: 0.2rem 0.45rem;
+  border: 0;
+  border-radius: calc(var(--_radius) - 0.15rem);
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+  &:hover {
+    background: var(--_hover);
+  }
+  &:focus-visible {
+    outline: 2px solid var(--_focus);
+    outline-offset: -2px;
+  }
+}
+
+.fe-tab {
+  font-size: 0.85rem;
+  color: var(--_muted);
+  &[aria-selected='true'] {
+    color: var(--_accent);
+    background: var(--_hover);
+    font-weight: 600;
+  }
+}
+
+.fe-icon-button {
+  color: var(--_muted);
+  svg {
+    width: 1rem;
+    height: 1rem;
+  }
+  &.is-done {
+    color: var(--_accent);
+  }
+}
+
+.fe-symbol {
+  font-size: 0.95rem;
+  math-span {
+    pointer-events: none;
+  }
+}
+
+/* --- Writing area ----------------------------------------------------------------------- */
+.fe-content {
+  flex: 1;
+  min-height: 12rem;
+  padding: 0.75rem 0.9rem;
+  background: var(--_bg);
+  border: 1px solid var(--_border);
+  border-radius: var(--_radius);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  line-height: 1.7;
+  outline: none;
+  cursor: text;
+  &:focus-within {
+    border-color: var(--_focus);
+    box-shadow: 0 0 0 1px var(--_focus);
+  }
+  &.is-empty::before {
+    content: attr(data-placeholder);
+    color: var(--_muted);
+    pointer-events: none;
+  }
+}
+
+/* A formula in the text. */
+.fe-math {
+  display: inline-block;
+  margin: 0 0.1em;
+  padding: 0 0.15em;
+  border-radius: 0.25em;
+  vertical-align: middle;
+  cursor: pointer;
+  white-space: normal;
+  &:hover {
+    background: var(--_hover);
+  }
+  &.is-editing {
+    background: var(--_hover);
+    box-shadow: 0 0 0 1px var(--_border);
+    cursor: auto;
+  }
+}
+
+.fe-math math-field {
+  display: inline-block;
+  min-width: 1.5em;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font-size: 1em;
+  outline: none;
+  vertical-align: middle;
+  &::part(container),
+  &::part(content) {
+    padding: 0;
+  }
+  &::part(menu-toggle) {
+    display: none;
+  }
+  /* The on-screen keyboard button only where there is no physical keyboard. */
+  &::part(virtual-keyboard-toggle) {
+    display: none;
+  }
+  @media (pointer: coarse) {
+    &::part(virtual-keyboard-toggle) {
+      display: flex;
+    }
+  }
+}
+
+.fe-hint {
+  margin: 0;
+  color: var(--_muted);
+  font-size: 0.8rem;
+}

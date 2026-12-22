@@ -318,3 +318,30 @@
     }
   }
 }
+
+/* Formula editor (src/editor) in the side panel: fills the panel, themed with the site tokens. */
+@layer components {
+  .editor-view:not([hidden]) {
+    display: flex;
+    flex-direction: column;
+    min-height: 100%;
+  }
+
+  .editor-root {
+    flex: 1;
+    --fe-bg: var(--bg);
+    --fe-surface: var(--bg-sunken);
+    --fe-text: var(--text);
+    --fe-muted: var(--text-muted);
+    --fe-border: var(--border-strong);
+    --fe-accent: var(--accent);
+    --fe-hover: var(--bg-hover);
+    --fe-focus: var(--focus);
+    --fe-radius: var(--radius);
+    --fe-font: var(--font-sans);
+    &[aria-busy='true']::after {
+      content: 'Ladataan editoria…';
+      color: var(--text-muted);
+    }
+  }
+}

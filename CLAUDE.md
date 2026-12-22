@@ -42,6 +42,7 @@ build/                              build-time code (Node)
   vite-plugin.ts                    dev middleware, build output, preview server
 src/                                browser code: router, sidebar, panel, search, settings
   shared/                           code used by both build and browser (slugify, search options)
+  editor/                           formula editor (MathLive): self-contained module, imports nothing from the site; mounted by ui/editor-panel.ts
 static/                             copied to dist/ as is (favicon)
 scripts/convert-legacy.ts           one-time converter from the old HTML site; already run, do not re-run (it would overwrite manual fixes)
 legacy/                             the old site, kept for reference until the rewrite is finished
@@ -74,5 +75,5 @@ KaTeX runs at build time; every formula becomes `<span class="math" data-latex="
 
 - Branches: `main` (deploys), `dev` (integration); feature work on branches.
 - CSS uses cascade layers (`tokens, base, layout, components, content`), native nesting and `light-dark()` colours; the theme switch only sets `color-scheme` via `data-theme` on `<html>`.
-- Browser state lives in `localStorage` under `tk:` keys (`settings`, `bookmarks`, `recent`).
+- Browser state lives in `localStorage` under `tk:` keys (`settings`, `bookmarks`, `recent`, `notes` for the formula editor: text with `$…$` LaTeX).
 - The look follows the original site: left icon rail, left page tree, navy accent and table headers. Keep that recognisable when restyling.

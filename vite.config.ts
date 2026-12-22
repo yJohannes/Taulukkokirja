@@ -13,6 +13,8 @@ export default defineConfig({
   plugins: [taulukkokirja({ contentDir: path.resolve(import.meta.dirname, 'content') })],
   build: {
     target: 'es2023',
+    // The formula editor chunk (MathLive, loaded when the editor opens) is about 820 kB.
+    chunkSizeWarningLimit: 900,
   },
   server: {
     port: 5500,
