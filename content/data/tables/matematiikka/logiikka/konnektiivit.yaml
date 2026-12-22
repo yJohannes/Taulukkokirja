@@ -1,0 +1,10 @@
+head:
+  - Konnektiivi
+  - Symboli
+  - Luetaan
+rows:
+  - [negaatio, $\neg p$, ei *p*]
+  - [disjunktio, $p \lor q$, '*p* tai *q*']
+  - [konjunktio, $p \land q$, '*p* ja *q*']
+  - [implikaatio, $p \Rightarrow q$, 'jos *p*, niin *q*']
+  - [ekvivalenssi, $p \Leftrightarrow q$, '*p* ja *q* yhtäpitäviä']

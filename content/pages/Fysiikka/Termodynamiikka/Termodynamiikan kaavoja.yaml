@@ -1,0 +1,5 @@
+blocks:
+  - heading: Linkit
+    level: 2
+  - text: '- [Adiabaattivakio — Aalto-yliopisto](https://physopplab.aalto.fi/Etalabrat/Adiabaattivakio_ohje.pdf)'
+  - table: fysiikka/termodynamiikka/termodynamiikan-kaavoja

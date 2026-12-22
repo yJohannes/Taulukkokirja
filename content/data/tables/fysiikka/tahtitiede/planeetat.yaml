@@ -1,0 +1,17 @@
+head:
+  - Nimi
+  - ''
+  - Keskietäisyys Auringosta <br>$10^6 \text{ km}$
+  - Sideerinen kiertoaika <br>$\text{a}$
+  - Keskinopeus <br>$\text{km/s}$
+  - Ekvaattorisäde <br>$\text{km}$
+  - Pyörähdysaika
+rows:
+  - [Merkurius, <img src="images/physics/astronomy/13775146727923.png" alt="" width="8.25">, '$57{,}9$', '$0{,}2408$', '$47{,}36$', $2\ 440$, '$58{,}6\text{ d}$']
+  - [Venus, <img src="images/physics/astronomy/13775149179762.png" alt="" width="11">, '$108{,}2$', '$0{,}6152$', '$35{,}02$', $6\ 052$, '$243{,}0\text{ d}$']
+  - [Maa, <s></s> <img src="images/physics/astronomy/13775152300702.png" alt="" width="26.75">, '$149{,}6$', '$1{,}0000$', '$29{,}78$', $6\ 378$, '$23{,}934\text{ h}$']
+  - [Mars, <img src="images/physics/astronomy/13775151727194.png" alt="" width="16.25">, '$227{,}9$', '$1{,}8808$', '$24{,}08$', $3\ 390$, '$24{,}623\text{ h}$']
+  - [Jupiter, <img src="images/physics/astronomy/13775151895831.png" alt="" width="14.5">, '$778{,}3$', '$11{,}863$', '$13{,}06$', $69\ 911$, '$9{,}9250\text{ h}$']
+  - [Saturnus, <img src="images/physics/astronomy/13775152018390.png" alt="" width="14">, '$1\ 426{,}7$', '$29{,}45$', '$9{,}64$', $58\ 232$, '$10{,}66\text{ h}$']
+  - [Uranus, <img src="images/physics/astronomy/13775152144284.png" alt="" width="11.25">, '$2 \ 870{,}7$', '$84{,}02$', '$6{,}8$', $25\ 362$, '$17{,}24\text{ h}$']
+  - [Neptunus, <img src="images/physics/astronomy/13775152228788.png" alt="" width="17.5">, '$4\ 498{,}4$', '$164{,}8$', '$5{,}43$', $24\ 622$, '$16{,}11\text{ h}$']

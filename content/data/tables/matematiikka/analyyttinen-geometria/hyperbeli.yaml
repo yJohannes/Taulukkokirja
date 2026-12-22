@@ -1,0 +1,11 @@
+head:
+  - Nimi
+  - Yhtälö
+  - ''
+rows:
+  - [hyperbeli, '$\dfrac{{{x}^{2}}}{{{a}^{2}}}-\dfrac{{{y}^{2}}}{{{b}^{2}}}=1$', <img src="images/math/analytic-geometry/hyperbola2.png" alt="Hyperbola" width="300">]
+  - ['', $xy=C$, '']
+  - [poikittaisakseli, $2a$, '']
+  - [liittoakseli, $2b$, '']
+  - [asymptootit, '$y=\pm \dfrac{b}{a}x$', '']
+  - [liittohyperbeli, '$\dfrac{{{x}^{2}}}{{{a}^{2}}}-\dfrac{{{y}^{2}}}{{{b}^{2}}}=-1$', <img src="images/math/analytic-geometry/conjugate-hyperbola2.png" alt="Conjugate hyperbola" width="300">]

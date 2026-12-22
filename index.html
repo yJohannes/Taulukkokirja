@@ -1,10 +1,264 @@
-<!DOCTYPE html>
-<html>
-<head>
-  <meta http-equiv="refresh" content="0; url=public/index.html">
-  <title>Redirect</title>
-</head>
-<body>
-  If you're not redirected automatically, <a href="public/index.html">click here</a>.
-</body>
+<!doctype html>
+<html lang="fi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title><!--ssr:title--></title>
+    <meta name="description" content="<!--ssr:description-->" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="/favicon.png" />
+    <link rel="stylesheet" href="/src/styles/main.css" />
+    <script>
+      // Apply saved preferences before first paint to avoid a flash of the wrong theme.
+      try {
+        const s = JSON.parse(localStorage.getItem('tk:settings') || '{}');
+        if (s.theme === 'light' || s.theme === 'dark')
+          document.documentElement.dataset.theme = s.theme;
+        if (s.fontScale) document.documentElement.style.setProperty('--font-scale', s.fontScale);
+        if (s.sidebarWidth)
+          document.documentElement.style.setProperty('--sidebar-width', s.sidebarWidth + 'px');
+        if (s.panel && matchMedia('(width >= 900px)').matches)
+          document.documentElement.dataset.panel = s.panel;
+      } catch {}
+    </script>
+    <script type="module" src="/src/main.ts"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Siirry sisältöön</a>
+    <div class="app">
+      <header class="rail">
+        <nav class="rail-group" aria-label="Päävalikko">
+          <a class="rail-brand" href="/" title="Etusivu" aria-label="Etusivu">
+            <img src="/favicon.png" alt="" width="32" height="32" />
+          </a>
+          <button
+            type="button"
+            class="rail-button"
+            data-panel-toggle="recent"
+            aria-pressed="false"
+            title="Viimeksi selatut"
+            aria-label="Viimeksi selatut"
+          >
+            <!--icon:clock-history-->
+          </button>
+          <button
+            type="button"
+            class="rail-button"
+            data-panel-toggle="bookmarks"
+            aria-pressed="false"
+            title="Kirjanmerkit"
+            aria-label="Kirjanmerkit"
+          >
+            <!--icon:bookmarks-->
+          </button>
+          <button
+            type="button"
+            class="rail-button"
+            data-panel-toggle="editor"
+            aria-pressed="false"
+            title="Kaavaeditori"
+            aria-label="Kaavaeditori"
+          >
+            <!--icon:pen-->
+          </button>
+        </nav>
+        <div class="rail-group">
+          <button
+            type="button"
+            class="rail-button"
+            id="theme-toggle"
+            title="Teema"
+            aria-label="Vaihda teemaa"
+          >
+            <span class="when-light"><!--icon:moon-stars--></span
+            ><span class="when-dark"><!--icon:sun--></span>
+          </button>
+          <button
+            type="button"
+            class="rail-button"
+            data-panel-toggle="settings"
+            aria-pressed="false"
+            title="Asetukset"
+            aria-label="Asetukset"
+          >
+            <!--icon:gear-->
+          </button>
+          <button
+            type="button"
+            class="rail-button"
+            id="sidebar-toggle"
+            aria-controls="sidebar"
+            aria-expanded="false"
+            title="Sivuvalikko"
+            aria-label="Avaa tai sulje sivuvalikko"
+          >
+            <!--icon:list-->
+          </button>
+        </div>
+      </header>
+
+      <aside class="sidebar" id="sidebar" aria-label="Sivut">
+        <div class="sidebar-top">
+          <form class="search" role="search" id="search-form">
+            <label class="visually-hidden" for="search-input">Hae</label>
+            <input
+              id="search-input"
+              type="search"
+              placeholder="Hae…"
+              autocomplete="off"
+              spellcheck="false"
+              aria-controls="search-results"
+              aria-expanded="false"
+            />
+            <span class="search-icon"><!--icon:search--></span>
+            <kbd class="search-hint" aria-hidden="true">/</kbd>
+          </form>
+          <div class="tree-tools">
+            <button
+              type="button"
+              class="icon-button"
+              data-tree="reveal"
+              title="Näytä nykyinen sivu"
+              aria-label="Näytä nykyinen sivu"
+            >
+              <!--icon:crosshair-->
+            </button>
+            <button
+              type="button"
+              class="icon-button"
+              data-tree="expand"
+              title="Avaa kaikki"
+              aria-label="Avaa kaikki"
+            >
+              <!--icon:arrows-expand-->
+            </button>
+            <button
+              type="button"
+              class="icon-button"
+              data-tree="collapse"
+              title="Sulje kaikki"
+              aria-label="Sulje kaikki"
+            >
+              <!--icon:arrows-collapse-->
+            </button>
+          </div>
+        </div>
+        <div
+          class="search-results"
+          id="search-results"
+          role="listbox"
+          aria-label="Hakutulokset"
+          hidden
+        ></div>
+        <nav class="tree" id="tree" aria-label="Sisällys"><!--ssr:nav--></nav>
+      </aside>
+      <div
+        class="sidebar-resizer"
+        role="separator"
+        aria-orientation="vertical"
+        aria-label="Muuta sivuvalikon leveyttä"
+        tabindex="0"
+      ></div>
+
+      <div class="content" id="content">
+        <main id="main" tabindex="-1"><!--ssr:main--></main>
+        <footer class="footer">
+          <div class="footer-col">
+            <p class="footer-title">Taulukkokirja</p>
+            <p>Kaavoja, taulukoita ja vakioita matematiikasta, fysiikasta ja kemiasta.</p>
+          </div>
+          <div class="footer-col">
+            <p class="footer-title">Linkit</p>
+            <ul>
+              <li><a href="/lahteet/">Lähteet</a></li>
+              <li><a href="/hyodyllisia-linkkeja/">Hyödyllisiä linkkejä</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <p class="footer-title">Laskimet</p>
+            <ul>
+              <li>
+                <a href="https://www.wolframalpha.com" target="_blank" rel="noopener"
+                  >Wolfram Alpha</a
+                >
+              </li>
+              <li>
+                <a href="https://www.geogebra.org/calculator" target="_blank" rel="noopener"
+                  >GeoGebra</a
+                >
+              </li>
+              <li>
+                <a href="https://www.desmos.com/calculator" target="_blank" rel="noopener"
+                  >Desmos</a
+                >
+              </li>
+              <li>
+                <a href="https://www.desmos.com/3d" target="_blank" rel="noopener">Desmos 3D</a>
+              </li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <p class="footer-title">Lähdekoodi</p>
+            <ul>
+              <li>
+                <a
+                  href="https://github.com/yJohannes/Taulukkokirja"
+                  target="_blank"
+                  rel="noopener"
+                  class="with-icon"
+                  ><!--icon:github-->
+                  GitHub</a
+                >
+              </li>
+            </ul>
+          </div>
+        </footer>
+      </div>
+
+      <aside class="panel" id="panel" aria-label="Lisäpaneeli">
+        <section class="panel-view" data-view="recent" hidden>
+          <h2 class="panel-title">Viimeksi selatut</h2>
+          <ul class="link-list" id="recent-list"></ul>
+          <p class="panel-empty">Selaamasi sivut näkyvät tässä.</p>
+        </section>
+        <section class="panel-view" data-view="bookmarks" hidden>
+          <h2 class="panel-title">Kirjanmerkit</h2>
+          <ul class="link-list" id="bookmark-list"></ul>
+          <p class="panel-empty">Lisää kirjanmerkki sivun otsikon vierestä.</p>
+        </section>
+        <section class="panel-view" data-view="settings" hidden>
+          <h2 class="panel-title">Asetukset</h2>
+          <div class="setting">
+            <span class="setting-label" id="font-scale-label">Tekstin koko</span>
+            <div class="stepper" role="group" aria-labelledby="font-scale-label">
+              <button type="button" class="icon-button" data-font-scale="-1" aria-label="Pienennä">
+                −
+              </button>
+              <output id="font-scale-value">100 %</output>
+              <button type="button" class="icon-button" data-font-scale="1" aria-label="Suurenna">
+                +
+              </button>
+            </div>
+          </div>
+          <div class="setting">
+            <span class="setting-label" id="theme-label">Teema</span>
+            <div class="segmented" role="radiogroup" aria-labelledby="theme-label">
+              <label><input type="radio" name="theme" value="system" /> Järjestelmä</label>
+              <label><input type="radio" name="theme" value="light" /> Vaalea</label>
+              <label><input type="radio" name="theme" value="dark" /> Tumma</label>
+            </div>
+          </div>
+        </section>
+        <section class="panel-view" data-view="editor" hidden>
+          <h2 class="panel-title">Kaavaeditori</h2>
+          <div id="editor-root"></div>
+        </section>
+        <button type="button" class="icon-button panel-close" aria-label="Sulje paneeli">
+          <!--icon:x-lg-->
+        </button>
+      </aside>
+      <div class="scrim"></div>
+    </div>
+    <div class="toast-region" aria-live="polite"></div>
+  </body>
 </html>

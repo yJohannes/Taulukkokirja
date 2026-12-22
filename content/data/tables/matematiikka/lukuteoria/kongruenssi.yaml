@@ -1,0 +1,7 @@
+head:
+  - Sääntöjä, kun $a\equiv b\ \left(\text{mod}\ n\right)\ \wedge \ c\equiv d\ \left(\text{mod}\ n\right)$
+rows:
+  - ['$a+c \equiv b+d\ (\text{mod}\ n)$']
+  - ['$a-c \equiv b-d\ (\text{mod}\ n)$']
+  - ['$ac \equiv bd \ (\text{mod}\ n)$']
+  - ['$a^p \equiv b^p \ (\text{mod}\ n), \ k \in \N$']

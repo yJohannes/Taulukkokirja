@@ -1,0 +1,7 @@
+head:
+  - Nimi
+  - Määritelmä
+rows:
+  - [yksikkövektori, '$\bar{a}^0=\dfrac{{\bar{a}}}{\left| \bar{a} \right|}$']
+  - [paikkvaktori, '$\overrightarrow{OA} = \bar{r}$']
+  - [mediaanivektori, '$\bar{m} = \dfrac{\bar{a}+\bar{b}}{2}$']

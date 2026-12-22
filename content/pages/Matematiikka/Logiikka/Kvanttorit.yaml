@@ -1,0 +1,13 @@
+blocks:
+  - heading: Olemassaolo- eli eksistenssikvanttori $\exists$
+    level: 2
+  - table: matematiikka/logiikka/kvanttorit
+  - heading: Universaali- eli kaikkikvanttori $\forall$
+    level: 2
+  - table: matematiikka/logiikka/kvanttorit-2
+  - heading: Yhdistetyt kvanttorit
+    level: 2
+  - table: matematiikka/logiikka/kvanttorit-3
+  - heading: Kvanttorin negaatio
+    level: 2
+  - table: matematiikka/logiikka/kvanttorit-4

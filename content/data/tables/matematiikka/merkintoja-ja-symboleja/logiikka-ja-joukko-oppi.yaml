@@ -1,0 +1,27 @@
+head:
+  - Merkintä
+  - Tarkoittaa
+rows:
+  - [$p \land q$, $p$ ja $q$ (konjunktio)]
+  - [$p \lor q$, $p$ tai $q$ (disjunktio)]
+  - [$\neg p$, ei $p$ (negaatio)]
+  - [$p \Rightarrow q$, 'jos $p$, niin $q$ (implikaatio)']
+  - [$p \Leftrightarrow q$, $p$ ja $q$ yhtäpitäviä (ekvivalenssi)]
+  - ['$\exists x\text{: } p(x)$', 'on olemassa (ainakin yksi) $x$, jolle pätee $p(x)$']
+  - [$A=B$, 'Joukot $A$ ja $B$ ovat identtiset, eli $A$ :lla ja $B$ :llä on samat alkiot.']
+  - [$a \in A$, $a$ on $A$ :n alkio.]
+  - [$a \notin A$, $a$ ei ole $A$ :n alkio.]
+  - ['$\forall x\text{: } p(x)$', kaikilla $x$ :n arvoilla pätee $p(x)$]
+  - [$A \cap B$, joukkojen $A$ ja $B$ leikkaus]
+  - [$A \cup B$, joukkojen $A$ ja $B$ yhdeste (unioni)]
+  - [$A \setminus B$, joukkojen $A$ ja $B$ erotus]
+  - ['$\bar{A}$, $E \setminus A$', jouokn $A$ komplementti (joukon) $E$ suhteen]
+  - [$A \subset B$, $A$ on $B$ :n osajoukko.]
+  - [$A \not\subset B$, $A$ ei ole $B$ :n osajoukko.]
+  - [$\emptyset$, tyhjä joukko]
+  - ['$\left\{ x \mid p(x) \right\}$', 'niiden alkioiden $x$ joukko, joille pätee $p(x)$']
+  - ['$f \text{: } A \rightarrow B$', kuvaus eli funktio $f$ joukosta $A$ joukkoon $B$]
+  - [$x \mapsto f(x)$, Alkion $x$ kuva on $f(x)$]
+  - ['$f^{-1}$', funktion $f$ käänteisfunktio]
+  - [$g \circ f$ tai $g(f)$, yhdistetty funktio]
+  - ['$\left(x_{n}\right)$ tai $\left( {{x}_{n}} \right)_{n\ =\ 1}^{\infty }$', 'jono $x_1$, $x_2$ ...']

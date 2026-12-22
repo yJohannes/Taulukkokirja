@@ -1,0 +1,336 @@
+/* The page itself: headings, prose, tables, formulas, callouts, figures. */
+@layer content {
+  .page-header {
+    position: sticky;
+    top: 0;
+    z-index: 5;
+    margin: -1.75rem calc(-1 * clamp(1rem, 3vw, 2.5rem)) 1.5rem;
+    padding: 1.25rem clamp(1rem, 3vw, 2.5rem) 0.75rem;
+    background: color-mix(in srgb, var(--bg) 88%, transparent);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--border);
+  }
+
+  .breadcrumbs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+    margin: 0 0 0.25rem;
+    padding: 0;
+    list-style: none;
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    li + li::before {
+      content: '›';
+      margin-right: 0.35rem;
+    }
+  }
+
+  .page-title {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 1rem;
+    h1 {
+      margin: 0;
+      font-size: clamp(1.6rem, 1.2rem + 1.4vw, 2.25rem);
+    }
+  }
+
+  .lead {
+    margin: 0.5rem 0 0;
+    color: var(--text-muted);
+    font-size: 1.05rem;
+  }
+
+  .bookmark-toggle {
+    flex: none;
+    display: grid;
+    place-items: center;
+    width: 2.5rem;
+    height: 2.5rem;
+    border: 0;
+    border-radius: 999px;
+    background: transparent;
+    color: var(--text-heading);
+    font-size: 1.35rem;
+    &:hover {
+      background: var(--bg-hover);
+    }
+    .when-on {
+      display: none;
+    }
+    &[aria-pressed='true'] {
+      .when-on {
+        display: contents;
+      }
+      .when-off {
+        display: none;
+      }
+    }
+  }
+
+  .page {
+    > h2,
+    > h3 {
+      margin: 2rem 0 0.75rem;
+      scroll-margin-top: 6rem;
+    }
+    > h2 {
+      font-size: 1.4rem;
+    }
+    > h3 {
+      font-size: 1.15rem;
+    }
+  }
+
+  .prose {
+    max-width: 50rem;
+    p,
+    ul,
+    ol {
+      margin: 0 0 0.9rem;
+    }
+    li + li {
+      margin-top: 0.25rem;
+    }
+  }
+
+  mark {
+    background: var(--mark-bg);
+    color: var(--mark-text);
+    border-radius: 0.15em;
+    padding: 0 0.05em;
+  }
+
+  /* --- Math ---------------------------------------------------------------------------- */
+  .math {
+    border-radius: var(--radius-sm);
+    cursor: copy;
+    transition: background var(--duration) var(--ease);
+    &:hover {
+      background: var(--math-hover);
+    }
+    &.copied {
+      animation: math-flash 700ms var(--ease);
+    }
+  }
+  .math-display {
+    display: block;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding: 0 0.25rem;
+    .katex-display {
+      margin: 0.6em 0;
+    }
+  }
+  @keyframes math-flash {
+    from {
+      background: color-mix(in srgb, var(--focus) 35%, transparent);
+    }
+  }
+  .math-error {
+    color: #c0392b;
+  }
+
+  /* --- Tables ------------------------------------------------------------------------- */
+  .table-wrap {
+    max-width: 100%;
+    margin: 0 0 1.75rem;
+    overflow-x: auto;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: var(--bg-raised);
+    box-shadow: var(--shadow);
+    width: fit-content;
+  }
+
+  table {
+    border-collapse: collapse;
+    font-variant-numeric: tabular-nums;
+  }
+
+  caption {
+    caption-side: top;
+    padding: 0.75rem 1rem;
+    text-align: left;
+    font-weight: 600;
+  }
+
+  th,
+  td {
+    padding: 0.55rem 0.9rem;
+    text-align: left;
+    vertical-align: middle;
+    border-bottom: 1px solid var(--border);
+  }
+
+  td + td,
+  th + th,
+  th + td,
+  td + th,
+  [rowspan] {
+    border-left: 1px solid var(--border);
+  }
+
+  thead th {
+    position: sticky;
+    top: 0;
+    background: var(--table-head-bg);
+    color: var(--table-head-text);
+    font-weight: 500;
+    border-color: color-mix(in srgb, var(--table-head-text) 15%, transparent);
+    .katex {
+      color: inherit;
+    }
+  }
+
+  tbody {
+    tr:nth-child(even) {
+      background: var(--table-stripe);
+    }
+    tr:hover {
+      background: var(--table-row-hover);
+    }
+    tr:last-child > * {
+      border-bottom: 0;
+    }
+    th {
+      font-weight: 600;
+      background: var(--bg-sunken);
+    }
+  }
+
+  td img {
+    vertical-align: middle;
+  }
+
+  .align-center {
+    text-align: center;
+  }
+  .align-right {
+    text-align: right;
+  }
+
+  .table-notes {
+    margin: 0;
+    padding: 0.6rem 1rem 0.75rem 2rem;
+    border-top: 1px solid var(--border);
+    font-size: 0.875rem;
+    color: var(--text-muted);
+  }
+
+  /* --- Equations & constants ------------------------------------------------------------ */
+  .equation {
+    margin: 0 0 1.25rem;
+  }
+  .equation-name {
+    font-weight: 600;
+  }
+  .equation-desc {
+    margin: 0.25rem 0;
+  }
+  .equation-where {
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    gap: 0.2rem 0.75rem;
+    margin: 0.5rem 0 0;
+    dd {
+      margin: 0;
+    }
+  }
+
+  /* --- Callouts ------------------------------------------------------------------------- */
+  .callout {
+    --callout-color: var(--callout-note);
+    max-width: 50rem;
+    margin: 0 0 1.5rem;
+    padding: 0.85rem 1.1rem 0.25rem;
+    border: 1px solid color-mix(in srgb, var(--callout-color) 30%, var(--border));
+    border-left: 4px solid var(--callout-color);
+    border-radius: var(--radius);
+    background: color-mix(in srgb, var(--callout-color) 6%, var(--bg-raised));
+    .prose {
+      max-width: none;
+    }
+  }
+  .callout-insight {
+    --callout-color: var(--callout-insight);
+  }
+  .callout-theorem {
+    --callout-color: var(--callout-theorem);
+  }
+  .callout-derivation {
+    --callout-color: var(--callout-derivation);
+  }
+  .callout-title {
+    margin: 0 0 0.4rem;
+    color: var(--callout-color);
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+
+  /* --- Figures & embeds --------------------------------------------------------------------- */
+  .figure {
+    margin: 0 0 1.75rem;
+    img {
+      display: block;
+      border-radius: var(--radius-sm);
+      background: #fff;
+    }
+    figcaption {
+      margin-top: 0.4rem;
+      font-size: 0.875rem;
+      color: var(--text-muted);
+    }
+  }
+
+  .embed iframe {
+    display: block;
+    width: 100%;
+    height: 80vh;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    resize: vertical;
+  }
+
+  /* --- Front page table of contents --------------------------------------------------------- */
+  .toc-subject {
+    margin-bottom: 2.5rem;
+    > h2 {
+      margin: 0 0 1rem;
+      font-size: 1.6rem;
+      scroll-margin-top: 1rem;
+    }
+  }
+  .toc-groups {
+    columns: 17rem auto;
+    column-gap: 2rem;
+  }
+  .toc-group {
+    break-inside: avoid;
+    margin-bottom: 1.25rem;
+    h3 {
+      margin: 0 0 0.35rem;
+      font-size: 1rem;
+    }
+  }
+  .toc-subject ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    a {
+      display: block;
+      padding: 0.15rem 0;
+      color: var(--text);
+      text-decoration: none;
+      font-size: 0.925rem;
+      &:hover {
+        color: var(--link);
+        text-decoration: underline;
+      }
+    }
+  }
+}

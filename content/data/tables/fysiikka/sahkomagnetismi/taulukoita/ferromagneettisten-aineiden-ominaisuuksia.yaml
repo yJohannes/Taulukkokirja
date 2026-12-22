@@ -1,0 +1,13 @@
+head:
+  - [Aine, {v: Suhteellinen permeabiliteetti $\mu_r$, colspan: 2}, Suurin magneetti­vuon tiheys]
+  - [Koostumus $(\%)$, Alussa, Suurin, '$\text{T}$']
+rows:
+  - ['rauta $\text{Fe } 99{,}9$', $250$, $5\ 350$, '$1{,}0$']
+  - ['valurauta $\text{Fe } 97 \text{ C }3$', $50$, $700$, –]
+  - ['piiteräs $\text{Fe } 96 \text{ Si } 4$', $500$, $7\ 000$, '$2{,}0$']
+  - ['hyperm $\text{Fe } 50 \text{ Ni } 50$', $5\ 000$, $40\ 000$, '$1{,}6$']
+  - ['megaperm $\text{Fe } 45 \text{ Ni } 45 \text{ Mn } 10$', $3\ 300$, $68\ 000$, '$0{,}9$']
+  - ['permalloy $\text{Ni } 75 \text{ Fe } 25$', $10\ 000$, $105\ 000$, '$1{,}1$']
+  - ['myymetalli $\text{Ni } 75 \text{ Fe } 18 \text{ Cu } 5 \text{ Cr } 2$', $20\ 000$, $100\ 000$, '$1{,}2$']
+  - ['supermalloy $\text{Ni } 79 \text{ Fe } 15{,}7 \text{ Mo } 5 \text{ Mn } 0{,}3$', $100\ 000$, $800\ 000$, '$0{,}8$']
+  - ['ferriitti $\text{Mn}_{1/2}\text{Zn}_{1/2}\text{Fe}_2\text{O}_4$', $2\ 000$, $5\ 500$, '$0{,}4$']

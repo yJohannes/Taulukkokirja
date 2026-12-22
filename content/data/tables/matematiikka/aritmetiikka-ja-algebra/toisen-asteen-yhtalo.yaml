@@ -1,0 +1,13 @@
+rows:
+  - [$pq$ -muoto, $x^2 + px + q = 0$]
+  - [$pq$ ratkaisukaava, '$x = -\frac{p}{2} \pm \sqrt{\left(\frac{p}{2}\right)^2 - q}$']
+  - [normaalimuoto, '$ax^2+bx+c=0$, $a \neq 0$']
+  - [ratkaisukaava, '$x=\dfrac{-b\pm \sqrt{{{b}^{2}}-4ac}}{2a}$']
+  - [diskriminantti, $D=b^2-4ac$]
+  - [{v: 'Jos $D > 0$, niin', rowspan: 2}, '$x_1=\dfrac{-b+ \sqrt{D}}{2a}$']
+  - ['$x_2=\dfrac{-b- \sqrt{D}}{2a}$']
+  - ['Jos $D=0$, niin', '$x=-\dfrac{b}{2a}$']
+  - ['Jos $D<0$, niin', ei reaalisia ratkaisuja]
+  - [tekijöihin jako nollakohtien avulla, '$a{{x}^{2}}+bx+c=a(x-{{x}_{1}})(x-{{x}_{2}})$']
+  - [juurien summa, '${{x}_{1}}+{{x}_{2}}=-\dfrac{b}{a}$']
+  - [juurien tulo, '${{x}_{1}}{{x}_{2}}=\dfrac{c}{a}$']

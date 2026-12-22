@@ -1,0 +1,5 @@
+blocks:
+  - text: $$(a+b)^n=\sum_{k=0}^n\left(\begin{matrix} n\\k \end{matrix}\right)a^{n-k}b^k$$
+  - heading: Esimerkki
+    level: 2
+  - table: matematiikka/todennakoisyyslaskenta-ja-tilastotiede/kombinatoriikka/newtonin-binomikaava

@@ -1,0 +1,17 @@
+blocks:
+  - heading: Lämmönsiirtymismekanismeja
+    level: 2
+  - text: |-
+      - kuljetus eli konvektio
+      - johtuminen
+      - säteily
+
+      Lämpöä siirtyy **vapaasti** johtumalla. Lämmön siirtyminen on **pakotettua** konvektiolla.
+  - heading: Suureita
+    level: 2
+  - text: |-
+      - **Lämmönläpäisykerroin** kertoo miten paljon lämpöä siirtyy
+      - **Ominaislämpökapasiteetti** kertoo miten nopeasti lämpötilaerot tasoittuvat
+  - heading: Muuta
+    level: 2
+  - text: Metalli on hyvä lämmönjohde, koska metallihilan elektronit ovat delokalisoituneet ja näin pääsevät liikkumaan. Tällöin on kyse elektronien mukana kulkeutuvasta energiasta eli konvektiosta. Sopimuksen mukaan kovektiosta puhutaan vain, kun molekyylit pääsevät joukolla liikkumaan. Elektronien liike on paljon tehokkaampi tapa siirtää energiaa kuin atomien värähtelyjen avulla tapahtuva.

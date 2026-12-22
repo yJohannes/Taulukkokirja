@@ -1,0 +1,5 @@
+rows:
+  - [joko $a < b$ tai $a=b$ tai $a>b$]
+  - ['jos $a < b$ ja $b < c$, niin $a < c$']
+  - [ehdot $a < b$ ja $a+c < b+c$ ovat yhtäpitäviä]
+  - ['jos $a > 0$ ja $b > 0$, niin $ab > 0$']

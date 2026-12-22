@@ -1,0 +1,10 @@
+blocks:
+  - text: |-
+      Jatkuvan satunnaismuuttujan $X$ arvojoukko olkoon väli $E=[a,b]$. Kun $A=[c,d] \subset E$, niin $X \in A$ eli $c \leq X \leq d$ on tapahtuma. Satunnaismuuttujan $X$ tiheysfunktiolle $f$ pätee:
+
+      - $\forall x \in E \text{: } f(x) \geq 0$
+      - $\int_a^bf(x)\ \text{d}x=1$ (jos $E=\mathbb{R}$, niin $\int_{-\infty}^{\infty}f(x)\ \text{d}x=1$)
+  - table: matematiikka/todennakoisyyslaskenta-ja-tilastotiede/jatkuva-todennakoisyysjakauma
+  - heading: Jatkuvia jakaumia
+    level: 2
+  - table: matematiikka/todennakoisyyslaskenta-ja-tilastotiede/jatkuva-todennakoisyysjakauma-2

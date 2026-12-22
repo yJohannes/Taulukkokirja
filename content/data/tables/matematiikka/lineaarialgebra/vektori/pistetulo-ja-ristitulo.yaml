@@ -1,0 +1,19 @@
+head:
+  - v: Ristitulon ominaisuuksia
+    colspan: 3
+rows:
+  - [välinen kulma, '$\cos (\bar{a}, \bar{b}) = \dfrac{\bar{a}\cdot \bar{b}}{\left| \bar{a} \right| \left| \bar{b} \right|}$', '']
+  - [ristitulo, '$\bar{a}\times\bar{b}=\left|\bar{a}\right|\left|\bar{b}\right|\sin(\bar{a}{,}\ \bar{b})\bar{e}=\begin{vmatrix} \bar{i}&\bar{j}&\bar{k}\\ a_x&a_y&a_z\\ b_x&b_y&b_z \end{vmatrix} \text{, }\left| \bar{e} \right|=1$', '![Cross Product](images-unlicensed/math/vectors/cross_product2.png)']
+  - [skalaarikolmitulo, '$\bar{a}\cdot \bar{b}\times \bar{c}=\bar{a}\times \bar{b}\cdot \bar{c}=\overline{abc}= \begin{vmatrix} {{a}_{x}} & {{a}_{y}} & {{a}_{z}} \\ {{b}_{x}} & {{b}_{y}} & {{b}_{z}} \\ {{c}_{x}} & {{c}_{y}} & {{c}_{z}}\end{vmatrix}$', '']
+  - [kiertosääntö, '$\bar{a}\times \bar{b}\cdot \bar{c}=\bar{b}\times \bar{c}\cdot \bar{a}=\bar{c}\times \bar{a}\cdot \bar{b}$', koska vektorit virittävät saman särmiön]
+  - [vaihtosääntö, '$\bar{a}\times \bar{b}\cdot \bar{c}=\bar{a}\cdot \bar{b}\times \bar{c}$', saadaan vaihtamalla tekijöiden järjestys kiertosäännön keskimmäisessä pistetulossa]
+  - [huom., '$\bar{a}\times \bar{a}=\bar{0}$', '']
+  - [suunnikkaan ala, '$A=\left| \bar{a}\times \bar{b} \right|$', '']
+  - [kolmion ala, '$A= \frac{1}{2} \left| \bar{a}\times \bar{b} \right|$', '']
+  - [särmiön tilavuus, '$V_1=\left|\overline {abc}\right|$', '![Scalar Triple Product](images-unlicensed/math/vectors/triple_prod.png)']
+  - [tetraedrin tilavuus, '$V_2=\frac{1}{6} \left|\overline{abc}\right|$', '![Scalar Triple Product Tetrahedron](images-unlicensed/math/vectors/triple_prod_tetra.png)']
+  - [yhdensuuntaisuus, '$\bar{a}=t\bar{b},\ t\in \mathbb{R}$', '']
+  - ['', '$\bar{a}\times \bar{b}=\bar{0}$', '']
+  - [vektorit samassa tasossa, '$\overline{abc}=0$', '']
+  - [{v: vektorikolmitulo, rowspan: 2}, $\overline a \times (\overline b \times \overline c) = (\overline a \cdot \overline c)\overline b - (\overline a \cdot \overline b)\overline c$, '']
+  - [$(\overline a \times \overline b) \times \overline c = (\overline a \cdot \overline c)\overline b - (\overline b \cdot \overline c)\overline a$, '']

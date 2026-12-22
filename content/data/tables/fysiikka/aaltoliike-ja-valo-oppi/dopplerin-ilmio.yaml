@@ -1,0 +1,3 @@
+rows:
+  - [aaltolähde liikkuu, '$f={{f}_{0}}\dfrac{v}{v\pm {{v}_{\text{l}}}}$']
+  - [havaitsija liikkuu, '$f={{f}_{0}}\dfrac{v\pm {{v}_{\text{h}}}}{v}$']

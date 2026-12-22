@@ -1,0 +1,6 @@
+head:
+  - Nimi
+  - Kaava
+  - Selitys
+rows:
+  - [???, '$a^n-b^n=\left(a-b\right)\left(a^{n-1}+a^{n-2}b+a^{n-3}b^2+\ldots +ab^{n-2}+ab^{n-1}\right)$ $=\left(a-b\right)\sum _{i=1}^na^{n-i}b^{i-1}$', 'Sovittu, että $a^0=1=b^0$ myös, kun $a=0$ tai $b=0$']

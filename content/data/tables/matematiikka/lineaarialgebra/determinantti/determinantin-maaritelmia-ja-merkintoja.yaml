@@ -1,0 +1,21 @@
+head:
+  - Nimi
+  - Merkintä/Määritelmä
+  - Selite
+rows:
+  - [matriisin $B$ determinantti, '$\det B$, $\text{det}\left(B\right)$', '']
+  - [kaksirivinen determinantti, '$\left|\begin{matrix} a&b\\ c&d \end{matrix}\right|=ad-bc$', '']
+  - [kolmirivinen determinantti, '$\left| \begin{matrix} a & b & c \\ d & e & f \\ g & h & i \\ \end{matrix} \right|=a\left| \begin{matrix} e & f \\ h & i \\ \end{matrix} \right|-b\left| \begin{matrix} d & f \\ g & i \\ \end{matrix} \right|+c\left| \begin{matrix} d & e \\ g & h \\ \end{matrix} \right|$', '']
+  - ["Sarrus'n sääntö (\\[sarý:\\])", '$\left|\begin{matrix} a_1&a_2&a_3\\ b_1&b_2&b_3\\ c_1&c_2&c_3 \end{matrix}\right|\begin{matrix} a_1&a_2\\ b_1&b_2\\ c_1&c_2 \end{matrix}$ $=a_1b_2c_3+a_2b_3c_1+a_3b_1c_2-a_3b_2c_1-a_1b_3c_2-a_2b_1c_3$', Lasketaan yhteen kaikki päälävistäjän suuntaiset kolmoistulot sekä vähennetään sivulävistäjän suuntaiset kolmoistulot]
+  - [$n \times n$ -determinantti, '$\left|\begin{matrix} a_{11}&a_{12}&\ldots &a_{1n}\\ a_{21}&a_{22}&\ldots &a_{2n}\\ \vdots &\vdots &\ddots &\vdots \\ a_{n1}&a_{n2}&\ldots &a_{nn} \end{matrix}\right|$', 1. alaindeksi ilmaisii *vaakarivin* (vr) <br>2. alaindeksi *pystyrivin* (pr)]
+  - [Lävistäjämatriisin determinantti, '$\left|\begin{matrix} a&0&0\\ 0&b&0\\ 0&0&c \end{matrix}\right|=abc$', '']
+  - [<ul><li>Lisäksi kaikissa asennoissa pätee</li></ul>, '$\left|\begin{matrix} a&n&m\\ 0&b&k\\ 0&0&c \end{matrix}\right|=abc$', '']
+  - [alideterminantti eli minori (minor), '$M_{ij}$ <br>Esimerkki $a_{23}$ :n alideterminantti <br>$\left|\begin{matrix} a_{11}&a_{12}&a_{13}&a_{14}\\ a_{21}&a_{22}&a_{23}&a_{24}\\ a_{31}&a_{32}&a_{33}&a_{34}\\ a_{41}&a_{42}&a_{43}&a_{44} \end{matrix}\right|\to \left|\begin{matrix} a_{11}&a_{12}&&a_{14}\\ &&&\\ a_{31}&a_{32}&&a_{34}\\ a_{41}&a_{42}&&a_{44} \end{matrix}\right|\to \left|\begin{matrix} a_{11}&a_{12}&a_{14}\\ a_{31}&a_{32}&a_{34}\\ a_{41}&a_{42}&a_{44} \end{matrix}\right|$', poistetaan *i*:s vaakarivi ja *j*:s pystyrivi]
+  - ['', '$M_{ij}=\text{det}(A_{ij})$', '']
+  - ['alkion $a_{ij}$ komplementti', '$A_{ij}=(-1)^{i+j}M_{ij}$', 'alideterminantti varustettuna etumerkillä $(-1)^{i+j}$']
+  - [(eng.) kofaktori (cofactor), '$C_{ij}=A_{ij}$', '']
+  - [komplementtien etumerkit, '$\left|\begin{matrix} +&-&+&-\\ -&+&-&+\\ +&-&+&-\\ -&+&-&+ \end{matrix}\right|$', '$(-1)^{i+j}$, (päälävistäjä aina +)']
+  - [2-rivisen determinantin alideterinantti, '$\text{det} \left|\begin{matrix} -5 \end{matrix}\right|=-5$', Arvoksi sovittu alkion arvo.]
+  - [Laplace'n laajennus eli determinantin $D$ määrittäminen kehittämällä se vaaka- tai pystyrivin mukaan, 'Esim. kolmas vaakarivi $3 \times 3$ -determinantti: <br>$D=a_{31}A_{31}+a_{32}A_{32}+a_{33}A_{33}$', '']
+  - ['', '$D=\sum _{i=1}^na_{ij}A_{ij}=\sum _{j=1}^na_{ij}A_{ij}$', '']
+  - ['', '$D=\sum _{i=1}^n\left(-1\right)^{^{i+j}}a_{ij}M_{ij}=\sum _{j=1}^n\left(-1\right)^{^{i+j}}a_{ij}M_{ij}$', '']

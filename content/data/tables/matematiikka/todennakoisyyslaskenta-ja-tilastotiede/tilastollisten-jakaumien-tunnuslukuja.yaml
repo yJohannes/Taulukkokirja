@@ -1,0 +1,15 @@
+head:
+  - Tunnusluku
+  - Yksittäiset havainnot
+  - Luokitellut havainnot
+rows:
+  - [havainnot, '${{x}_{1}},\ {{x}_{2}},\ \ldots ,\ {{x}_{n}}$ <br>havaintojen lukumäärä<br>$n$', '$x_1\ (f_1\text{ kpl}),\ x_2\ (f_2\text{ kpl}),\ \ldots ,\ {{x}_{k}}\ (f_k\text{ kpl})$<br>${{f}_{1}}+{{f}_{2}}+\cdots +{{f}_{k}}=n$']
+  - [keskiarvo, '$\bar{x}=\dfrac{\sum_{i=1}^{n}{{{x}_{i}}}}{n}$', '$\bar{x}=\dfrac{\sum_{i=1}^{k}{{{f}_{i}}{{x}_{i}}}}{\sum_{i=1}^{k}{{{f}_{i}}}}$']
+  - [keskihajonta, '${{s}_{n}}=\sqrt{\dfrac{\sum_{i=1}^{n}{{{({{x}_{i}}-\bar{x})}^{2}}}}{n}}$', '${{s}_{n}}=\sqrt{\dfrac{\sum_{i=1}^{k}{{{f}_{i}}{{({{x}_{i}}-\bar{x})}^{2}}}}{n}}$']
+  - [otoskeskihajonta, '${{s}_{n-1}}=\sqrt{\dfrac{\sum_{i=1}^{n}{{{({{x}_{i}}-\bar{x})}^{2}}}}{n-1}}$', '${{s}_{n-1}}=\sqrt{\dfrac{\sum_{i=1}^{k}{{{f}_{i}}{{({{x}_{i}}-\bar{x})}^{2}}}}{n-1}}$']
+  - [keskipoikkeama, '$\text{M.D.}=\dfrac{\sum_{i=1}^n\left|x_i-\bar{x}\right|}{n}$', '$\text{M.D.}=\dfrac{\sum_{i=1}^kf_i\left|x_i-\bar{x}\right|}{n}$']
+  - [moodiluokka, 'Luokka, jolla on suurin frekvenssi.', '']
+  - [mediaaniluokka, 'Luokka, jonka summafrekvenssi ensimmäisenä saavuttaa 50 %:n rajan.', '']
+  - [vaiheluväli, '$\Delta$, jakauman suurimman ja pienimmän luvun erotus', '']
+  - [varianssi, keskihajonnan neliö $s^2$, '']
+  - [keskiarvon keskivirhe, '${{s}_{{\bar{x}}}}=\dfrac{s}{\sqrt{n}}$', '']

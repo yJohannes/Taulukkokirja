@@ -1,0 +1,66 @@
+blocks:
+  - heading: Tavalliset alkuluvut (primes)
+    level: 2
+  - text: |-
+      - Määritelmä: Luku, joka on suurempi kuin 1 ja jaollinen vain ykkösellä ja itsellään.
+      - $2, 3, 5, 7, 11, 13, 17, ...$
+  - heading: Suhteellisesti alkuluvut (coprimes)
+    level: 2
+  - text: |-
+      - Kaksi (tai useampi) kokonaislukua ovat suhteellisesti alkulukuja, jos niiden suurin yhteinen tekijä on 1.
+      - $(8, 15), (9, 28)$
+      - luvut eivät itse tarvitse olla alkulukuja
+  - heading: Puolialkuluvut (semiprimes)
+    level: 2
+  - text: |-
+      - Luku, joka on kahden alkuluvun (ei välttämättä eri) tulo.
+      - $4 = 2×2, 6 = 2×3, 9 = 3×3, 15 = 3×5$
+      - Käytetään esimerkiksi RSA-salauksessa, koska isojen puolialkulukujen tekijöihin jako on vaikeaa.
+  - heading: Kaksoisalkuluvut (twin primes)
+    level: 2
+  - text: |-
+      - Kaksi alkulukua, joiden ero on 2.
+      - $(3, 5), (5, 7), (11, 13), (17, 19)$
+  - heading: Sisarusalkuluvut (cousin primes)
+    level: 2
+  - text: |-
+      - Kaksi alkulukua, joiden ero on 4.
+      - $(3, 7), (7, 11), (13, 17)$
+  - heading: Serkusalkuluvut (sexy primes)
+    level: 2
+  - text: |-
+      - Kaksi alkulukua, joiden ero on 6.
+      - $(5, 11), (7, 13), (11, 17)$
+  - heading: Mersennen alkuluvut
+    level: 2
+  - text: |-
+      - Muotoa $M_p = 2^p - 1$, missä $p$ on alkuluku.
+      - $2^2 - 1 = 3, 2^3 - 1 = 7, 2^5 - 1 = 31$
+  - heading: Fermat'n alkuluvut
+    level: 2
+  - text: |-
+      - Muotoa $F_n = 2^{2^n} + 1$
+      - $F₀ = 3, F₁ = 5, F₂ = 17, F₃ = 257$
+  - heading: Sophie Germain -alkuluvut
+    level: 2
+  - text: |-
+      - Alkuluku $p$, jonka tapauksessa myös $2p+1$ on alkuluku.
+      - $2 → 5, 3 → 7, 5 → 11, 11 → 23$
+  - heading: Chen-alkuluvut
+    level: 2
+  - text: |-
+      - Alkuluku $p$, jolle $p+2$ on alkuluku tai puolialkuluku.
+      - $3 → 5, 5 → 7, 7 → 9 (3×3)$
+  - heading: Gaussin alkuluvut (Gaussian primes)
+    level: 2
+  - text: |-
+      - Kompleksilukuja muotoa $a + bi$, jotka ovat alkulukuja kompleksilukujen joukossa.
+      - $3 + 0i, 1 + 2i, 2 + i$
+  - heading: Wilsonin alkuluvut
+    level: 2
+  - text: '- Alkuluku $p$, joka toteuttaa Wilsonin lauseen: $(p - 1)! \equiv -1\ (\text{mod}\ p)$'
+  - heading: Probabilistiset alkuluvut
+    level: 2
+  - text: |-
+      - Lukuja, joiden alkuluvuksi olemista testataan todennäköisyyteen perustuvilla algoritmeilla.
+      - Esimerkiksi Miller–Rabin- ja Fermat-testit.

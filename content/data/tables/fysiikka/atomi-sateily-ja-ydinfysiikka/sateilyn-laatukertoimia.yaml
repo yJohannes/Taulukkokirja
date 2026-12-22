@@ -1,0 +1,7 @@
+head:
+  - Suure
+  - Kaava/tunnus
+rows:
+  - [annosekvivalentti, $H = QD$]
+  - [absorboitunut annos, $D$]
+  - [laatukerroin, $Q$]

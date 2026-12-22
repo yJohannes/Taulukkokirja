@@ -1,0 +1,3 @@
+rows:
+  - [kulmakerroin, '$b=\dfrac{n\Sigma {{x}_{i}}{{y}_{i}}-(\Sigma {{x}_{i}})(\Sigma {{y}_{i}})}{n\Sigma {{x}_{i}}^{2}-{{(\Sigma {{x}_{i}})}^{2}}}$']
+  - [vakio, '$a=\dfrac{\Sigma {{y}_{i}}-b\Sigma {{x}_{i}}}{n}$']

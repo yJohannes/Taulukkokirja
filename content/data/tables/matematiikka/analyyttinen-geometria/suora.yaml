@@ -1,0 +1,16 @@
+head:
+  - Nimi
+  - Kaava
+rows:
+  - ['**parametrimuoto**', '$\begin{cases} x=x_0+ts_x\\ y=y_0+ts_y \end{cases},\ t \in \mathbb{R}$']
+  - ['**normaalimuoto**', $ax+by+c=0$]
+  - [pisteen etäisyys suorasta, '$d=\dfrac{\left| a{{x}_{0}}+b{{y}_{0}}+c \right|}{\sqrt{{{a}^{2}}+{{b}^{2}}}}$']
+  - [normaalivektori, '$\bar{n}=a\bar{i}+b\bar{j}$']
+  - [suuntavektori, '$\bar{s}=b\bar{i}-a\bar{j}$']
+  - ['**ratkaistu muoto**', $y=kx+b$]
+  - [suuntavektori, '$\bar{s}=\bar{i}+k\bar{j}$']
+  - [suuntakulma, '$\alpha \in \ ]-90°, +90°]$']
+  - [kulmakerroin, $k=\tan \alpha$]
+  - ['', $kk_n = -1$]
+  - [suorien välinen kulma, '$\tan \varphi =\left| \dfrac{{{k}_{1}}-{{k}_{2}}}{1+{{k}_{1}}{{k}_{2}}} \right|$']
+  - ['', '$\cos \varphi =\dfrac{\left| {{{\bar{s}}}_{1}}\cdot {{{\bar{s}}}_{2}} \right|}{\left| {{{\bar{s}}}_{1}} \right|\,\left| {{{\bar{s}}}_{2}} \right|}=\dfrac{\left| {{{\bar{n}}}_{1}}\cdot {{{\bar{n}}}_{2}} \right|}{\left| {{{\bar{n}}}_{1}} \right|\,\left| {{{\bar{n}}}_{2}} \right|}$']

@@ -1,0 +1,10 @@
+head:
+  - Laji
+  - $Q$
+rows:
+  - ['gamma- ja röntgensäteily (alle $3 \text{ MeV}$)', $1$]
+  - ['beetasäteily (alle $3 \text{ MeV}$)', $1$]
+  - [termiset neutronit, $3$]
+  - ['protonit ja nopeat neutronit (alle $10 \text{ MeV}$)', $10$]
+  - [alfasäteily, $20$]
+  - [raskaat atomiosaset, $20$]

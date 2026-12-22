@@ -1,0 +1,7 @@
+blocks:
+  - text: |-
+      Suljetun alueen päissä on männät 1 ja 2. <br>$p_1 = p_2$ eli $\frac {F_1} {A_1} = \frac {F_2} {A_2}$
+
+      Mäntiin kohdistuneiden voimien tekemä työ <br>$W_1 = W_2$ <br>$F_1 x_1 = F_2 x_2$ <br>$x_2 = \frac{F_1 x_1}{F_2}$
+
+      Mikä voimassa voitetaan, se matkassa hävitään.

@@ -1,0 +1,7 @@
+blocks:
+  - text: |-
+      - **Tilavuusvirta** on putken poikkileukkauksen läpi aikayksikössä virrannut, tilavuusyksikössä ilmoitettu nestemäärä
+         - $q_V=\frac{\Delta V}{\Delta t}=\frac{A\Delta s}{\Delta t}=Av$
+      - **Jatkuvuusyhtälö** $A_1 v_1 = A_2 v_2$
+
+      - **Tilavuusvirran tiheys** $J_V = \frac{q_V}{A}=\frac{AV}A=v$

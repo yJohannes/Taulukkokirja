@@ -1,5 +1,9 @@
-data_manipulation/
 node_modules/
-public/img-unlicensed/
+dist/
+coverage/
 temp/
-public/vendor/bootstrap/
+data_manipulation/
+
+# Images that cannot be redistributed: personal local use only
+content/images-unlicensed/
+legacy/public/img-unlicensed/

@@ -1,0 +1,5 @@
+blocks:
+  - table: matematiikka/todennakoisyyslaskenta-ja-tilastotiede/kahden-diskreetin-muuttujan-tilastollinen-jakauma
+  - heading: Regressiosuoran $y=bx+a$ sovitus pistejoukkoon
+    level: 2
+  - table: matematiikka/todennakoisyyslaskenta-ja-tilastotiede/kahden-diskreetin-muuttujan-tilastollinen-jakauma-2

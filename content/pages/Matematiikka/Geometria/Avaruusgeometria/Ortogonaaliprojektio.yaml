@@ -1,0 +1,6 @@
+title: Ortogonaaliprojektio (kohtisuora projektio)
+blocks:
+  - text: |-
+      Janan $a$ projisio $a'$ tasolla: $a'=a\cos \alpha$
+
+      Tasolla $T$ olevan alueen pinta-alan $A$ kohtisuoran projektion ala $A'$ tasolla $T'$: $A'=A\cos \alpha$ <br>Perustelu: alue $A$ jaetaan äärettömän moneksi suorakulmaiseksi liuskoiksi.

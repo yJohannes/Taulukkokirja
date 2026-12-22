@@ -1,0 +1,18 @@
+head:
+  - Pintojen aineet
+  - Lepokitkakerroin $\mu_0$
+  - Liukukitkakerroin $\mu$
+rows:
+  - [alumiini-alumiini, '$1{,}4$', '$1{,}4$']
+  - [kumi-asfaltti, '$0{,}9$', '$0{,}5-0{,}8$']
+  - [kupari-kupari, '$1{,}6$', '$0{,}8$']
+  - [nikkeli-nikkeli, '$1{,}1$', '$0{,}53$']
+  - [pronssi-pronssi, '$0{,}28$', '$0{,}2$']
+  - [puu-metalli, '$0{,}5-0{,}6$', '$0{,}3$']
+  - [puu-puu, '$0{,}4-0{,}7$', '$0{,}35$']
+  - [teflon-teflon, '$0{,}04$', '$0{,}04$']
+  - [teräs-jää, '$0{,}027$', '$0{,}014$']
+  - [teräs-kupari, '$0{,}5$', '$0{,}3$']
+  - [teräs-lyijy, '$0{,}95$', '$0{,}5$']
+  - [teräs-pronssi, '$0{,}2$', '$0{,}18$']
+  - [teräs-teräs, '$0{,}78$', '$0{,}42$']

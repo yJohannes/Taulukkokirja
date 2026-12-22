@@ -1,0 +1,11 @@
+head:
+  - Suure, kaava
+  - Kaava
+  - Yksikkö
+  - Selite
+rows:
+  - [hydrostaattinen paine, $p=h\rho g$, '', '']
+  - [noste, $N=\rho V g$, '', '']
+  - [pintajännitys, $\sigma$, '$\frac{\text{N}}{\text{m}}$, $\frac{\text{J}}{\text{m}^2}$', '']
+  - [pintajännityksen voima, $F=\sigma l$, '', '$l$ on rajapinnan pituus eli reunaviiva, jonka ympärillä pintajännitys vaikuttaa.']
+  - [pintajännityksen energia, $E=\sigma A$, '', $A$ on pintajännityksen vaikutusala.]

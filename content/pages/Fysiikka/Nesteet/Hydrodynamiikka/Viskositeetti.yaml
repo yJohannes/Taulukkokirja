@@ -1,0 +1,9 @@
+blocks:
+  - text: |-
+      Nesteiden juoksevuutta luonnehtivaa ominaisuutta kutsutaan **viskositeetiksi**.
+
+      Viskositeetti voidaan mitata koejärjestellä, jossa kahden yhtensuuntaisen levyn välissä on tutkittavaa nestettä kerros $\Delta y$. Kun päälimmäistä levyä vedetään voimalla $F$, levy liikkuu nopeudella $\Delta v$. Kokeellisesti monille nesteille voidaan todeta, että $\Delta v \sim F$ sekä $\Delta v \sim \frac{1}{A}$ Nopeuden $\Delta v$ verrannollisuus suhteeseen $\tau = \frac{F}{A}$ perustuu siihen, että levyn pinta-alan kaksinkertaistuessa tulee myös vetävän voiman kaksinkertaistua, jotta nopeus pysyy vakiona. Täten $\Delta v \sim \tau \Delta y$. Geometristen tekijöiden lisäksi nopeuteen vaikuttaa neste itse. Tätä nopeuteen vaikuttavaa ominaisuutta kutsutaan viskositeeksi.
+
+      **Newtonin viskositeettilaki**: $\tau = \eta \frac{\Delta v}{\Delta y}$ $[\tau]=\text{Pa}$. Suhdetta $\tau = \frac{F}{A}$ kutsutaan **leikkausjännitykseksi**. $[\eta] = \text{Pa} \cdot \text{s}$. Yksinkertaisia nesteitä joille laki pätee ja $\eta$ on vakio kutsutaan **Newtonin nesteiksi**.
+
+      Edellä määritelty viskositeetti on <b>dynaaminen viskositeetti.</b> **Kinemaattinen viskositeetti on** $\nu = \frac{\eta}{\rho}$. $[\nu] = \frac{\text{m}^2}{\text{s}}$

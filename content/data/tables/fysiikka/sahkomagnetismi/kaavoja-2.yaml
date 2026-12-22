@@ -1,0 +1,6 @@
+head:
+  - Suure, laki, määritelmä
+  - Kaava
+rows:
+  - [Larmorin kaava/ <br>kiihtyvän varatun hiukkasen säteilyteho, '$P = \dfrac{2}{3}\dfrac{q^2a^2}{4\pi \epsilon_0 c^3}$']
+  - [Sähkömagneettisen aaltoliikkeen nopeus tyhjiössä, '$c=\dfrac{1}{\sqrt{{{\varepsilon }_{0}}{{\mu }_{0}}}}$']

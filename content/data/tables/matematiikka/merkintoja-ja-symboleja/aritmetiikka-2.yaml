@@ -1,0 +1,9 @@
+head:
+  - Merkintä
+  - Tarkoittaa
+rows:
+  - ['$\max{A}$', joukon *A* suurin luku]
+  - ['$\min{A}$', joukon *A* pienin luku]
+  - [$n(A)$, joukon *A* alkioiden lukumäärä]
+  - ['$\sim\ \text{tai}\ \propto$', verrannollinen]
+  - [$≙$, 'vastaa (esim. kartalla $1\text{ cm} ≙ 200 \text{ m}$ maastossa)']

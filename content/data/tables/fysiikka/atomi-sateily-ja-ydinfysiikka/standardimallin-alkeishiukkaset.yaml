@@ -1,0 +1,35 @@
+head:
+  - Ryhmä
+  - Hiukkanen
+  - Merkki
+  - Sähkövaraus $e$
+  - Spin
+  - Massa $\text{MeV/}c^2$
+rows:
+  - [{v: '**Vuorovaikutusten välittäjähiukkaset**', colspan: 6}]
+  - ['', gravitoni (?), '', '', $2$, $0$]
+  - ['', fotoni, $\gamma$, $0$, $1$, $0$]
+  - ['', gluoni, '$\text{g}$', $0$, $1$, $0$]
+  - ['', välibosoni, '$\text{W}^+,\ \text{W}^-$', '$+1, -1$', $1$, '$80{,}369 \cdot 10^3$']
+  - ['', välibosoni, '$\text{Z}^0$', $0$, $1$, '$91{,}188 \cdot 10^3$']
+  - [{v: '**Kvarkit**', colspan: 6}]
+  - ['', ylös (up), '$\text{u}$', $+2/3$, $1/2$, '$2{,}2$']
+  - ['', alas (down), '$\text{d}$', $-1/3$, $1/2$, '$4{,}7$']
+  - ['', lumo (charm), '$\text{c}$', $+2/3$, $1/2$, $1 \ 273$]
+  - ['', outo (strange), '$\text{s}$', $-1/3$, $1/2$, '$93{,}5$']
+  - ['', huippu/totuus (top/truth), '$\text{t}$', $+2/3$, $1/2$, $173\ 000$]
+  - ['', pohja/kauneus (bottom/beauty), '$\text{b}$', $-1/3$, $1/2$, $4\ 180$]
+  - [{v: '**Leptonit**', colspan: 6}]
+  - ['', elektroni, '$\text{e}^-$', $-1$, $1/2$, '$0{,}510\ 999$']
+  - ['', elektronin neutriino, '$\nu_\text{e}$', $0$, $1/2$, '$< 0{,}8\cdot 10^{-6}$']
+  - ['', myoni, $\mu^-$, $-1$, $1/2$, '$105{,}658$']
+  - ['', myonin neutriino, '$\nu_{\mu}$', $0$, $1/2$, '$< 0{,}19$']
+  - ['', tau, $\tau^-$, $-1$, $1/2$, '$1 \ 776{,}9$']
+  - ['', taun neutriino, '$\nu_{\tau}$', $0$, $1/2$, '$< 18{,}2$']
+  - [{v: '<b>Mittabosonit (engl. gauge bosons, vector bosons)</b>', colspan: 6}]
+  - ['', gluoni, '$\text{g}$', $0$, $1$, $0$]
+  - ['', fotoni, $\gamma$, $0$, $1$, $0$]
+  - ['', Z-bosoni, $Z$, $0$, $1$, $91 188$]
+  - ['', W-bosoni, $W$, $\pm 1$, $1$, '$80369{,}2$']
+  - [{v: '**Skalaaribosonit**', colspan: 6}]
+  - ['', Higgsin bosoni, '$\text{H}$', $0$, $0$, $125\ 200$]

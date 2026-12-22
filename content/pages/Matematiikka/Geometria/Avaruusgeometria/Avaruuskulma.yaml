@@ -1,0 +1,7 @@
+blocks:
+  - text: |-
+      Suljettu kartiopinta rajoittaa avaruuskulman $\omega$. Jos sitä leikataan pallolla, jonka keskipiste on kartion kärjessä ja säde on $r$, niin kulman $\omega$ suuruus **steradiaaneissa** on leikkauspinnan alan $A$ suhde säteen neliöön $r^2$.
+
+      ts. $\boxed{\omega = \frac{A}{r^2}}$
+
+      Koska koko pallon ala on $4 \pi r^2$, niin **täysi avaruuskulma** $=4\pi$ steradiaania. Jos kartiopinta muodostuu tasopinnoista (jolloin kartiota sanotaan yleensä pyramidiksi), niin avaruuskulmaa sanotaan **sopeksi**. Esimerkiksi huoneessa kahden seinän ja katon rajaama soppi on suuruudeltaan $\pi / 2\ \text{sr}$, sillä 8:sta tällaisesta sopesta muodostuu täysi kulma.

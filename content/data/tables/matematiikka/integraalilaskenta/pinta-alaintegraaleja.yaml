@@ -1,0 +1,7 @@
+head:
+  - Kaava
+  - Selite
+rows:
+  - ['$A=\int_a^b\left|f(x)\right|\text{d}x=\int_a^cf(x)\text{d}x-\int_c^bf(x)\text{d}x$', kuvaajan ja x-akselin välinen pinta-ala]
+  - ['$A=\int_a^b\left[f(x)-g(x)\right]\text{d}x$', kuvaajien välinen pinta-ala]
+  - ["$A=2\\pi \\int_a^{b}{\\left| f(x) \\right|\\sqrt{1+{{\\left[ {f}'(x) \\right]}^{2}}}}\\text{d}x$", pyörähdyskappaleen vaipan ala]

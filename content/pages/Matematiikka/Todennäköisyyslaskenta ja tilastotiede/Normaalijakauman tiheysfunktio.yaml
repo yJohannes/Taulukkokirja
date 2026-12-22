@@ -1,0 +1,3 @@
+blocks:
+  - text: $$\varphi (x)=\dfrac{1}{\sqrt{2\pi }}{{\text{e}}^{-\frac{1}{2}{{x}^{2}}}}$$
+  - table: matematiikka/todennakoisyyslaskenta-ja-tilastotiede/normaalijakauman-tiheysfunktio

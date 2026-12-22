@@ -1,0 +1,9 @@
+blocks:
+  - text: |-
+      Yksikertaistettu yksiulotteinen tapaus. Kiinteän aineen paksuus on $L$. Aineen lämpötila keskellä $L/2$ on $T_k$, rajapinnan lämpötila on $T_p$ ja ympäröivän fluidin lämpötila rajakerroksen ulkopuolella $T_f$. Rajapinnan lämmönsiirtymiskerroin on $h$.
+
+      Rajapinnan läpi siirtyvän lämmön määrä aikayksikössä on $\Phi = \frac{\Delta Q}{\Delta t} = hA \left(T_p - T_f\right)$. Tämän verrän energiaa täytyy siirtyä myös aineeseen pinnalta. Tämä vaatimus määrää, mikä on $T_p$. Fourierin I lain mukaan $\frac{\Delta Q}{\Delta t} = \lambda A \frac{T_k - T_p}{L/2}$. Yhdistetään tulokset: $\lambda A \frac{T_k - T_p}{L/2} = hA \left(T_p - T_f\right)$. Järjestetään dimensiottomat ryhmät yhtälön molemmille puolille, milloin saadaan dimensioton Biot'n luku.
+
+      $Bi = \frac{hL}{2\lambda }=\frac{T_k-T_p}{T_p-T_f}=\frac{\Delta T_{\text{aineessa}}}{\Delta T_{\text{rajapinnassa}}}$
+
+      Kokeet ja laskut osoittavat, että kun $Bi < 0{,}2\ (=1/5)$, rajapinta on suurin este lämmön siirtymiselle. Siinä lämpötilan muutos on suuri ja kiinteä kappale on jokseenkin samassa lämpötilassa kaikkialla: $\Delta T_{\text{rajapinnassa}} > 5 \Delta T_{\text{aineessa}}$ Laskeminen olisi helppoa, jos vain rajapinnan vaikutusta tarvitsisi tarkastella. Usein sekä lämmön johtuminen että rajapinnan vaikutus ovat tärkeita, milloin laskuista tulee hankalia. Biot'n luku auttaa arvioimaan kumpi estää lämmön siirtymistä enemmän.

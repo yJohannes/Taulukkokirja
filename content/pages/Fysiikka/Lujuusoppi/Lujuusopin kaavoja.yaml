@@ -1,0 +1,6 @@
+blocks:
+  - table: fysiikka/lujuusoppi/lujuusopin-kaavoja
+  - text: |-
+      Kimmokerrointa, liukukerrointa, Poissonin suhdetta ja puristuvuuskerrointa käytetään kuvaamaan käyttäytymistä kaikenlaisissa kuorimituksessa isotrooppisissa materiaaleissa, joiden lujuusopilliset ominaisuudet ovat samanlaiset kaikkiin suuntiin.
+
+      Aine on kiinteää, jos venymä $\varepsilon\left(t\right)$ (virumisfunktio) lähestyy nollasta poikkeavaa vakioarvoa ajan mukana, kun aineeseen vaikuttaa vakiojännitys. Muuten aine on nestettä.

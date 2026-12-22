@@ -1,0 +1,10 @@
+head:
+  - Rakenne
+  - Hiukkanen
+  - Merkki
+  - Sähkövaraus $\text{e}$
+  - Spin
+  - Lepomassa $\text{MeV/}c^2$
+rows:
+  - [uud, protoni, '$\text{p}$', $+1$, $1/2$, '$938{,}272 \ 088$']
+  - [udd, neutroni, '$\text{n}$', $0$, $1/2$, '$939{,}565 \ 421$']

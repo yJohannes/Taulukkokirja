@@ -1,0 +1,21 @@
+head:
+  - Sidos
+  - Yhdistetyyppi
+  - Aaltoluku $\text{cm}^{-1}$
+  - Intensiteetti, muoto
+rows:
+  - ['$\text{C – I}$', jodialkaani, '$490\text{–}620$', vahva]
+  - ['$\text{C – Br}$', bromialkaani, '$500\text{–}600$', vahva]
+  - ['$\text{C – Cl}$', kloorialkaani, '$600\text{–}800$', vahva]
+  - ['$\text{C – F}$', fluorialkaani, '$1\ 000\text{–}1\ 400$', vahva]
+  - ['$\text{C – O}$', 'alkoholi, esteri, eetteri', '$1\ 050\text{–}1\ 410$', vahva]
+  - ['$\text{C }\frac{\ldots}{ }\text{C}$', aromaattinen, '$1\ 450\text{–}1\ 600$', keskivahva]
+  - ['$\text{C}=\text{C}$', alkeeni, '$1\ 610\text{–}1\ 680$', keskivahva-heikko]
+  - ['$\text{C}=\text{O}$', 'aldehydi, ketoni, karboksyylihappo, esteri', '$1\ 700\text{–}1\ 750$', vahva]
+  - ['$\text{C}\equiv\text{C}$', alkyyni, '$2\ 100\text{–}2\ 260$', vaihtelee]
+  - ['$\text{O – H}$', karboksyylihappo, '$2\ 500\text{–}3\ 300$', 'vahva, hyvin leveä']
+  - ['$\text{C – H}$', alkaani, '$2\ 850\text{–}3\ 000$', vahva]
+  - ['$\text{C – H}$', 'alkeeni, aromaattinen', '$3\ 000\text{–}3\ 100$', vahva]
+  - ['$\text{C – H}$', alkyyni, $\approx 3\ 300$, vahva]
+  - ['$\text{N – H}$', amiini, '$3\ 300\text{–}3\ 500$', 'keskivahva, prim. amiinilla kaksi piikkiä']
+  - ['$\text{O – H}$', 'alkoholi, fenoli', '$3\ 200\text{–}3\ 600$', 'vahva, leveä']

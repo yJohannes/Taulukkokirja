@@ -1,0 +1,11 @@
+head:
+  - Merkintä
+  - Tarkoittaa
+rows:
+  - [$\sphericalangle \ ABC$, 'kulma, jonka kärkipiste on $B$']
+  - ['$\triangle{ABC}$', 'kolmio, jonka kärkipisteet ovat $A$, $B$ ja $C$']
+  - [$l \perp m$, suorat $l$ ja $m$ kohtisuorassa toisiaan vastaan]
+  - [$l\parallel m$, suorat $l$ ja $m$ yhdensuuntaiset]
+  - [$l\nparallel m$, suorat $l$ ja $m$ erisuuntaiset]
+  - [$\sim$, kuviot yhdenmuotoiset]
+  - [$\cong$, kuviot yhtenevät]

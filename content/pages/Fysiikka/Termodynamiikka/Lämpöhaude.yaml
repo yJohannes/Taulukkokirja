@@ -1,0 +1,11 @@
+blocks:
+  - text: |-
+      Lämpöhaude on ympäristö, jonka lämpötila pidetään vakiona ja jonka kanssa kappale voi vaihtaa lämpöä.
+
+      Olkoon kappale, jonka alkulämpötila on $T_0$ lämpöhauteessa, jonka lämpötila on $T_{lh}$. Olkoot kappaleen pinnan, jonka kautta lämpö siirtyy pinta-ala $A$ ja lämmönläpäisykerroin $U$. $U$ :ssa on mukana eri kerrokset ja rajapinnat. Loppulämpötilaksi halutaan $T_l$. Määritetään lämmitysaika.
+  - callout: derivation
+    blocks:
+      - text: |-
+          Kappaleeseen siirtyy aikayksikössä lämpöä $\Phi = \frac{dQ}{dt} = UA\left(T_{lh} - T\right)$, jossa $T$ on kappaleen tarkasteluhetken lämpötila. Oletetaan $U$ :n olevan vakio. Jotta lämpötilan voi ratkaista ajan funktiona, tulee tietää miten kappaleeseen siirtynyt lämpö $dQ$ muuttaa kappaleen lämpötilaa. Tämä saadaan ominaislämpökapasiteetin määritelmästä $dQ=cm\ dT$. Saadaan $mc \frac{dT}{dt} = UA\left(T_{lh} - T\right)$, joka on ensimmäisen kertaluvun differentiaaliyhtälö. Integroidaan, kun alkuehto on $T\left(t=0\right) = T_0$. $mc\ dT=UA\left(T_{lh}-T\right)\ dt$ $\frac{1}{T_{lh}-T}\ dT=\frac{UA}{mc}\ dt$ $\int _{T_0}^{T_l}\frac{1}{T_{lh}-T}\ dT=\int _0^t\frac{UA}{mc}\ dt$ $-\int _{T_0}^{T_l}\frac{-1}{T_{lh}-T}\ dT=\frac{UA}{mc}t$ $-\bigg/_{\!\!\!\!\!{T_0}}^{T_l}\ln \left|T_{lh}-T\right|=\frac{UA}{mc}t$ $-\left[\ln \left|T_{lh}-T_l\right|-\bigg/_{\!\!\!\!\!{T_0}}^{T_l}\ln \left|T_{lh}-T_0\right|\right]=\frac{UA}{mc}t$ $\ln \left|T_{lh}-T_0\right|-\ln \left|T_{lh}-T_l\right|=\frac{UA}{mc}t$ $\ln \left|\frac{T_{lh}-T_0}{T_{lh}-T_l}\right|=\frac{UA}{mc}t$ $\ln \left|\frac{T_{lh}-T_0}{T_{lh}-T_l}\right|=\frac{UA}{mc}t$ $t=\frac{mc}{UA}\ln \left|\frac{T_{lh}-T_0}{T_{lh}-T_l}\right|$
+
+          Lisäksi ylemmästä saadaan $T\left(t\right)=T_{lh}-\left(T_{lh}-T_0\right)e^{-\frac{UA}{mc}t}$

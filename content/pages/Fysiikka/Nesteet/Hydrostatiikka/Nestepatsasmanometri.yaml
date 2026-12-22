@@ -1,0 +1,6 @@
+blocks:
+  - image:
+      src: images-unlicensed/physics/fluid/nestepatsasmanometri.png
+      alt: Nestepatsasmanometri
+      width: 450
+  - text: $p_x = p_0 + \rho g \Delta h$, jossa $\Delta h$ on nestepintojen korkeusero, $p_0$ vallitseva ilmanpaine ja $p_x$ tuntematon paine

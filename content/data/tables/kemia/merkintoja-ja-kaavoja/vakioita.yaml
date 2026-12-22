@@ -1,0 +1,11 @@
+head:
+  - Nimi
+  - Tunnus ja arvo
+rows:
+  - [atomimassayksikkö, '$1 \text{ u} =1{,}661 \cdot 10^{-27} \text{ kg}$']
+  - [Avogadron vakio, '$N_{\text{A}} = 6{,}022 \cdot 10^{23} \dfrac{\text{1}}{\text{mol}}\left( \dfrac{\text{kpl}}{\text{mol}} \right)$']
+  - [moolinen kaasuvakio, '$R=8{,}314\ 46\text{ } \dfrac{\text{Pa}\cdot {{\text{m}}^{\text{3}}}}{\text{mol}\cdot \text{K}}=0{,}083\ 144\ 6\text{ } \dfrac{\text{bar}\cdot \text{d}{{\text{m}}^{\text{3}}}}{\text{mol}\cdot \text{K}}$']
+  - [ideaalikaasun moolitilavuus NTP, '$V_{\text{m}} = 24{,}055 \ \dfrac{\text{d}{{\text{m}}^{\text{3}}}}{\text{mol}}$']
+  - [ideaalikaasun moolitilavuus vanha NTP, '$V_{\text{m}} = 22{,}414 \ \dfrac{\text{d}{{\text{m}}^{\text{3}}}}{\text{mol}}$']
+  - [Faradayn vakio, '$F = 96\ 485 \ \dfrac{\text{A}\cdot \text{s}}{\text{mol}}$']
+  - [alkeisvaraus, '$e = 1{,}602 \ 18 \cdot 10^{-19} \ \text{C}$']

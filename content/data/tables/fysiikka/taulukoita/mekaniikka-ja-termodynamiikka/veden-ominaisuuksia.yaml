@@ -1,0 +1,23 @@
+head:
+  - Suure
+  - Arvo
+rows:
+  - [tiheys, '$998,20 \ \text{kg/m}^3$']
+  - [moolimassa, '$18{,}0152 \text{ g/mol}$']
+  - [sulamispiste, '$0{,}00 \ ° \text{C}$ = $273{,}15 \text{ K}$']
+  - [kiehumispiste, '$100{,}0 \ ° \text{C}$ = $373{,}15 \text{ K}$']
+  - [kolmoispiste, '$0{,}01 \ ° \text{C}$ = $273{,}16 \text{ K}$ $611{,}7 \text{ Pa}$ = $6{,}117 \text{ mbar}$']
+  - [kriittinen piste, '$373{,}95 \ ° \text{C}$ = $647{,}1 \text{ K}$ $22{,}064 \text{ MPa}$ = $220{,}64 \text{ bar}$']
+  - [tilavuuden lämpötilakerroin, '$0{,}207 \cdot 10^{–3} \text{ l/K}$']
+  - ['ominaislämpökapasiteetti, jää', '$2{,}09 \ \dfrac{\text{kJ}}{\text{kg} \cdot \text{K}}$ ($0{,} 0\ ° \text{C}$)']
+  - ['ominaislämpökapasiteetti, vesi', '$4{,}1819 \ \dfrac{\text{kJ}}{\text{kg} \cdot \text{K}}$ ($4{,}19 \ \dfrac{\text{kJ}}{\text{kg} \cdot \text{K}}$, $0 \text{ – } 100 \ ° \text{C}$)']
+  - [ominaissulamislämpö, '$333 \text{ kJ/kg}$']
+  - [ominaishöyrystymislämpö, '$2 \ 260 \text{ kJ/kg}$ ($100 \ ° \text{C}$)']
+  - [viskositeetti, '$1{,}002 \cdot 10^{-3} \text{ Ns/m}^2$']
+  - [pintajännitys (ilma–vesi), '$72{,}75 \cdot 10^{-3} \text{ N/m}$']
+  - [puristuvuus, '$454 \cdot 10^{-12} \text{ l/Pa}$']
+  - [lämmönjohtavuus, '$597 \ \dfrac{\text{mW}}{\text{m} \cdot \text{K}}$']
+  - ['taitekerroin (ilma–vesi $589{,}3 \text{ nm}$)', '$1{,}3330$']
+  - [läpilyöntikestävyys, '$30 \text{ kV/mm}$']
+  - [suhteellinen permittiivisyys (tasajännite), '$80{,}10$']
+  - [suhteellinen permeabiliteetti, '$0{,}999 \ 9910$']

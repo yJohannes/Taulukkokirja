@@ -1,0 +1,9 @@
+blocks:
+  - heading: Yhteiset tekijät
+    level: 2
+  - heading: Suurin yhteinen tekijä
+    level: 3
+  - text: $\text{syt}(a, b)$ on suurin luku, jolla molemmat kokonaisluvut ovat jaollisia
+  - heading: Pienin yhteinen monikerta
+    level: 3
+  - text: $\text{pym}(a, b)$ on pienin lukujen positiivinen monikerta

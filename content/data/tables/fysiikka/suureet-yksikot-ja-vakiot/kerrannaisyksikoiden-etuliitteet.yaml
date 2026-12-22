@@ -1,0 +1,29 @@
+head:
+  - Nimi
+  - Tunnus
+  - Kerroin
+rows:
+  - [kvetta, '$\text{Q}$', '$10^{30}$']
+  - [ronna, '$\text{R}$', '$10^{27}$']
+  - [jotta, '$\text{Y}$', '$10^{24}$']
+  - [tsetta, '$\text{Z}$', '$10^{21}$']
+  - [eksa, '$\text{E}$', '$10^{18}$']
+  - [peta, '$\text{P}$', '$10^{15}$']
+  - [tera, '$\text{T}$', '$10^{12}$']
+  - [giga, '$\text{G}$', '$10^{9}$']
+  - [mega, '$\text{M}$', '$10^{6}$']
+  - [kilo, '$\text{k}$', '$10^{3}$']
+  - [hehto, '$\text{h}$', '$10^{2}$']
+  - [deka, '$\text{da}$', '$10^{1}$']
+  - [desi, '$\text{d}$', '$10^{-1}$']
+  - [sentti, '$\text{c}$', '$10^{-2}$']
+  - [milli, '$\text{m}$', '$10^{-3}$']
+  - [mikro, $\mu$, '$10^{-6}$']
+  - [nano, '$\text{n}$', '$10^{-9}$']
+  - [piko, '$\text{p}$', '$10^{-12}$']
+  - [femto, '$\text{f}$', '$10^{-15}$']
+  - [atto, '$\text{a}$', '$10^{-18}$']
+  - [tsepto, '$\text{z}$', '$10^{-21}$']
+  - [jokto, '$\text{y}$', '$10^{-24}$']
+  - [ronto, '$\text{r}$', '$10^{-27}$']
+  - [kvekto, '$\text{q}$', '$10^{-30}$']

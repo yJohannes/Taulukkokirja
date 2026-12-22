@@ -1,0 +1,70 @@
+/* Cascade layers, lowest priority first. KaTeX's own stylesheet stays unlayered. */
+@layer tokens, base, layout, components, content;
+
+/*
+ * Design tokens. Colours use light-dark(): the active scheme follows the OS, or the user's choice
+ * through [data-theme] on <html>, which only changes `color-scheme`.
+ */
+@layer tokens {
+  :root {
+    color-scheme: light dark;
+
+    &[data-theme='light'] {
+      color-scheme: light;
+    }
+    &[data-theme='dark'] {
+      color-scheme: dark;
+    }
+
+    --font-scale: 1;
+    --font-sans:
+      system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif;
+    --font-mono: ui-monospace, 'Cascadia Code', 'SF Mono', Consolas, monospace;
+
+    --rail-width: 3.5rem;
+    --sidebar-width: 300px;
+    --panel-width: 290px;
+    --content-max: 74rem;
+
+    --radius-sm: 0.375rem;
+    --radius: 0.625rem;
+    --radius-lg: 1rem;
+    --ease: cubic-bezier(0.2, 0, 0, 1);
+    --duration: 160ms;
+
+    /* The navy accent of the original design. */
+    --navy: #002f6d;
+
+    --bg: light-dark(#faf9f5, #17171b);
+    --bg-raised: light-dark(#ffffff, #1f1f25);
+    --bg-sunken: light-dark(#f3f2ee, #131316);
+    --bg-hover: light-dark(rgb(0 0 0 / 0.05), rgb(255 255 255 / 0.06));
+    --bg-active: light-dark(rgb(0 47 109 / 0.1), rgb(190 180 255 / 0.14));
+    --text: light-dark(#1b1b1f, #e7e6ea);
+    --text-muted: light-dark(#5d5f66, #a3a2ab);
+    --text-heading: light-dark(var(--navy), #d9d4ff);
+    --accent: light-dark(var(--navy), #bdb4ff);
+    --accent-text: light-dark(#ffffff, #17171b);
+    --link: light-dark(#0b4fb3, #a9b8ff);
+    --border: light-dark(#e3e2dd, #2d2d35);
+    --border-strong: light-dark(#c9c8c2, #44444f);
+    --focus: light-dark(#2f6fe4, #8fa8ff);
+    --shadow:
+      0 1px 2px light-dark(rgb(0 0 0 / 0.06), rgb(0 0 0 / 0.4)),
+      0 6px 20px light-dark(rgb(0 0 0 / 0.07), rgb(0 0 0 / 0.35));
+
+    --table-head-bg: light-dark(var(--navy), #2b2a3a);
+    --table-head-text: light-dark(#ffffff, #ecebff);
+    --table-stripe: light-dark(rgb(0 0 0 / 0.025), rgb(255 255 255 / 0.025));
+    --table-row-hover: light-dark(rgb(0 47 109 / 0.06), rgb(190 180 255 / 0.07));
+
+    --mark-bg: light-dark(#ffe866, #8a7a10);
+    --mark-text: light-dark(#1b1b1f, #ffffff);
+    --math-hover: light-dark(rgb(47 111 228 / 0.1), rgb(143 168 255 / 0.14));
+
+    --callout-insight: light-dark(#2b7a4b, #5cc08a);
+    --callout-theorem: light-dark(var(--navy), #a9b8ff);
+    --callout-derivation: light-dark(#6b4fbb, #b9a4ff);
+    --callout-note: light-dark(#a06200, #e0a64a);
+  }
+}

@@ -1,0 +1,8 @@
+head:
+  - Nimi
+  - Kaava
+  - Selite
+rows:
+  - [skalaariprojektio, '${{a}_{b}}=\left|\bar{a}\right|\cos \alpha =\dfrac{\bar{a}\cdot \bar{b}}{\left| \bar{b} \right|}$', 'Projektiovektorin pituus, jos kulma on terävä. Jos kulma on tylppä, niin pituuden vastaluku.']
+  - [vektoriprojektio, '${{\bar{a}}_{b}}= \bar{b}^0\left|\bar{a}\right|\cos \alpha = a_b \bar b^0= \dfrac{\bar{a}\cdot \bar{b}}{\bar{b}\cdot \bar{b}}\bar{b}$', '']
+  - [projektiovektorin pituus, '$\left|P_{\bar{y}}\bar{x}\right|=\frac{\left|\bar{x}\cdot \bar{y}\right|}{\left|\bar{y}\right|}$', '']

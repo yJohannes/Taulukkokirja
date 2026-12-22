@@ -1,0 +1,10 @@
+blocks:
+  - heading: Newtonin menetelmä
+    level: 2
+  - text: $${{x}_{n+1}}={{x}_{n}}-\dfrac{f({{x}_{n}})}{{f}'({{x}_{n}})}$$
+  - heading: Sekanttimenetelmä
+    level: 2
+  - text: $${{x}_{n+1}}={{x}_{n}}-f({{x}_{n}})\cdot \dfrac{{{x}_{n}}-{{x}_{n-1}}}{f({{x}_{n}})-f({{x}_{n-1}})}$$
+  - heading: Kiintopistemenetelmä
+    level: 2
+  - text: Muokataan yhtälö muotoon $x = g\left(x\right)$, jolloin $x_{n+1} = g\left(x_n\right)$

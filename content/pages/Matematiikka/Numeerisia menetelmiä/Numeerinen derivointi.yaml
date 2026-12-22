@@ -1,0 +1,8 @@
+blocks:
+  - heading: Differenssejä
+    level: 2
+  - text: |-
+      Etudifferenssi $f'(a) \approx \frac{f(a + h) - f(a)}{h}$
+
+      Takadifferenssi $f'(a) \approx \frac{f(a) - f(a - h)}{h}$
+  - table: matematiikka/numeerisia-menetelmia/numeerinen-derivointi

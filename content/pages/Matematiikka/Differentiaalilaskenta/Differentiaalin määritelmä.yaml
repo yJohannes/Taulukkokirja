@@ -1,0 +1,8 @@
+blocks:
+  - table: matematiikka/differentiaalilaskenta/differentiaalin-maaritelma
+  - text: |-
+      $$\Delta x \to 0$$
+
+      $$\Rightarrow \mathrm{d}y = f'(x) \mathrm{d}x$$
+
+      $$\Rightarrow \frac{\mathrm{d}y}{\mathrm{d}x} = f'(x)$$

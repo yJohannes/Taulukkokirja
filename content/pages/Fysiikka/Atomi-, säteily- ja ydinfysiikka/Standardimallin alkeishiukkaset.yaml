@@ -1,0 +1,6 @@
+blocks:
+  - image:
+      src: images/physics/nuclear/Standard_Model_of_Elementary_Particles.svg
+      alt: Standard Model
+      caption: '[Cush](https://commons.wikimedia.org/wiki/File:Standard_Model_of_Elementary_Particles.svg), Public domain, via Wikimedia Commons'
+  - table: fysiikka/atomi-sateily-ja-ydinfysiikka/standardimallin-alkeishiukkaset

@@ -1,0 +1,15 @@
+head:
+  - Suure
+  - Arvo
+rows:
+  - [aurinkovakio, '$1{,}361 \text{ kW/m}^2$']
+  - [keskitiheys, '$1\ 408 \text{ kg/m}^3$']
+  - [massa, '$1{,}989 \cdot 10^{30} \text{ kg}$']
+  - [pakonopeus, '$618 \text{ km/s}$']
+  - [pintalämpötila, '$5 \ 772 \text{ K}$']
+  - [putoamiskiihtyvyys, '$274{,}0 \text{ m}/\text{s}^2$']
+  - [pyörähdysaika, '$25{,}38 \text{ d}$']
+  - [sisälämpötila, '$1{,}571 \cdot 10^7 \text{ K}$']
+  - [säde, '$6{,}957 \cdot 10^8 \text{ m}$']
+  - [säteilyteho, '$3{,}828 \cdot 10^{26} \text{ W}$']
+  - [tilavuus, '$1{,}412 \cdot 10^{27} \text{ m}^3$']

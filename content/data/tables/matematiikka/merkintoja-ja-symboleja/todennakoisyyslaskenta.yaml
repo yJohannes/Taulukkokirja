@@ -1,0 +1,18 @@
+head:
+  - Merkintä
+  - Tarkoittaa
+rows:
+  - [$A$, tapahtuma $A$]
+  - ['$\overline{A}$', tapahtuman $A$ komplementtitapahtuma]
+  - [$P(A)$, tapahtuman $A$ todennäköisyys]
+  - [$P(A \mid B)$, tapahtuman $A$ todennäköisyys ehdolla $B$]
+  - ['$X$ tai $\underline{x}$', satunnaismuuttuja]
+  - ['$\text{Md}$', mediaani]
+  - ['$\text{Mo}$', moodi]
+  - ['$E(X), E( \underline{x} ), \mu, m$', odotusarvo]
+  - ['$D(X), D( \underline{x} ), \sigma, s$', keskihajonta]
+  - ['$D^2(X), D^2( \underline{x} ), \sigma^2, s^2$', varianssi]
+  - ['$\text{N}(\mu, \sigma)$', 'normaalijakauma parametrein $\mu, \sigma$']
+  - ['$\text{N}(0, 1)$', normitettu normaalijakauma]
+  - [$\varphi$, normitetun normaalijakauman tiheysfunktio]
+  - [$\Phi$, normitetun normaalijakauman kertymäfunktio]

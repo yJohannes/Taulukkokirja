@@ -1,0 +1,16 @@
+head:
+  - Kaasu
+  - Tunnus
+  - Tilavuusprosentti
+rows:
+  - [typpi, '$\text{N}_2$ <sub></sub>', '$78{,}080$']
+  - [happi, '$\text{O}_2$', '$20{,}945$']
+  - [argon, '$\text{Ar}$', '$0{,}934$']
+  - [hiilidioksidi, '$\text{CO}_2$', '$0{,}041$']
+  - [neon, '$\text{Ne}$', '$0{,}001\ 82$']
+  - [helium, '$\text{He}$', '$0{,}000\ 52$']
+  - [krypton, '$\text{Kr}$', '$0{,}000\ 11$']
+  - [vety, '$\text{H}_2$', '$0{,}000\ 050$']
+  - [ksenon, '$\text{Xe}$', '$0{,}000\ 009$']
+  - [otsoni, '$\text{O}_3$', '$0{,}000\ 001$']
+  - [radon, '$\text{Rn}$', '$0{,}000\ 000\ 000\ 000\ 000\ 006$']

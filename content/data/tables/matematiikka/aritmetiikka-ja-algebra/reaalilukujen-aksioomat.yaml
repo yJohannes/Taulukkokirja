@@ -1,0 +1,8 @@
+rows:
+  - [vaihdantalaki, '$a+b = b+a$, $ab=ba$', '']
+  - [liitäntälaki, '$a+(b+c)=(a+b)+c$, $a(bc)=(ab)c$', '']
+  - [osittelulaki, $a(b+c)=ab+ac$, '']
+  - [nolla, $0+a=a$, ($a$ mielivaltainen)]
+  - [vastaluku, $x+a=0$, (merkintä $x = -a$)]
+  - [ykkönen, $1a=a$, ($a$ mielivaltainen)]
+  - [käänteisluku, $xa=1$, '(merkintä $x = \dfrac{1}{a}$, $a \neq 0$)']

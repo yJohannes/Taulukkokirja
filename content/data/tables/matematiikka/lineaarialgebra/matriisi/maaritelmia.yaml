@@ -1,0 +1,8 @@
+head:
+  - Nimi
+  - Määritelmä
+rows:
+  - [lävistäjämatriisi (diagonal matrix), '$A=\begin{bmatrix} a&0&0\\ 0&b&0\\ 0&0&c \end{bmatrix}$']
+  - ['yksikkömatriisi (ykkösmatriisi, engl. identity matrix)', '$I_3=\begin{bmatrix} 1&0&0\\ 0&1&0\\ 0&0&1 \end{bmatrix}$']
+  - [säännöllinen matriisi, 'neliömatriisi, jolla $\det A \neq 0$']
+  - [transponoitu matriisi eli transpoosi, '$A=\begin{bmatrix} 2&3\\ 4&-5\\ 7&8 \end{bmatrix}\Rightarrow A^T=\begin{bmatrix} 2&4&7\\ 3&-5&8 \end{bmatrix}$']

@@ -1,0 +1,311 @@
+/*
+ * App layout: icon rail | sidebar (resizable) | content | optional panel.
+ * Below 900px the rail moves to the bottom and the sidebar and panel become drawers.
+ */
+@layer layout {
+  .app {
+    display: grid;
+    grid-template-columns: var(--rail-width) var(--sidebar-width) 0 minmax(0, 1fr) auto;
+    grid-template-areas: 'rail sidebar resizer content panel';
+    height: 100dvh;
+  }
+
+  .skip-link {
+    position: absolute;
+    left: 0.5rem;
+    top: -3rem;
+    z-index: 100;
+    padding: 0.5rem 1rem;
+    background: var(--accent);
+    color: var(--accent-text);
+    border-radius: var(--radius-sm);
+    &:focus {
+      top: 0.5rem;
+    }
+  }
+
+  /* --- Rail ----------------------------------------------------------------- */
+  .rail {
+    grid-area: rail;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.75rem 0;
+    background: var(--bg-raised);
+    border-right: 1px solid var(--border);
+    z-index: 30;
+  }
+
+  .rail-group {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  .rail-brand {
+    display: grid;
+    place-items: center;
+    width: 2.5rem;
+    height: 2.5rem;
+    margin-bottom: 0.75rem;
+    border-radius: var(--radius);
+    img {
+      width: 2rem;
+      height: 2rem;
+    }
+  }
+
+  .rail-button {
+    display: grid;
+    place-items: center;
+    width: 2.5rem;
+    height: 2.5rem;
+    border: 0;
+    border-radius: 999px;
+    background: transparent;
+    color: var(--text-muted);
+    font-size: 1.15rem;
+    transition:
+      background var(--duration) var(--ease),
+      color var(--duration) var(--ease);
+    &:hover {
+      background: var(--bg-hover);
+      color: var(--text);
+    }
+    &[aria-pressed='true'] {
+      background: var(--bg-active);
+      color: var(--accent);
+    }
+  }
+
+  #sidebar-toggle {
+    display: none;
+  }
+
+  /* Theme icon: shows the theme you would switch to. */
+  .when-dark {
+    display: none;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme='light']) {
+      .when-dark {
+        display: contents;
+      }
+      .when-light {
+        display: none;
+      }
+    }
+  }
+  :root[data-theme='dark'] {
+    .when-dark {
+      display: contents;
+    }
+    .when-light {
+      display: none;
+    }
+  }
+
+  /* --- Sidebar ---------------------------------------------------------------- */
+  .sidebar {
+    grid-area: sidebar;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    background: var(--bg-raised);
+    border-right: 1px solid var(--border);
+    z-index: 20;
+  }
+
+  .sidebar-top {
+    padding: 0.875rem 0.875rem 0.25rem;
+  }
+
+  .tree,
+  .search-results {
+    flex: 1;
+    overflow-y: auto;
+    padding: 0.25rem 0.5rem 2rem;
+    scrollbar-gutter: stable;
+    scrollbar-width: thin;
+  }
+
+  .sidebar-resizer {
+    grid-area: resizer;
+    position: relative;
+    z-index: 25;
+    &::after {
+      content: '';
+      position: absolute;
+      inset: 0 -4px;
+      cursor: col-resize;
+      transition: background var(--duration) var(--ease);
+    }
+    &:hover::after,
+    &:focus-visible::after,
+    &.dragging::after {
+      background: color-mix(in srgb, var(--focus) 35%, transparent);
+    }
+  }
+
+  /* --- Content ---------------------------------------------------------------- */
+  .content {
+    grid-area: content;
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+    scroll-padding-top: 1rem;
+  }
+
+  main {
+    flex: 1;
+    width: 100%;
+    max-width: var(--content-max);
+    margin: 0 auto;
+    padding: 1.75rem clamp(1rem, 3vw, 2.5rem) 4rem;
+    &:focus {
+      outline: none;
+    }
+  }
+
+  .footer {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr));
+    gap: 1.5rem;
+    padding: 2.5rem clamp(1rem, 4vw, 3rem);
+    background: var(--bg-raised);
+    border-top: 1px solid var(--border);
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: 0.4rem;
+    }
+    a {
+      color: inherit;
+      text-decoration: none;
+      &:hover {
+        color: var(--text);
+        text-decoration: underline;
+      }
+    }
+    p {
+      margin: 0 0 0.5rem;
+    }
+  }
+
+  .footer-title {
+    color: var(--text);
+    font-weight: 600;
+  }
+
+  .with-icon {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+  }
+
+  /* --- Panel (bookmarks, recent, settings, editor) ---------------------------- */
+  .panel {
+    grid-area: panel;
+    position: relative;
+    display: none;
+    width: var(--panel-width);
+    overflow-y: auto;
+    padding: 1.25rem 1rem;
+    background: var(--bg-raised);
+    border-left: 1px solid var(--border);
+    z-index: 20;
+  }
+
+  :root[data-panel] .panel {
+    display: block;
+  }
+
+  :root[data-panel='editor'] {
+    --panel-width: min(520px, 40vw);
+  }
+
+  .panel-close {
+    position: absolute;
+    top: 1rem;
+    right: 0.75rem;
+  }
+
+  .scrim {
+    display: none;
+  }
+
+  /* --- Small screens ------------------------------------------------------------ */
+  @media (width < 900px) {
+    .app {
+      grid-template-columns: minmax(0, 1fr);
+      grid-template-rows: minmax(0, 1fr) auto;
+      grid-template-areas: 'content' 'rail';
+    }
+
+    .rail {
+      flex-direction: row;
+      padding: 0.25rem 0.5rem calc(0.25rem + env(safe-area-inset-bottom));
+      border-right: 0;
+      border-top: 1px solid var(--border);
+    }
+    .rail-group {
+      flex-direction: row;
+    }
+    .rail-brand {
+      margin: 0 0.25rem 0 0;
+    }
+    #sidebar-toggle {
+      display: grid;
+    }
+
+    .sidebar,
+    .panel {
+      position: fixed;
+      top: 0;
+      bottom: calc(3.25rem + env(safe-area-inset-bottom));
+      width: min(88vw, 340px);
+      box-shadow: var(--shadow);
+      transition: transform 220ms var(--ease);
+    }
+    .sidebar {
+      left: 0;
+      transform: translateX(-105%);
+    }
+    :root.sidebar-open .sidebar {
+      transform: none;
+    }
+    .panel {
+      right: 0;
+      display: block;
+      transform: translateX(105%);
+    }
+    :root[data-panel] .panel {
+      transform: none;
+    }
+    :root[data-panel='editor'] {
+      --panel-width: 100vw;
+    }
+    .panel {
+      width: min(var(--panel-width), 100vw);
+    }
+
+    .sidebar-resizer {
+      display: none;
+    }
+
+    :root.sidebar-open .scrim,
+    :root[data-panel] .scrim {
+      display: block;
+      position: fixed;
+      inset: 0;
+      z-index: 15;
+      background: rgb(0 0 0 / 0.35);
+    }
+  }
+}

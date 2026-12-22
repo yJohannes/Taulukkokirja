@@ -1,0 +1,12 @@
+head:
+  - Jakauma
+  - Määrittelyjoukko
+  - Tiheysfunktio
+  - Parametrin rajat
+  - Odotusarvo
+  - keskihajonta
+rows:
+  - [normaalijakauma, '$\mathbb{R}$', '$\dfrac{1}{\sigma\sqrt{2\pi}}{\text{e}}^{-\frac{1}{2}\left(\frac{x-\mu}{\sigma}\right)^2}$', $\sigma > 0$, $\mu$, $\sigma$]
+  - [normitettu normaalijakauma, '$\mathbb{R}$', '$\dfrac{1}{\sqrt{2\pi }}\text{e}^{-\frac{1}{2}x^2}$', '', '0', '1']
+  - [eksponenttijakauma, '$\mathbb{R}_+$', '$a e^{-ax}$', $a>0$, '$\dfrac{1}{a}$', '$\dfrac{1}{a}$']
+  - [tasainen jakauma, '$[a,b]$', '$\dfrac{1}{b-a}$', $b>a$, '$\dfrac{a+b}{2}$', '$\dfrac{b-a}{2\sqrt{3}}$']

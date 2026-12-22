@@ -1,0 +1,3 @@
+rows:
+  - ['$\exists x \forall y \text{: } p(x,y)$', 'On olemassa sellainen $x$, että olipa $y$ mikä tahansa, niin väite $p(x, y)$ pätee']
+  - ['$\forall x \exists y \text{: } p(x,y)$', 'Jokaista $x$ :n arvoa kohti on olemassa sellainen $y$, että väite $p(x,y)$ pätee.']

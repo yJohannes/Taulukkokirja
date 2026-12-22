@@ -1,0 +1,3 @@
+blocks:
+  - text: $$\mathcal{P} \left( \bar u, \bar v, \bar x_0 \right) = \left\{ r\bar u+s\bar v+\bar x_0 \mid r, s\in\R \right\}$$
+  - table: matematiikka/analyyttinen-geometria/taso-avaruudessa

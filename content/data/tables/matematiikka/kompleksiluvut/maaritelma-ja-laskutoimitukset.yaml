@@ -1,0 +1,17 @@
+head:
+  - Nimi
+  - Lause
+  - Selite
+rows:
+  - [Reaaliosa, '$\text{Re }z=a$', '']
+  - [imaginaariosa, '$\text{Im }z=b$', '']
+  - [identtisyys, '$z_1=z_2 \Leftrightarrow \text{Re } z_1= \text{Re } z_2 \text{ ja } \text{Im } z_1= \text{Im } z_2$', '']
+  - [nimityksiä, $b \neq 0 \Rightarrow z$, imaginaarinen]
+  - ['', '$a=0 \text{ ja } b \neq 0 \Rightarrow z=bi$', puhtaasti imaginaarinen]
+  - ['', $b=0 \Rightarrow z=a$, reaaliluku]
+  - [vastaluku, $-z=-a-bi$, '![Complex numbers](images-unlicensed/math/complex/complex.png)']
+  - [liittoluku eli kompleksikonjugaatti, '$\bar{z}=a-bi$', '']
+  - [liittoluvun ominaisuuksia, '$\overline{z_1+z_2}=\bar{z}_1+\bar{z}_2$ <br>$\overline{z_1z_2}=\bar{z}_1\bar{z}_2$ <br>$\overline{\left(\frac{1}{z}\right)}=\frac{1}{\bar{z}}$ <br>$\overline{\left(\frac{z_1}{z_2}\right)}=\frac{\bar{z}_1}{\bar{z}_2}$', '']
+  - [itseisarvo eli moduuli, '$\left| z \right|=\sqrt{{{a}^{2}}+{{b}^{2}}}=\sqrt{z\bar{z}}$', '']
+  - [itseisarvon ominaisuuksia, '$z\bar{z}=\left|z\right|^2$ <br>$\left|z_1z_2\right|=\left|z_1\right|\left|z_2\right|$ <br>$\left|\frac{z_1}{z_2}\right|=\frac{\left|z_1\right|}{\left|z_2\right|}$', '']
+  - [käänteisluku, '${{z}^{-1}}=\dfrac{1}{z}=\dfrac{{\bar{z}}}{z\bar{z}}=\dfrac{a-bi}{{{a}^{2}}+{{b}^{2}}}$', '']

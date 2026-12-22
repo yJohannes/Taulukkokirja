@@ -1,0 +1,18 @@
+head:
+  - Sääntö/Laki
+  - Esimerkki
+  - Selite
+rows:
+  - [yhtäsuuruus, $A=B\Leftrightarrow$ $A$ ja $B$ ovat samaa tyyppiä ja vastinalkioittain samat., '']
+  - [summa, '$\begin{bmatrix} 1&2&0\\ 2&4&5 \end{bmatrix}+\begin{bmatrix} 2&-3&4\\ 1&2&3 \end{bmatrix}=\begin{bmatrix} 3&-1&4\\ 3&6&8 \end{bmatrix}$', saman tyypin matriisit laketaan yhteen vastinalkioittain]
+  - [luvulla (skalaarilla) kertominen, '$2\cdot \begin{bmatrix} 2&-3&4\\ 1&2&3 \end{bmatrix}=\begin{bmatrix} 4&-6&8\\ 1&4&6 \end{bmatrix}$', jokainen alkio kerrotaan tällä luvulla]
+  - [tulo, '$\begin{bmatrix} 1&2&3\\ 0&1&-6 \end{bmatrix}\begin{bmatrix} 7&4\\ 5&2\\ 1&0 \end{bmatrix}$ $=\begin{bmatrix} 1\cdot 7+2\cdot 5+3\cdot 1&1\cdot 4+2\cdot 2+3\cdot 0\\ 0\cdot 7+1\cdot 5+\left(-6\right)\cdot 1&0\cdot 4+1\cdot 2+\left(-6\right)\cdot 0 \end{bmatrix}$ $=\begin{bmatrix} 20&8\\ -1&2 \end{bmatrix}$', 'Ensimmäisen matriisin vaakarivillä kerrotaan jokainen toisen matriisin pystyrivi. Tulo täyttää tulomatriisin samassa järjestyksessä. Tuloa voi kuvailla pistetulomaiseksi, koska vaakavektoreilla kerrotaan pystyvektorit. <br>Tulo $AB$ voidaan muodostaa jos $A$ on tyyppiä $m \times n$ ja $B$ tyyppiä $n \times r$. Tulo on tyyppiä $m \times r$.']
+  - [vaihdantalaki, $AB \neq BA$, matriisit eivät yleensä kommutoi.]
+  - [yksikkömatriisilla samankokoisen matriisin kertominen, $I_2A=AI_2=A$, $I$ ja $A$ kommutoi. Niinpä ykkösmatriisilla kertominen luvulla 1 kertomista $\left(1 \cdot a = a \cdot 1 = a\right)$]
+  - [yhteenlaskun vaihdantalaki, $A+B=B+A$, '']
+  - [yhteenlaskun liitäntälaki, $A+\left(B+C\right)=\left(A+B\right)+C$, '']
+  - [luvulla (skalaarilla) kertomisen lait, $t\left(A+B\right)=tA+tB$ <br>$t\left(uA\right)=\left(tu\right)A=u\left(tA\right)$ <br>$t\left(AB\right)=\left(tA\right)B=A\left(tB\right)$, '']
+  - [kertolaskun liitäntälaki, $A\left(BC\right)=\left(AB\right)C$, '']
+  - [kertolaskun osittelulaki, $A\left(B+C\right)=AB+AC$, '']
+  - ['Jos $A$ ja $B$ ovat samaa tyyppiä, niin', $\left(2A+3B\right)\left(2A-3B\right) = 4A^2 - 6AB + 6BA - 9B^2$, '']
+  - ['', '$A^{-1}=\frac{1}{\det A}\cdot \text{adj}\ A$', '']

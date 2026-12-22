@@ -1,0 +1,14 @@
+head:
+  - v: Nimi
+    colspan: 2
+  - Etäisyys $\text{pc}$
+  - Tyyppi
+rows:
+  - [Hevosenpääsumu, '$\text{B33}$', $460$, pimeä]
+  - [Nostopainosumu, '$\text{NGC 6853}$', $380$, planetaarinen]
+  - [Orionin diffuusisumu, '$\text{NGC 1976}$', $490$, 'valaiseva, diffuusisumu']
+  - [Pohjois-Amerikka-sumu, '$\text{NGC 7000}$', $580$, 'valaiseva, diffuusisumu']
+  - [Pöllösumu, '$\text{NGC 3857}$', $800$, planetaarinen]
+  - [Rengassumu, '$\text{NGC 6720}$', $700$, planetaarinen]
+  - [Verkkosumu, '$\text{NGC 6992}$', $400$, supernovajäänne]
+  - [Äyriäissumu, '$\text{NGC 1952}$', $1 \ 900$, supernovajäänne]

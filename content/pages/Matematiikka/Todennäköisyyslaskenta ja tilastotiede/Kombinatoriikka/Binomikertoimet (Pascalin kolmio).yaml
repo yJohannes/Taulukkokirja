@@ -1,0 +1,5 @@
+blocks:
+  - text: $$\left(\begin{matrix} n\\ k \end{matrix}\right)=\dfrac{n(n-1)\cdots(n-k+1)}{k!}=\dfrac{n!}{k!(n-k)!}$$
+  - image:
+      src: images/math/numeric/binomial_coefficient.png
+      alt: Binomial Coefficients

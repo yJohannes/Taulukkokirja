@@ -1,0 +1,24 @@
+head:
+  - Metalli
+  - Irrotustyö $(\text{eV})$
+rows:
+  - [alumiini, '$4{,}28$']
+  - [barium, '$2{,}52$']
+  - [cesium, '$1{,}94$']
+  - [hopea, '$4{,}54$']
+  - [kalium, '$2{,}25$']
+  - [kalsium, '$3{,}10$']
+  - [koboltti, '$4{,}97$']
+  - [kulta, '$4{,}83$']
+  - [kupari, '$4{,}84$']
+  - [litium, '$2{,}46$']
+  - [molybdeeni, '$4{,}19$']
+  - [natrium, '$2{,}28$']
+  - [nikkeli, '$5{,}09$']
+  - [platina, '$5{,}66$']
+  - [rauta, '$4{,}63$']
+  - [rubidium, '$2{,}16$']
+  - [sinkki, '$4{,}34$']
+  - [titaani, '$3{,}92$']
+  - [vismutti, '$4{,}22$']
+  - [volframi, '$4{,}56$']

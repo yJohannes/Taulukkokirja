@@ -1,0 +1,3 @@
+rows:
+  - ['$\neg (\exists x \in A \text{: } p(x)) \Leftrightarrow \forall x \in A \text{: } \neg p(x)$']
+  - ['$\neg (\forall x \in A \text{: } p(x)) \Leftrightarrow \exists x \in A \text{: } \neg p(x)$']

@@ -1,0 +1,9 @@
+head:
+  - Kvanttiluku
+  - Tunnus
+  - Arvot
+rows:
+  - [pääkvanttiluku, $n$, '$1,2,3,\ldots$']
+  - [sivukvanttiluku, $l$, '$0,1,2,\ldots,n-1$']
+  - [magneettinen kvanttiluku, $m$, '$0,\, \pm 1,\, \pm 2,\, \ldots ,\, \pm l$']
+  - [spinkvanttiluku, $s$, '$\pm \dfrac{1}{2}$']

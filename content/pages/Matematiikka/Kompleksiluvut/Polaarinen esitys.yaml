@@ -1,0 +1,27 @@
+blocks:
+  - text: |-
+      Polaarinen esitys eli napakoordinaattiesitys eli trigonometrinen esitys
+
+      $$z=r(\cos \varphi +i\sin \varphi )=r{{e}^{i\varphi }}$$
+
+      itseisarvo $|z|=r$
+
+      Vaihekulma eli argumentti $\varphi = \text{arg }z$ valitaan tavallisesti väliltä $- \pi < \varphi < \pi$ (jaksona $2 \pi$ ). Kun $z=a+bi$ ja $a \neq 0$, on $\tan \varphi = \dfrac{b}{a}$
+  - heading: Laskutoimitukset
+    level: 2
+  - table: matematiikka/kompleksiluvut/polaarinen-esitys
+  - heading: Eksponenttiesitys
+    level: 2
+  - text: Eulerin kaavan avulla polaarinen esitys $z = r (\cos \varphi + i \sin \varphi)$ muuttuu eksponenttiesitykseksi
+  - heading: $z = r e^{i\varphi}$
+    level: 3
+  - heading: Eksponenttiesityksen laskusääntöjä
+    level: 3
+  - table: matematiikka/kompleksiluvut/polaarinen-esitys-2
+  - heading: Osoitinesitys
+    level: 2
+  - text: Sähkötekniikassa polaarinen esitys lyhennetään osoittimeksi.
+  - table: matematiikka/kompleksiluvut/polaarinen-esitys-3
+  - heading: Osoitinesityksen laskusääntöjä
+    level: 3
+  - table: matematiikka/kompleksiluvut/polaarinen-esitys-4

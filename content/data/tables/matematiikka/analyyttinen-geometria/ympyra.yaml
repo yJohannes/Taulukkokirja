@@ -1,0 +1,5 @@
+head:
+  - Origokeskinen
+  - ''
+rows:
+  - [parametrimuoto, '$\begin{cases} x=r\cos t\\ y=r\sin t \end{cases}$']

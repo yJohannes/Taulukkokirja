@@ -1,0 +1,12 @@
+blocks:
+  - heading: Normaalimuoto
+    level: 2
+  - text: |-
+      $$a_nx^n+a_{n-1}x^{n-1}+ \dots + a_1x+a_0=0$$
+
+      $$\Rightarrow a_n(x-x_1)(x-x_2) \dots (x-x_n)=0$$
+
+      Yhtälöllä on $n$ juurta $x_1,x_2, \dots , x_n$, joista osa voi olla keskenään yhtä suuria, osa imaginaarisia liittolukuja.
+  - heading: Mahdolliset rationaalijuuret (MRJ)
+    level: 3
+  - text: Jos kokonaislukukertoimisella yhtälöllä on rationaalisia juuria, ne ovat muotoa $\frac p q$, jossa $p$ on jokin luvun $a_0$ tekijä ja $q$ on jokin luvun $a_n$ tekijä (luku itse, luku 1 sekä näiden vastaluvut).

@@ -1,0 +1,11 @@
+head:
+  - Luokka
+  - Aallonpituus nm
+  - UV-indeksi
+  - UV-säteilyn voimakkuus
+rows:
+  - [UV-A, '$315\text{–}400$', '$0\text{–}2$', heikko]
+  - [UV-B, '$280\text{–}315$', '$3\text{–}5$', 'kohtalainen: suojautumisen tarve alkaa']
+  - [{v: UV-C, rowspan: 3}, {v: '$100\text{–}280$', rowspan: 3}, '$6\text{–}7$', voimakas]
+  - ['$8\text{–}10$', hyvin voimakas]
+  - [$11+$, äärimmäisen voimakas]

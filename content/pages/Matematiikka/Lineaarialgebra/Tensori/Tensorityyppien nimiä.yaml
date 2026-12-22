@@ -1,0 +1,6 @@
+blocks:
+  - text: |-
+      - **Skalaari** = nollan kertaluvun tensori $x \in \mathbb{R}$
+      - **Vektori** = 1. kertaluvun tensori $\vec{v} \in \mathbb{R}^n$
+      - **Matriisi** = 2. kertaluvun tensori $A \in \mathbb{R}^{m \times n}$
+      - **Tensori** = yleisen kertaluvun objektit $\mathcal{T} \in \mathbb{R}^{n_1 \times n_2 \times \dots \times n_k}$

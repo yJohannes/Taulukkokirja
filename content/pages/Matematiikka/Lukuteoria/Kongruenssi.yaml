@@ -1,0 +1,41 @@
+blocks:
+  - heading: Määritelmä
+    level: 2
+  - text: $$a\equiv b\ \left(\text{mod}\ n\right)\Longleftrightarrow \ m\mid \left(a-b\right)$$
+  - table: matematiikka/lukuteoria/kongruenssi
+  - heading: Wilsonin lause
+    level: 3
+  - text: Jos $p$ on alkuluku, $(p-1)! \equiv -1 \ (\text{mod}\ p)$
+  - heading: Käänteisluku modulo $n$
+    level: 3
+  - text: Jos $\text{gcd}(a, n)=1$, niin on olemassa kokonaisluku $a^{-1}$, jolle $aa^{-1} \equiv 1 \ (\text{mod}\ n)$
+  - heading: Fermat'n pieni lause
+    level: 2
+  - text: |-
+      Jos $p$ on alkuluku ja $a$ on kokonaisluku, jolle $p \nmid a$, niin:
+
+      $$a^{p-1} \equiv 1 \ (\text{mod}\ p)$$
+
+      Yleistettynä:
+
+      $a^p \equiv a\ (\text{mod}\ p)$ (kaikilla kokonaisluvuilla $a$)
+  - heading: Kiinalainen jäännöslause (Chinese Remainder Theorem)
+    level: 2
+  - text: |-
+      Jos on järjestelmä <br>$\begin{cases} x\equiv a_1\ \left(\text{mod}\ m_1\right)&\\ x\equiv a_2\ \left(\text{mod}\ m_2\right)&\\ \vdots &\\ x\equiv a_k\ \left(\text{mod}\ m_k\right)& \end{cases}$ <br>ja kaikki $m_i$ ovat pariittain yhteensopimattomia eli $\text{gcd}(m_i, m_j)=1$ kun $i \neq j$, niin silloin järjetelmällä on yksikäsitteinen ratkaisu modulo $M = m_1 m_2 \ldots m_k$.
+
+      Rakennuskaava:
+
+      $x\equiv \sum _{i=1}^ka_iM_iy_i\ \left(\text{mod}\ M\right)$, missä:
+
+      - $M = m_1 m_2 \ldots m_k$
+      - $M_i = \frac {M}{m_i}$
+      - $y_i$ on $M_i$ :n modulo $m_i$ käänteisluku: $M_i y_i \equiv 1\ (\text{mod}\ m_i)$
+  - heading: Eulerin lause
+    level: 2
+  - text: |-
+      Jos $\text{gcd}(a, n)=1$, niin:
+
+      $$a^{\phi(n)} \equiv 1\ (\text{mod}\ n)$$
+
+      Missä $\phi(n)$ on Eulerin totientti-funktio (Eulerin fii-funktio) eli $\phi(n) =$ lukujen määrä välillä $1 \ldots n$, jotka ovat suhteellisia alkulukuja $n$ kanssa

@@ -1,0 +1,7 @@
+head:
+  - Nimi
+  - Kaava
+rows:
+  - [palautus- eli rekursiokaava, '$\int _{ }^{ }\sin ^nx\ \text{d}x=-\frac{1}{n}\sin ^{n-1}x\cos x+\frac{n-1}{n}\int _{ }^{ }\sin ^{n-2}x\ \text{d}x$']
+  - [jokin sähkötekniikassa käytetty kaava, '$\int _{ }^{ }e^{kx}\sin bx\ \text{d}x=\frac{k\sin bx-b\cos bx}{k^2+b^2}e^{kx}+C$']
+  - [???, '$\int _{ }^{ }x^ne^x\ \text{d}x=e^x\left(x^n-nx^{n-1}+n\left(n-1\right)x^{n-2}-\ldots +\left(-1\right)^nn!\right)+C$']

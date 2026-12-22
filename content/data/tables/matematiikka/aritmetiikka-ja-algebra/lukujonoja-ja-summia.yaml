@@ -1,0 +1,9 @@
+head:
+  - ''
+  - Aritmeettinen
+  - Geometrinen
+rows:
+  - [Jono, '${{a}_{1}},\ {{a}_{1}}+d,\ {{a}_{1}}+2d,\ldots$', '${{a}_{1}},\ {{a}_{1}}q,\ {{a}_{1}}{{q}^{2}},\ldots$']
+  - [Yleinen <br>termi, '${{a}_{n}}={{a}_{1}}+(n-1)d$', '${{a}_{n}}={{a}_{1}}{{q}^{n-1}}$']
+  - [Summa, '$S_n=\sum_{i=1}^na_i=n\dfrac{a_1+a_n}{2}$', '${{S}_{n}}=\sum_{i=1}^{n}{{{a}_{i}}=\dfrac{{{a}_{1}}(1-{{q}^{n}})}{1-q}},\text{ jos }q\ne 1$ ${{S}_{n}}=n{{a}_{1}},\text{ jos }q=1$']
+  - [Sarja, '', '$S=\sum_{i=1}^{\infty }{{{a}_{i}}={{a}_{1}}+{{a}_{1}}q+{{a}_{1}}{{q}^{2}}}+\cdots =\dfrac{{{a}_{1}}}{1-q}\text{, jos }\left| q \right|\lt 1$']

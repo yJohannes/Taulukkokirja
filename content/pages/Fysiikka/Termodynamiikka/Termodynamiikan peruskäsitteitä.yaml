@@ -1,0 +1,16 @@
+blocks:
+  - text: |-
+      Termodynamiikka on fysiikan osa-alue, joka käsittelee energian muuttumista muodosta toiseen, siihen liittyviä aineominaisuuksia ja näiden välisiä riippuvuukasia.
+
+      Lämpöenergia on molekyylien liike-energiaa. Molekyylit voivat kaasuissa ja nesteissä edetä, pyöriä ja värähdellä. Kiinteissä aineissa atomit värähtelevät tasapainoasemansa ympärillä. Elektronien massa on niin paljon pienempi kuin atomien, että niiden osuus lämpöenergiasta on merkityksetön. Lämmön kuljettajina metalleissa ne taas ovat pääasiallisia, koska metalleissa osa elektroneista pääsee liikkumaan melkein vapaasti.
+
+      Sisäenergia tarkoittaa molekyylien liike-energiaa.
+
+      Aineella on tietty lämpötila, joka kertoo aineen olomuodon. Tämä yksikäsitteisyys ei päde molekyylitasolla. Esimerkiksi kaasussa molekyyleillä on tietty liike-energian jakauma. Joukossa on niitä, jotka
+
+      Jos putkessa olevaa kaasua puristetaan männällä kasaan, kaasu on **systeemi** ja kaikki muu on **ympäristöä**. Systeemin ja ympäristön välillä on rajapinta. Jos rajapinnan läpi ei mene mitään, systeemi on **eristetty**. Jos vain lämpöä, systeemi on **eritetty**. Jos sekä lämpöä että ainetta, systeemi on **suljettu**.
+
+      Jos prosessi on isoterminen, systeemi ei voi olla eristetty.
+  - callout: insight
+    blocks:
+      - text: Kaasun puristaminen eristetyssä systeemissä on **adiabaattinen** prosessi. Auton moottorin työtahti, eli kun ilman ja bensiini seos laajenee ja työntää mäntää, on lähes adiabaattinen prosessi. Tapahtuma on niin nopea, että lämpöä ei ehdi mennä prosessin aikana rajapinnan eli tässä tapauksessa sylinterin läpi.

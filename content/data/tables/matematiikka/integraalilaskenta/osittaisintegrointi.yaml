@@ -1,0 +1,3 @@
+rows:
+  - ["$\\int _{ }^{ }uv'\\ \\text{d}x=\\bigg/_{\\!\\!\\!\\!\\!{ }}^{ }uv-\\int _{ }^{ }u'v\\ \\text{d}x$"]
+  - ["$\\int _a^buv'\\ \\text{d}x=\\bigg/_{\\!\\!\\!\\!\\!a}^buv-\\int _a^bu'v\\ \\text{d}x$"]

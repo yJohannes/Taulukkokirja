@@ -1,0 +1,5 @@
+rows:
+  - [$\alpha$ -hajoaminen, '${}_{Z}^{A}{{X}_{N}}\to {}_{Z-2}^{A-4}{{Y}_{N-2}}+{}_{2}^{4}\text{H}{{\text{e}}_{2}}$']
+  - [$\beta^-$ -hajoaminen, '${}_{Z}^{A}{{X}_{N}}\to {}_{Z+1}^{\ \ \ A}{{Y}_{N-1}}+{{\text{e}}^{-}}+\bar{\nu}_\text{e}$']
+  - [$\beta^+$ -hajoaminen, '${}_{Z}^{A}{{X}_{N}}\to {}_{Z-1}^{\ \ \ A}{{Y}_{N+1}}+{{\text{e}}^{+}}+{\nu}_\text{e}$']
+  - [elektronisieppaus, '${}_{Z}^{A}{{X}_{N}}+ e^{-}\to {}_{Z-1}^{\ \ \ A}{{Y}_{N+1}}+{\nu}_\text{e}$']

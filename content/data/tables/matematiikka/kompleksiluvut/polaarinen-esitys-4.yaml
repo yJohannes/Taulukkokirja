@@ -1,0 +1,6 @@
+head:
+  - Sääntö
+rows:
+  - ['$r_1 \underline{/ \varphi_1} \cdot r_2 \underline{/ \varphi_2} = r_1 r_2 \underline{/ \varphi_1 + \varphi_2}$']
+  - ['$\frac{r_1\underline{/\varphi _1}}{r_2\underline{/\varphi _2}}=\frac{r_1}{r_2}\underline{/\varphi _1-\varphi _2}$']
+  - ['$\left(r\underline{/\varphi }\right)^n=r^n\underline{/n\varphi }$, $n\in \mathbb{Z}$']

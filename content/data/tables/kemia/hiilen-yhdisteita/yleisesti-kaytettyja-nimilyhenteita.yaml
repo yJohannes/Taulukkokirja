@@ -1,0 +1,19 @@
+head:
+  - Lyhenne
+  - Merkitys
+rows:
+  - ['$\text{ADP}$', adenosiinidifosfaatti]
+  - ['$\text{ATP}$', adenosiinitrifosfaatti]
+  - ['$\text{CFC}$', fluorikloori­hiilivety]
+  - ['$\text{DDT}$', diklooridifenyylitri­kloorietaani]
+  - ['$\text{DNA}$', deoksiribonukleiinihappo]
+  - ['$\text{EDTA}$', etyleenidiamiinitetra­etikkahappo]
+  - ['$\text{PA}$', polyamidi]
+  - ['$\text{PAH}$', polyaromaatti­nen hiilivety]
+  - ['$\text{PCB}$', polykloorattu bifenyyli]
+  - ['$\text{PE}$', polyeteeni]
+  - ['$\text{PET}$', polyetyleenitereftalaatti]
+  - ['$\text{PP}$', polypropeeni]
+  - ['$\text{PS}$', polystyreeni]
+  - ['$\text{PVC}$', polyvinyylikloridi]
+  - ['$\text{RNA}$', ribonukleiinihappo]

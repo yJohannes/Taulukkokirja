@@ -1,0 +1,28 @@
+head:
+  - Suure
+  - Tunnus
+  - Yksikkö
+  - Tunnus ja selitys
+rows:
+  - [(taso)kulma, '$\alpha$, $\beta$, $\gamma$ ,...', radiaani, '$1 \text{ rad}$ = $1 \text{ m/m}$']
+  - [avaruuskulma, '$\Omega$, $\omega$', steradiaani, '$1 \text{ sr}$ = $1\text{ m}^2/ \text{m}^2$ &nbsp;']
+  - [taajuus, '$f$, $v$', hertsi, '$1 \text{ Hz}$ = $1 \text{ 1/s}$']
+  - [voima, $F$, newton, '$1 \text{ N}$ = $1\text{ kgm/s}^2$ <sup></sup>']
+  - [paine, $p$, pascal, '$1 \text{ Pa}$ = $1\text{ N/m}^2$ <sup></sup>']
+  - ['energia, työ', '$E$, $W$', joule, '$1 \text{ J}$ = $1 \text{ Nm}$']
+  - [teho, $P$, watti, '$1 \text{ W}$ = $1 \text{ J/s}$']
+  - [celsiuslämpötila, '$t$, $\vartheta$', celsiusaste, '$1 \ ° \text{C}$ = $1 \text{ K}$']
+  - [sähkövaraus, $Q$, coulombi, '$1 \text{ C}$ = $1 \text{ As}$']
+  - ['jännite, sähkömotorinen voima, sähköpotentiaali, potentiaaliero', $U$, voltti, '$1 \text{ V}$ = $1 \text{ W/A}$']
+  - [kapasitanssi, $C$, faradi, '$1 \text{ F}$ = $1 \text{ As/V}$']
+  - [resistanssi, $R$, ohmi, '$1 \ \Omega$ = $1 \text{ V/A}$']
+  - [konduktanssi, $G=1/R$, siemens, '$1 \text{ S}$ = $1 \ 1/ \Omega$']
+  - [magneettivuo, $\Phi$, weber, '$1 \text{ Wb}$ = $1 \text{ Vs}$']
+  - [magneettivuon tiheys, $B$, tesla, '$1 \text{ T}$ = $1\text{ Wb/m}^2$ <sup></sup>']
+  - [induktanssi, $L$, henry, '$1 \text{ H}$ = $1 \text{ Vs/A}$']
+  - [valovirta, $\Phi$, luumen, '$1 \text{ lm}$ = $1 \text{ cd} \cdot \text{sr}$']
+  - [valaistusvoimakkuus, $E$, luksi, '$1 \text{ lx}$ = $1\text{ lm/m}^2$ <sup></sup>']
+  - [(radio)aktiivisuus, $A$, becquerel, '$1 \text{ Bq}$ = $1 \text{ 1/s}$']
+  - [absorboitunut annos, $D$, gray, '$1 \text{ Gy}$ = $1 \text{ J/kg}$']
+  - [annosekvivalentti, $H$, sievert, '$1 \text{ Sv}$ = $1 \text{ J/kg}$']
+  - [katalyyttinen aktiivisuus, $z$, katal, '$1 \text{ kat}$ = $1 \text{ mol/s}$']

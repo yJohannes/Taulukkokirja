@@ -1,0 +1,12 @@
+head:
+  - Suure
+  - Kaava
+rows:
+  - [ainemäärä, '$n=\dfrac{m}{M}$']
+  - ['', '$n=\dfrac{N}{{{N}_{\text{A}}}}$']
+  - [kaasun ainemäärä, '$n=\dfrac{V}{{{V}_{\text{m}}}}$']
+  - [konsentraatio, '$c=\dfrac{n}{V}$']
+  - [kaasun tiheys, '$\rho =\dfrac{M}{{{V}_{\text{m}}}}$']
+  - [varaus elektrolyysissä, $Q=It=nzF$]
+  - [liuoksen happamuus, '$\text{pH}=-\text{lg}\left[ {{\text{H}}_{3}}{{\text{O}}^{+}} \right]$']
+  - ['massavaikutuksen laki reaktiolle<br>$aA+bB+\ldots \text{ ⇌ }mM+nN+\ldots$', '$K=\dfrac{{{[M]}^{m}}{{[N]}^{n}}\ldots }{{{[A]}^{a}}{{[B]}^{b}}\ldots }$']

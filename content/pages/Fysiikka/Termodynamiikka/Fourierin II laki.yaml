@@ -1,0 +1,23 @@
+blocks:
+  - callout: derivation
+    blocks:
+      - text: |-
+          Tarkastellaan yksiulotteista, $x$ -akselin suuntaista lämmön siirtymistä suorakaiteen muotoisessa laatikossa. Päädyt ovat kohdissa $x$ ja $x+\Delta x$. Laatikkoon lisätty energia on laatikkoon tulleen ja poistuneen energian erotus. Laatikkoon tuleva lämpövirta $\Phi=\Delta qA$. Toisaalta $\Phi=\frac{\Delta Q}{\Delta t}$.
+
+          Ilmaistaan tuleva lämpö kappaleen lämpötilan muutoksena $\Delta qA=\frac{\Delta Q}{\Delta t}=\frac{cm\Delta T}{\Delta t}$ <br>$\Delta qA\Delta t=\Delta Q=cm\Delta T=c\rho V\Delta T=c\rho A\Delta x\Delta T$ <br>$\Delta qA=c\rho A\Delta x\frac{\Delta T}{\Delta t}$ <br>$\Delta q=c\rho\Delta x\frac{\Delta T}{\Delta t}$ <br>Ts. $q\left(x+\Delta x{,}\ t\right)-q\left(x{,}\ t\right)=-c\rho\Delta x\frac{\Delta T}{\Delta t}$.
+
+          Käytetään derivaatan määritelmää: $\frac{q\left(x+\Delta x{,}\ t\right)-q\left(x{,}\ t\right)}{\Delta x}=-c\rho\frac{\Delta T}{\Delta t}$ $\Rightarrow$ $\frac{\partial q\left(x{,}\ t\right)}{\partial x}=-c\rho\frac{\partial T\left(x{,}\ t\right)}{\partial t}$.
+
+          Tämä yhtälö kertoo, että energia säilyy. Yhtälön vasemmalla puolella on energiavirrantiheyden muutos matkalla $\partial x$ pisteestä $x$ ja oikealla puolella samassa pisteessä energiamäärän muutos tilavuusyksikköä kohti aikana $\partial t$
+
+          Kun tähän lauseeseen sijoitetaan **Fourierin I lain** mukainen $q$ :n lauseke ensin derivoimalla puolittain: <br>$q\left(x{,}\ t\right)=-\lambda \frac{\partial T\left(x{,}\ t\right)}{\partial x}$ $\Rightarrow$ $\frac{\partial q\left(x{,}\ t\right)}{\partial x}=-\lambda \frac{\partial ^2T\left(x{,}\ t\right)}{\partial ^2x}$ <br>ja sitten sijoittamalla $-\lambda \frac{\partial ^2T\left(x{,}\ t\right)}{\partial ^2x}=-c\rho \frac{\partial T\left(x{,}\ t\right)}{\partial t}$, <br>saadaan **Fourierin II laki**, joka kertoo, miten lämpötila muuttuu ajassa ja paikassa:
+
+          $\frac{\partial ^2T\left(x{,}\ t\right)}{\partial ^2x}=\frac{c\rho }{\lambda }\frac{\partial T\left(x{,}\ t\right)}{\partial t}$
+
+          Lämmön diffuusiokerroin/lämpötilan tasoittumiskerroin $\alpha = \frac{\lambda}{c\rho}$.
+  - text: |-
+      Kun ratkaistaan Fourierin II lain mukainen yhtälö yksinkertaisessa tapauksessa, nähdään, että ajassa $t$ lämmön siirtymismatkan $x$ suuruusluokka saadaan yhtälöstä $x^2 = \alpha t$, eli kaksinkertaisen matkan siirtyminen vaatii nelinkertaisen ajan. Tämä on diffuusiolle ominainen tapa levitä ympäristöön. $\alpha$ kertoo diffuusion tehokkuuden.
+
+      Kaasuille $\alpha \approx 10^{-5}\ \mathrm{\frac{m^2}{s}}$, nesteille $10^{-7}\ \mathrm{\frac{m^2}{s}}$ ja kiinteille aineille $10^{-4} \ldots 10^{-7}\ \mathrm{\frac{m^2}{s}}$. Nesteillä $\alpha$ on pienempi kuin kaasuille, koska vaikka lämmönjohtavuus on suurempi, niin tiheys ja ominaislämpökapasiteetti ovat suurempia. Nesteissä täytyy siirtä enemmän lämpöä kuin kjaasuissa. Kiinteässä aineessa lisää vaihtelua auheutuu metallien lämpöä kuljettavista elektroneista, millä ei ole mitään tekemistä atomien diffuusion kanssa. Metalleilla $\alpha$ on suuri.
+
+      Suuri tiheys ja ominaislämpökapasiteetti pienentävät diffuusion tehokkuutta, kun taas suuri lämmönjohtavuus parantaa sitä.

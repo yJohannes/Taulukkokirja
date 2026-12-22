@@ -1,0 +1,12 @@
+head:
+  - Jakauma
+  - Pistetodennäköisyys
+  - Odotusarvo
+  - Keskihajonta
+  - Määrittelyjoukko
+  - Parametrin rajat
+rows:
+  - [Binomijakauma, '$P\left(X=k\right) = \left(\begin{matrix} n\\ k \end{matrix}\right)p^kq^{n-k}$', $np$, '$\sqrt{npq}$', '', $q = 1 - p$]
+  - [Hypergeometrinen jakauma, '$P\left(X=k\right) = \frac{\binom{K}{n}\binom{N-K}{n-k}}{\binom{N}{n}}$', '$n\frac{K}{N}$', '$\sqrt{n\frac{K}{N}\left(1-\frac{K}{N}\right)\frac{N-n}{N-1}}$', $N=$ populaation koko<br>$K=$ mahdollisten suotuisten tapahtumien määrä<br>$n=$ yritysten määrä<br>$k=$ havaittujen suotuisien tapahtumien määrä, '']
+  - [Geometrinen jakauma, '$q^{k}p$', '$\dfrac{q}{p}$', '$\dfrac{\sqrt{q}}{p}$', '', '']
+  - [Poissonin jakauma, '$\dfrac{{{a}^{k}}}{k!}{{e}^{-a}}$', $a$, '$\sqrt{a}$', '', $a > 0$]

@@ -1,0 +1,7 @@
+head:
+  - Kaava
+  - Selite
+rows:
+  - ["$y-f({{x}_{0}})={f}'({{x}_{0}})(x-{{x}_{0}})$", käyrälle $y=f(x)$ kohtaan $x_0$ asetetun tangentin yhtälö]
+  - ["$y-f({{x}_{0}})=-\\dfrac{1}{{f}'({{x}_{0}})}(x-{{x}_{0}})$", "normaalin yhtälö, kun ${f}'({{x}_{0}})\\ne 0$"]
+  - ['$x={{x}_{0}}$', "normaalin yhtälö, kun ${f}'({{x}_{0}})=0$"]

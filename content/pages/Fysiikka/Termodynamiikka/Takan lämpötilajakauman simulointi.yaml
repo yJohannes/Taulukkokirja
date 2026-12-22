@@ -1,0 +1,5 @@
+blocks:
+  - text: |-
+      Fourierin II laki kertoo periaatteessa, miten lämpötila kussakin pisteessä muuttuu ajan mukana, kun tunnetaan alkulämpötila jokaisessa pisteessä ja tunnetaan $\rho$ ja $c$ joka pisteessä.
+
+      Takka jaetaan ensin pieniin kuutioihin. Sitten katsotaan Fourierin I la9in mukaisesti, kuinka paljon lämpöä siirtyyy kuutiosta toiseen ajassa $dt$. Lämpökapasiteetin määritelmä keroo miten tämän seurauksena lämpötilat eri pisteissä muuttuvat. Energian säilymislakia $\frac{\partial q\left(x{,}t\right)}{\partial x} = -c \rho \frac{\partial T\left(x{,}t\right)}{\partial t}$ voidaan sitten käyttää tarkistamaan, että energiaa ei häviä minnekään, tai siitä saadaan suoraan lämpötilan muutokset.

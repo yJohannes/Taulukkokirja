@@ -1,0 +1,15 @@
+blocks:
+  - heading: Juuri
+    level: 2
+  - text: |-
+      Kompleksiluvun $z$ $n$ :nnellä juurella tarkoitetaan sellaista kompleksilukua, jonka $n$ :s potenssi on $z$. Tälläisia lukuja on $n$ kpl. <br>Nämä luvut ovat sijaitsevat kompleksitasossa $\sqrt[n]{r}$ -säteisellä ympyrällä "tasavälein".
+
+      $\sqrt[n]{z}=\sqrt[n]{r}e^{i\left(\varphi +2\pi k\right)\text{/}n}$, $k=0{,}\ 1{,}\ \ldots {,}\ n-1$
+  - heading: Logaritmi
+    level: 2
+  - text: |-
+      Kompleksiluvun logaritmimilla on $\infty$ monta arvoa:
+
+      $\log z=\ln r+i\left(\varphi +2\pi k\right)$, $k\in \mathbb{Z}$
+
+      Näistä arvoa $k=0$ eli $ln r + i \varphi$ on ns. *pääarvo*

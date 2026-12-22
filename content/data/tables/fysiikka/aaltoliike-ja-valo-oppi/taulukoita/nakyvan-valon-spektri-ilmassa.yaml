@@ -1,0 +1,10 @@
+head:
+  - Väri
+  - Aallonpituus nm (ohjeellinen)
+rows:
+  - [violetti, '$400\text{–}450$']
+  - [sininen, '$450\text{–}490$']
+  - [vihreä, '$490\text{–}560$']
+  - [keltainen, '$560\text{–}590$']
+  - [oranssi, '$590\text{–}630$']
+  - [punainen, '$630\text{–}700$']

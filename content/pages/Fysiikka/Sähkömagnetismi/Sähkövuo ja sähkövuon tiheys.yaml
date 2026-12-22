@@ -1,0 +1,7 @@
+blocks:
+  - text: |-
+      Sähkövuo $\Psi$ kuvaa sähkökentän kenttäviivojen kokonaislukumäärää ja sähkövuon tiheys $D$ niiden lukumäärää pinta-alayksikköä kohden
+
+      Esim. sovitaan, että pistemäisen varauksellisen hiukkasen varaus on $Q$ ja kenttäviivojen lukumäärä $Q$. Tällöin pallon pinnan läpäisee $Q$ kenttäviivaa. Tällöin sähkövuo $\Psi=Q=\frac{Q}{4\pi \varepsilon_0 r^2}\cdot \varepsilon_0 \cdot 4\pi r^2 = E \varepsilon_0 A$, ja sähkövuon tiheys $D=\frac{\Psi}{A} = \varepsilon_0 E$.
+
+      $[\Psi]=\text{C}$, $[D]= \frac{\text{C}}{\text{m}^2}$

@@ -1,0 +1,6 @@
+head:
+  - Nimi
+  - Kaava/määritelmä
+  - ''
+rows:
+  - [osoitin, '$z=r\underline{/\varphi }$', 'lue: " $r$ kulma $\varphi$ " <br>esim. $3i = 3\underline{/ \frac{\pi}{2}}$']

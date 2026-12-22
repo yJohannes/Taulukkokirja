@@ -1,0 +1,6 @@
+head:
+  - Sääntö
+rows:
+  - ['$r_1e^{i\varphi _1}\cdot r_2e^{i\varphi _2}=r_1r_2e^{i\left(\varphi _1+\varphi _2\right)}$']
+  - ['$\frac{r_1e^{i\varphi _1}}{r_2e^{i\varphi _2}}=\frac{r_1}{r_2}e^{i\left(\varphi _1-\varphi _2\right)}$']
+  - ['$\left(re^{i\varphi }\right)^n=r^ne^{in\varphi }$, $n\in \mathbb{Z}$']

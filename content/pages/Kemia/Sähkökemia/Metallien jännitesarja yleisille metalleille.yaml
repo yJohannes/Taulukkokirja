@@ -1,0 +1,8 @@
+blocks:
+  - text: Epäjalot metallit
+  - table: kemia/sahkokemia/metallien-jannitesarja-yleisille-metalleille
+  - text: Jalot metallit
+  - table: kemia/sahkokemia/metallien-jannitesarja-yleisille-metalleille-2
+  - heading: Pystysuora esitys
+    level: 3
+  - table: kemia/sahkokemia/metallien-jannitesarja-yleisille-metalleille-3

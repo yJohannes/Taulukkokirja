@@ -1,0 +1,7 @@
+title: Aineiden taitekertoimia (refractive index)
+blocks:
+  - text: |-
+      NTP-olosuhteissa
+
+      *ys* on yleissääntöinen säde. <br>*es* on erikoissääntöinen säde.
+  - table: fysiikka/aaltoliike-ja-valo-oppi/taulukoita/aineiden-taitekertoimia

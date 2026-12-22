@@ -1,0 +1,8 @@
+blocks:
+  - heading: Linkit
+    level: 2
+  - text: |-
+      - [Table of Nuclides — nds.org](https://www-nds.iaea.org/relnsd/vcharthtml/VChartHTML.html)
+
+      EC = elektronisieppaus (electron capture) <br>sf = spontaani fissio
+  - table: fysiikka/atomi-sateily-ja-ydinfysiikka/alkuaineiden-isotooppeja

@@ -1,0 +1,10 @@
+head:
+  - Tunnusluku
+  - Tunnus
+  - Selite
+rows:
+  - [suhteellisuusraja, $\sigma_E$, 'Venymä noudattaa yleensa aluksi Hooken lakia, kunnes saavutetaan suhteellisuusraja. Sen jälkeen venymä kasvaa Hooken lakia voimakkaammin, kunnes saavutetaan myötöraja.']
+  - [myötöraja, $\sigma_m$, Tämän jälkeen venymä kasvaa voimaa lisäämättä.]
+  - [kimmoraja, $\sigma_k$, 'Suhteellisuus- ja myötörajan välissä on kimmoraja, johon asti muodonmuutos on ollut kimmoisa, eli sauva palaa alkuperäiseen muotoonsa vedon loppuessa. Kimmorajaa edeltävää aluetta kutsutaan **kimmoisaksi alueeksi**. Kimmorajan jälkeistä ja myötörajan välistä aluetta kutsutaan **myötöalueeksi**. Tällä alueella muutos on plastista eli pysyvää.']
+  - [murtolujuus, $\sigma_M$, 'Suurin jännityksen arvo. Venytystä jatkettaessa nimellinen jännitys alkaa vähetä (todellinen jännitys $F/A$ kasvaa). Tämän ja myötörajan välissä on **tasaisen plastisen venymän alue**, jossa venymä kasvaa ei-lineaarisesti jännityksen kasvaessa. Murtolujuuden jälkeen on **kuroumavenymän alue**. Tällä alueella sauva venyy paikallisesti ja ohenee venymäkohdastaan, kunnes sauva menee poikki.']
+  - [sallittu jännitys, '$\sigma_{\text{sal}} = \frac{\sigma_m}{k}$', 'Säädöksissä esiintyvä tietyn materiaalin tai rakenteen suurin sallittu jännitys. Joko myötöraja $\sigma_m$ (kuormituksen vaihdellessa, esim. moottorit) tai murtolujuus $\sigma_M$ (vakiokuormitus, esim. perustus) jaettuna **varmuuskertoimella** $k$']

@@ -1,0 +1,11 @@
+blocks:
+  - heading: Pisteen potenssi
+    level: 2
+  - text: Piirretään ympyrän sisällä olevan pisteen $P$ kautta ympyrälle sekantti eli leikkaaja $AB$. Janojen pituuksien tuloa $PA \cdot PB$ sanotaan **pisteen** $P$ **potenssiksi** kyseisen ympyrän suhteen.
+  - heading: Sekanttilause
+    level: 2
+  - text: Lauseen mukaan kaikkien pisteiden kautta piirrettyjen sekanttien pituuksien tulo on sama.
+  - image:
+      src: images/math/geometry/Power_of_a_Point_Theorem.png
+      alt: Power of a Point Theorem
+      width: 300

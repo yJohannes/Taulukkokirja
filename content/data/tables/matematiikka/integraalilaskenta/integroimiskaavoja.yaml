@@ -1,0 +1,21 @@
+head:
+  - Kaava
+rows:
+  - ['$\int{0\ \text{d}x}=C$']
+  - ['$\int{k\ \text{d}x}=kx+C$']
+  - ['$\int{{{x}^{n}}\ \text{d}x}=\dfrac{{{x}^{n+1}}}{n+1}+C \quad(n\ne -1)$']
+  - ['$\int{\dfrac{1}{x}\ \text{d}x}=\ln \left| x \right|+C \quad(x\ne 0)$']
+  - ["$\\int{{f}'(x){{(f(x))}^{n}}\\ \\text{d}x= \\dfrac{{{(f(x))}^{n+1}}}{n+1}+C \\quad(n\\ne -1)}$"]
+  - ["$\\int{\\dfrac{{f}'(x)}{f(x)}\\ \\text{d}x=\\ln \\left| f(x) \\right|+C \\quad(f(x)}\\ne 0)$"]
+  - ['$\int{\sin x\ \text{d}x}=-\cos x+C$']
+  - ['$\int{\cos x\ \text{d}x}=\sin x+C$']
+  - ['$\int{\tan x\ \text{d}x}=-\ln \left| \cos x \right|+C$']
+  - ["$\\int{f'(x)\\cdot\\cos(f(x))\\ \\text{d}x}=\\sin(f(x))+C$"]
+  - ["$\\int{f'(x)\\cdot\\sin(f(x))\\ \\text{d}x}=-\\cos(f(x))+C$"]
+  - ['$\int{{{e}^{x}}\ \text{d}x}={{e}^{x}}+C$']
+  - ["$\\int{{f}'(x){{e}^{f(x)}}\\ \\text{d}x}={{e}^{f(x)}}+C$"]
+  - ['$\int{{{a}^{x}}\ \text{d}x}=\dfrac{{{a}^{x}}}{\ln a}+C \quad(a>0,\ a\ne 1)$']
+  - ['$\int{\ln \left| x \right|\ \text{d}x=x\ln \left| x \right|-x+C \quad(x\ne 0)}$']
+  - ['$\int{{{\log }_{a}}\left| x \right|\ \text{d}x}=({{\log }_{a}} e)(x\ln \left| x \right|-x)+C \quad(a>0,\ a\ne 1)$']
+  - ['$\int{\dfrac{\ \text{d}x}{1+{{x}^{2}}}}=\arctan x+C$']
+  - ['$\int{\dfrac{\ \text{d}x}{\sqrt{1-{{x}^{2}}}}}=\arcsin x+C$']

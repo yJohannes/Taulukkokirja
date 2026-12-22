@@ -1,0 +1,12 @@
+blocks:
+  - text: |-
+      Tasapainon (epäjärjestyksen) mitta on **entropia** $S$. Eristetyn systeemin entropia on suurin tasapainotilassa. Systeemi pyrkii prosessin kautta aina kohti tilaa, jossa entropia on suurimmillaan.
+
+      Termodynamiikan toinen pääsääntö: $\text{Eristetyn systeemin kaikissa itsestään tapahtuvissa prosesseissa entropia kasvaa.}$
+
+      Tämä termodynamiikan pääsääntö kieltää toisen lajin ikiliikkujan, koska siinä prosessissa ei tapahtuisi entropian kasvua.
+
+      Toinen pääsääntö voidaan myös esittää muodossa $\text{Lämpö ei koskaan siirry itsestään kylmemmästä kappaleesta lämpimämpään,}$
+  - callout: derivation
+    blocks:
+      - text: Kun aine sulaa tai höyrystyy, lämpötila $T$ on vakio. Aineeseen täytyy tuoda tietty lämpömäärä $Q$. Silloin varmasti suure $\Delta S = Q/T$ on hyvin määritelty ja on vain aineen tilasta riippuvainen. Näin on määritelty, mitä tarkoittaa entropian $S$ muutos. Lämpövoimakone voi m

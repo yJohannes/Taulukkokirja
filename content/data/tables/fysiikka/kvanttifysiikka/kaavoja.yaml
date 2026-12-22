@@ -1,0 +1,11 @@
+head:
+  - Nimi
+  - Kaava
+  - Selite
+rows:
+  - [Fotonin energia, '$E=hf=\frac{hc}{\lambda}$', '']
+  - [Fotonin liikemäärä, '$p=\dfrac{h}{\lambda }=\dfrac{E}{c}$', '']
+  - [Comptonin ilmiö/sironta, '$\Delta\lambda=\frac{h}{m_ec}(1-\cos\alpha)$', '']
+  - [De Broglien aallonpituus, '$\lambda =\dfrac{h}{mv}$', '']
+  - [Heisenbergin epätarkkuusperiaate, '$\Delta x\Delta p\ge \dfrac{1}{2}\hbar$', '$\hbar =\dfrac{h}{2\pi }$']
+  - ['', '$\Delta E\Delta t\ge \dfrac{1}{2}\hbar$', '']

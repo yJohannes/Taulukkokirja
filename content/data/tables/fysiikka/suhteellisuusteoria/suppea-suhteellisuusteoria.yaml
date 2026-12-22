@@ -1,0 +1,10 @@
+head:
+  - Suure, laki, määritelmä
+  - Kaava
+rows:
+  - [Lorentzin muunnos <br>(x-akseli valittu nopeuden suuntaiseksi), "$\\begin{cases} {t}'=\\gamma \\left( t-\\dfrac{vx}{{{c}^{2}}} \\right)\\\\ {x}'=\\gamma (x-vt) \\\\ {y}'=y \\\\ {z}'=z \\end{cases}$, jossa $\\gamma =\\dfrac{1}{\\sqrt{1-\\dfrac{{{v}^{2}}}{{{c}^{2}}}}}$"]
+  - [Nelinopeus, '$v=\gamma (c,\text{ }\bar{v})$']
+  - [Neliliikemäärä, '$p=\gamma m(c,\text{ }\bar{v})=\left( \dfrac{E}{c},\text{ }\bar{p} \right),\text{ }\bar{p}=\gamma m\bar{v}$']
+  - [Kokonaisenergia, '$E=\gamma m{{c}^{2}}=c\sqrt{{{\left| {\bar{p}} \right|}^{2}}+{{(mc)}^{2}}}$']
+  - [Liike-energia, '${{E}_{k}}=(\gamma -1)m{{c}^{2}}$']
+  - [Nopeuksien yhdistäminen, '$v=\dfrac{{{v}_{1}}+{{v}_{2}}}{1+\dfrac{{{v}_{1}}{{v}_{2}}}{{{c}^{2}}}}$']

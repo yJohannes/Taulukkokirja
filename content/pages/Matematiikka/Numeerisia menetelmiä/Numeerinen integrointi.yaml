@@ -1,0 +1,27 @@
+blocks:
+  - heading: Puolisuunnikassääntö
+    level: 2
+  - text: |-
+      $$\int_{a}^{b}{f(x)\text{d}x\approx h\left[ \dfrac{1}{2}f({{x}_{0}})+f({{x}_{1}})+f({{x}_{2}})+\ldots +f({{x}_{n-1}})+\dfrac{1}{2}f({{x}_{n}}) \right]}$$
+
+      $$x_0=a$$
+
+      $$x_n=b$$
+
+      $$h = \text{osavälin pituus}$$
+
+      Virhe ${{E}_{n}}=-\dfrac{{{(b-a)}^{3}}{f}''(t)}{12{{n}^{2}}}$, jossa $a < t < b$
+  - heading: Simpsonin sääntö
+    level: 2
+  - text: |-
+      $$\int_{a}^{b}{f(x)\text{d}x\approx \dfrac{h}{3}\left[ f({{x}_{0}})+4f({{x}_{1}})+2f({{x}_{2}})+4f({{x}_{3}})+2f({{x}_{4}})+\ldots +4f({{x}_{n-1}})+f({{x}_{n}}) \right]}$$
+
+      $$x_0=a$$
+
+      $$x_n=b$$
+
+      $$n \text{ parillinen}$$
+
+      $$h = \text{osavälin pituus}$$
+
+      Virhe ${{E}_{n}}=-\dfrac{{{(b-a)}^{5}}{{f}^{(4)}}(t)}{180{{n}^{4}}}$, jossa $a < t < b$

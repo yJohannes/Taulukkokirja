@@ -1,0 +1,4 @@
+rows:
+  - [{v: Odotusarvo, head: true}, '$\text{E}(X)=\mu = \sum_{i}{{p}_{i}}{{x}_{i}}$']
+  - [{v: Keskihajonta, head: true}, '$\text{D}(X)=\sigma=\sqrt{\sum_i^{ }p_i(x_i-\mu)^2}$']
+  - [{v: Varianssi, head: true}, $\sigma^2$]

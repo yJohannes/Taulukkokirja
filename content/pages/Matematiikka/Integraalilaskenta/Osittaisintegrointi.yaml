@@ -1,0 +1,9 @@
+blocks:
+  - table: matematiikka/integraalilaskenta/osittaisintegrointi
+  - text: On hyvä kirjoittaa $\left(\begin{matrix} u\ =\ldots &v'=\ldots \\ u'=\ldots &v\ =\ldots \end{matrix}\right)$
+  - heading: Johdettuja valmiskaavoja
+    level: 2
+  - table: matematiikka/integraalilaskenta/osittaisintegrointi-2
+  - heading: Johtaminen
+    level: 2
+  - text: $\begin{align*} D(uv) &= u'v + uv' \\ \int_a^b \left( u'v + uv' \right)\,\mathrm{d}x &= \bigg/_{\!\!\!\!\!a}^b uv \\ \int_a^b u'v\,\mathrm{d}x + \int_a^b uv'\,\mathrm{d}x &= \bigg/_{\!\!\!\!\!a}^b uv \\ \int_a^b uv'\,\mathrm{d}x &= \bigg/_{\!\!\!\!\!a}^b uv - \int_a^b u'v\,\mathrm{d}x \end{align*}$

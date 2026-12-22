@@ -1,0 +1,5 @@
+head:
+  - Suure
+  - Kaava
+rows:
+  - [värähtelypiirin taajuus, '${{f}_{0}}=\dfrac{1}{2\pi \sqrt{LC}}$']

@@ -1,0 +1,2 @@
+rows:
+  - ['$\exists x \in A \text{: } p(x)$', 'On olemassa (ainakin yksi) sellainen $A$ :n vakio $x$, jolle pätee väite $p(x)$']

@@ -1,0 +1,30 @@
+head:
+  - Nimi
+  - Tähdistö
+  - Väri
+  - Magnitudi (suuruusluokka)
+  - Ominaisliike kaarisekuntia vuodessa
+  - Säteisnopeus km/s
+  - Etäisyys ly
+rows:
+  - [Sirius, Canis Major, sininen, '$-1{,}43$', '$1{,}32$', '$-7{,}6$', '$8{,}7$']
+  - [Canopus, Carina, keltainen, '$-0{,}72$', '$0{,}02$', '$+20{,}5$', $100$]
+  - [α Centauri, Centaurus, keltainen, '$-0{,}01$', '$3{,}68$', '$-22{,}7$', '$4{,}3$']
+  - [Arcturus, Bootes, oranssi, '$-0{,}06$', '$2{,}28$', '$-5{,}2$', $36$]
+  - [Vega, Lyra, sininen, '$+0{,}04$', '$0{,}34$', '$-13{,}9$', $26$]
+  - [Capella, Auriga, keltainen, '$-0{,}05$', '$0{,}44$', '$+30{,}2$', $47$]
+  - [Rigel, Orion, violetti, '$+0{,}14$', '$0{,}00$', '$+20{,}7$', $800$]
+  - [Procyon, Canis Minor, keltainen, '$+0{,}38$', '$1{,}25$', '$-3{,}2$', '$11{,}3$']
+  - [Betelgeuze, Orion, punainen, '$+0{,}41$', '$0{,}03$', '$+21{,}0$', $500$]
+  - [Achernar, Eridanus, violetti, '$+0{,}51$', '$0{,}10$', $+19$, $144$]
+  - [Agena, Centaurus, violetti, '$+0{,}63$', '$0{,}04$', $-12$, $300$]
+  - [Altair, Aquila, sininen, '$+0{,}77$', '$0{,}66$', '$-26{,}3$', '$16{,}5$']
+  - [Acrux, Crux, violetti, '$+1{,}39$', '$0{,}04$', $-6$, $400$]
+  - [Aldebaran, Taurus, oranssi, '$+0{,}86$', '$0{,}20$', '$+54{,}1$', $53$]
+  - [Spica, Virgo, violetti, '$+0{,}91$', '$0{,}05$', '$+1{,}0$', $260$]
+  - [Antares, Scorpius, punainen, '$+0{,}92$', '$0{,}03$', '$-3{,}2$', $400$]
+  - [Pollux, Gemini, oranssi, '$+1{,}16$', '$0{,}62$', '$+3{,}3$', $40$]
+  - [Fomalhaut, Piscis Austr., sininen, '$+1{,}19$', '$0{,}37$', '$+6{,}5$', $23$]
+  - [Deneb, Cygnus, sininen, '$+1{,}26$', '$0{,}00$', '$-4{,}6$', $1 \ 400$]
+  - [Mimosa, Crux, violetti, '$+1{,}28$', '$0{,}05$', $+20$, $500$]
+  - [Regulus, Leo, violetti, '$+1{,}36$', '$0{,}25$', '$+3{,}5$', $75$]

@@ -1,0 +1,13 @@
+blocks:
+  - heading: Määritelmä
+    level: 2
+  - text: |-
+      $$\mathbb{C}=\left\{z\mid z=a+bi{,}\ \ a{,}\ b\in\mathbb{R}{,}\ i^2=-1\right\}$$
+
+      Imaginaariyksikköä $i$ vastaa kompleksitason piste $(0, 1)$.
+
+      Kompleksilukua $z=a+bi$ vastaa kompleksitason piste $(a, b)$.
+  - table: matematiikka/kompleksiluvut/maaritelma-ja-laskutoimitukset
+  - heading: Laskutoimitukset
+    level: 2
+  - table: matematiikka/kompleksiluvut/maaritelma-ja-laskutoimitukset-2

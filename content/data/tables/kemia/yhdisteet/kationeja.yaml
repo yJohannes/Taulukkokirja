@@ -1,0 +1,28 @@
+head:
+  - Nimi
+  - Kaava
+rows:
+  - [alumiini, '$\text{Al}^{3+}$']
+  - [ammonium, '$\text{NH}_4^{+}$']
+  - [barium, '$\text{Ba}^{2+}$']
+  - [elohopea(II), '$\text{Hg}^{2+}$']
+  - [hopea, '$\text{Ag}^{+}$']
+  - [kadmium, '$\text{Cd}^{2+}$']
+  - [kalium, '$\text{K}^{+}$']
+  - [kalsium, '$\text{Ca}^{2+}$']
+  - [koboltti(II), '$\text{Co}^{2+}$']
+  - [kromi(III), '$\text{Cr}^{3+}$']
+  - [kupari(II), '$\text{Cu}^{2+}$']
+  - [kupari(I), '$\text{Cu}^{+}$']
+  - [litium, '$\text{Li}^{+}$']
+  - [lyijy(II), '$\text{Pb}^{2+}$']
+  - [magnesium, '$\text{Mg}^{2+}$']
+  - [mangaani(II), '$\text{Mn}^{2+}$']
+  - [natrium, '$\text{Na}^{+}$']
+  - [nikkeli(II), '$\text{Ni}^{2+}$']
+  - [oksonium, '$\text{H}_3\text{O}^{+}$']
+  - [rauta(II), '$\text{Fe}^{2+}$']
+  - [rauta(III), '$\text{Fe}^{3+}$']
+  - [sinkki, '$\text{Zn}^{2+}$']
+  - [strontium, '$\text{Sr}^{2+}$']
+  - ['vetyioni, protoni', '$\text{H}^{+}$']

@@ -1,0 +1,5 @@
+blocks:
+  - table: matematiikka/aritmetiikka-ja-algebra/logaritmi
+  - heading: Kantaluvun vaihto
+    level: 2
+  - text: ${{\log }_{a}}x=\dfrac{{{\log }_{b}}x}{{{\log }_{b}}a}$ $a^x=b^{x\log _ba}$ $a^x=b^{x\log _ba}\Leftrightarrow a^x=\left(e^{\ln a}\right)^x=e^{x\ln a}$ $\log _ax=\frac{\log _bx}{\log _ba}\Leftrightarrow \ln x=\ln \left(a^{\log _ax}\right)=\log _ax\ln a$

@@ -1,0 +1,14 @@
+head:
+  - Etuliite
+  - Kerroin
+rows:
+  - [mono, '1']
+  - [di, '2']
+  - [tri, '3']
+  - [tetra, '4']
+  - [penta, '5']
+  - [heksa, '6']
+  - [hepta, '7']
+  - [okto, '8']
+  - [ennea (lat. nona), '9']
+  - [deka, '10']

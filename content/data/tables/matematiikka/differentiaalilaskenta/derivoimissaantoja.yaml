@@ -1,0 +1,10 @@
+head:
+  - Sääntö
+rows:
+  - ['$\text{D}k=0$']
+  - ["$\\text{D}kf(x)=kf'(x)$"]
+  - ["$\\text{D}(f(x)+g(x))=f'(x)+g'(x)$"]
+  - ["$\\text{D}f(x)g(x)=f'(x)g(x)+f(x)g'(x)$"]
+  - ["$\\text{D}\\dfrac{f(x)}{g(x)}=\\dfrac{{f}'(x)g(x)-f(x){g}'(x)}{{{(g(x))}^{2}}}$"]
+  - ["$\\text{D}g(f(x))=g'(f(x)) \\cdot f'(x)$"]
+  - ["$({{f}^{-1}})'(y_0)=\\dfrac{1}{f'(x_0)}$, jossa $y_0=f(x_0)$"]

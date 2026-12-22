@@ -1,0 +1,16 @@
+blocks:
+  - heading: Yhtälöpari
+    level: 2
+  - text: |-
+      $\frac{\begin{matrix} \\ + \end{matrix}\begin{cases} ax+by=e&\parallel \cdot d&\parallel \cdot \left(-c\right)\\ cx+dy=f&\parallel \cdot \left(-b\right)&\parallel \cdot a \end{cases}}{\begin{cases} \left(ad-bc\right)x=ed-fb&&\\ \left(ad-bc\right)y=af-ec&& \end{cases}}$, josta $D=\left|\begin{matrix} a&b\\ c&d \end{matrix}\right|=ad-bc$
+
+      $D_x=\left|\begin{matrix} e&b\\ f&d \end{matrix}\right|=ed-fb$, $D_y=\left|\begin{matrix} a&e\\ c&f \end{matrix}\right|=af-ec$
+
+      $$\therefore \begin{cases} Dx=D_x&\\ Dy=D_y& \end{cases}$$
+
+      1. $D \neq 0$, $\begin{cases} x=\frac{D_x}{D}\\ y=\frac{D_y}{D} \end{cases}$ (suorat leikkaavat)
+      2. $D=0 \wedge (D_x \neq 0 \vee D_y \neq 0) \Rightarrow$ ei ratkaisua (suorat yhdensuuntaiset)
+      3. $D=D_X=0 \Rightarrow D_y=0$ $\Rightarrow$ äärettömän monta ratkaisua (suorat yhtyvät)
+  - heading: Kolme lineaarista yhtälöä
+    level: 2
+  - text: $\frac{\begin{matrix} \\ \\ + \end{matrix}\begin{cases} a_1x+b_1y+c_1z=d_1&\parallel \cdot A_1\\ a_2x+b_2y+c_2z=d_2&\parallel \cdot A_2\\ a_3x+b_3y+c_3z=d_3&\parallel \cdot A_3 \end{cases}}{Dx+0+0=d_1A_1+d_2A_2+d_3A_3}$, $D=\left|\begin{matrix} a_1&b_1&c_1\\ a_2&b_2&c_2\\ a_3&b_3&c_3 \end{matrix}\right|$

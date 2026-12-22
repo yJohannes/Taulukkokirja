@@ -1,0 +1,12 @@
+head:
+  - Kaava
+  - Nimi
+rows:
+  - ['${{z}_{1}}{{z}_{2}}={{r}_{1}}{{r}_{2}}\left[ \cos({{\varphi }_{1}}+{{\varphi }_{2}})+i\sin ({{\varphi }_{1}}+{{\varphi }_{2}}) \right]$', '']
+  - ['${{z}^{n}}={{r}^{n}}\left[ \cos (n\varphi )+i\sin (n\varphi ) \right]$', '']
+  - ['$\dfrac{{{z}_{1}}}{{{z}_{2}}}=\dfrac{{{r}_{1}}}{{{r}_{2}}}\left[ \cos ({{\varphi }_{1}}-{{\varphi }_{2}})+i\sin ({{\varphi }_{1}}-{{\varphi }_{2}}) \right]$', '']
+  - ['$\sqrt[n]{z}=\sqrt[n]{r}\ \left[ \cos \,\dfrac{\varphi +k \cdot  2\pi }{n}+i\sin \dfrac{\varphi +k \cdot  2\pi }{n} \right]$', '']
+  - ['${{(\cos \varphi +i\sin \varphi )}^{n}}=\cos (n\varphi )+i\sin (n\varphi )$', de Moivren kaava]
+  - ['${{e}^{i\varphi }}=\cos \varphi +i\sin \varphi$, erityisesti ${{e}^{i\pi }}=-1$', Eulerin kaava]
+  - ['$\text{cis}\ \varphi =\cos \varphi +i\sin \varphi$', '']
+  - ['$z=r\ \text{cis}\ \varphi$', '']

@@ -1,0 +1,7 @@
+blocks:
+  - text: |-
+      Jos joukossa on $n$ alkiota, niistä voidaan muodostaa erilaisia
+
+      - järjestyksiä eli permutaatioita $n! = n \cdot (n-1) \cdot \ldots \cdot 2 \cdot 1$
+      - $k$ alkiota käsittäviä järjestyksiä eli variaatioita $(n)_k=n\cdot(n-1)\cdot\ldots\cdot(n-(k-1))=\dfrac{n!}{(n-k)!}\ \text{kpl}$
+      - $k$ alkiota käsittäviä osajoukkoja eli kombinaatioita $\left(\begin{matrix} n\\ k \end{matrix}\right)=\dfrac{n!}{k!\ (n-k)!}$

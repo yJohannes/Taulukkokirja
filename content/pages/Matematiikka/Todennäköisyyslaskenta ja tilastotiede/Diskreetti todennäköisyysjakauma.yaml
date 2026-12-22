@@ -1,0 +1,6 @@
+blocks:
+  - text: Diskreetti satunnaismuuttuja $X$ saa erilliset arvot $x_1{,}\ x_2{,}\ \ldots$ todennäköisyyksillä $p_1{,}\ p_2{,}\ \ldots$, joiden summa on 1.
+  - table: matematiikka/todennakoisyyslaskenta-ja-tilastotiede/diskreetti-todennakoisyysjakauma
+  - heading: Diskreettejä jakaumia
+    level: 2
+  - table: matematiikka/todennakoisyyslaskenta-ja-tilastotiede/diskreetti-todennakoisyysjakauma-2

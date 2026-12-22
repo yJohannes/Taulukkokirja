@@ -1,0 +1,5 @@
+blocks:
+  - text: Aikavakio on mm. anturien ja sähköpiirien yhteydessä käytetty käsite. Se kuvaa systeemin reagointinopeutta. Yhden aikavakion kuluttua muutos on edennyt $\frac{e-1}{e}$. Muutosta on jäljellä $\frac{1}{e}$.
+  - callout: derivation
+    blocks:
+      - text: Määritetään aikavakio, joka kuvaa miten nopeasti lämpömittari saavuttaa mitattavan kohteen lämpötilan. Lämmitysaika $t=\frac{mc}{UA}\ln \left(\frac{T_{lh}-T_0}{T_{lh}-T_l}\right)$. Tästä saadaan $\frac{T_{lh}-T_0}{T_{lh}-T_l}=e^{\frac{UA}{mc}t}$ eli $\frac{T_{lh}-T_l}{T_{lh}-T_0}=e^{-\frac{UA}{mc}t}$. Ratkaistaan aikavakio $\tau$, jolla $e^{-\frac{UA}{mc}t} = \frac{1}{e}$. Tämä toteutuu, kun $\frac{UA}{mc} \tau = 1$, joten $\tau = \frac{mc}{UA}$.

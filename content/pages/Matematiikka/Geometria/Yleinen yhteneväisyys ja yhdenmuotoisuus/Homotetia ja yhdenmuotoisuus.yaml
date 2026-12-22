@@ -1,0 +1,14 @@
+blocks:
+  - text: |-
+      Valitaan kuvion $K$ ulkopuolelta tai sisältä jokin piste $O$ eli **Homotetiakeskus**. Olkoon $k$ jokin positiiviluku. Ajatellaan piiretyksi toinen kuvio $K'$ siten, että kuvioiden $K$ ja $K'$ vastinpisteiden $P$ ja $P'$ välillä on yhteys $\overrightarrow{OP'} = k\ \overrightarrow{OP}$. Tällöin sanotaan, että kuvio $K'$ on **homoteettinen** kuvion $K$ kanssa mittakaavassa $k$
+
+      Homotetiaa voidaan käyttää kuvion suurentamiseen tai pienetämiseen halutussa suhteessa, joten homoteettiset kuviot ovat koskenään **yhdenmuotoisia**,
+  - heading: Homotetiakuvauksen ominaisuuksia
+    level: 2
+  - text: |-
+      1. suorat kuvautuvat suoriksi
+      2. kulmat säilyttävät suuruutensa
+      3. suora ja sen kuvasuora ovat yhdensuuntaiset
+      4. jokaisen viivan pituus tulee kerrottua $k$ :lla
+      5. kuvion osien pinta-alat tulevat kerrotuiksi $k^2$ :lla
+      6. kappaleen osien tilavuudet tulevat kerrotuiksi $k^3$ :lla

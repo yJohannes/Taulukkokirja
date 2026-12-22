@@ -1,0 +1,19 @@
+head:
+  - Kaava
+  - Nimi
+  - Väri
+rows:
+  - ['$\left[\text{Ag(NH}_3\text{)}_2\right]^{+}$', diammiinihopea-ioni, väritön]
+  - ['$\left[\text{Al(OH)}_4\right]^{-}$', tetrahydroksoaluminaatti-ioni, väritön]
+  - ['$\left[\text{Co(H}_2\text{O)}_6\right]^{2+}$', heksa-akvakoboltti(II)-ioni, punainen]
+  - ['$\left[\text{Cu(H}_2\text{O)}_4\right]^{2+}$', tetra-akvakupari(II)-ioni, sininen]
+  - ['$\left[\text{Cu(NH}_3\text{)}_4\right]^{2+}$', tetra-ammiinikupari(II)-ioni, sininen]
+  - ['$\left[\text{Fe(CN)}_6\right]^{4-}$', heksasyanoferraatti(II)-ioni, keltainen]
+  - ['$\left[\text{Fe(CN)}_6\right]^{3-}$', heksasyanoferraatti(III)-ioni, punainen]
+  - ['$\left[\text{Fe(SCN)}\right]^{2+}$', tiosyanaattorauta(III)-ioni, verenpunainen]
+  - ['$\left[\text{Ni(NH}_3\text{)}_6\right]^{2+}$', heksa-ammiininikkeli(II)-ioni, sininen]
+  - ['$\left[\text{Pb(OH)}_4\right]^{2-}$', tetrahydroksoplumbaatti(II)-ioni, väritön]
+  - ['$\left[\text{PtCl}_6\right]^{2-}$', heksakloroplatinaatti(IV)-ioni, keltainen]
+  - ['$\left[\text{Sn(OH)}_6\right]^{2-}$', heksahydroksostannaatti(IV)-ioni, väritön]
+  - ['$\left[\text{Zn(H}_2\text{O)}_4\right]^{2+}$', tetra-akvasinkki-ioni, väritön]
+  - ['$\left[\text{Zn(OH)}_4\right]^{2-}$', tetrahydroksosinkaatti-ioni, väritön]

@@ -1,0 +1,9 @@
+blocks:
+  - text: Vetokokeessa venytetään sauvaa ja tarkastellaan sen **jännitysvenymäpiirrosta/jännitys-venymäkäyrää**.
+  - image:
+      src: images-unlicensed/physics/Lujuusoppi/jännitysvenymäpiirros.jpg
+      alt: Jännitysvenymäpiirros
+  - text: '**Kimmokerroin** $E$ kuvaa materiaalin jäykkyyttä. **Murtolujuus** $\sigma_M$ aineen lujuutta eli kuinka paljon materiaali kestää kuormitusta. **Sitkeys** kuvaa paljonko energiaa aineen esim. repiminen vaatii.'
+  - heading: Vetokokeen tunnuslukuja
+    level: 2
+  - table: fysiikka/lujuusoppi/vetokoe

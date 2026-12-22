@@ -1,0 +1,8 @@
+rows:
+  - ['Sekunti ($\text{s}$) on ajan yksikkö. Sen suuruus määräytyy kiinnittämällä cesium-133-atomin häiritsemättömän perustilan ylihienorakennesiirtymän taajuuden $\Delta \nu_{\text{Cs}}$ lukuarvoksi täsmälleen $9\ 192\ 631\ 770 \text{ Hz}$ $(=\text{s}^{-1})$.']
+  - ['Metri ($\text{m}$) on pituuden yksikkö. Sen suuruus määräytyy kiinnittämällä valon nopeudelle tyhjiössä $c$ täsmälleen lukuarvo $299 \ 792\ 458 \ \text{m}/\text{s}$.']
+  - ['Kilogramma ($\text{kg}$) on massan yksikkö. Sen suuruus määräytyy kiinnittämällä Planckin vakion $h$ lukuarvoksi täsmälleen $6{,}626\ 070\ 15 \cdot 10^{−34}\text{ Js}$ $(= \text{kgm}^2\text{s}^{-1})$.']
+  - ['Ampeeri ($\text{A}$) on sähkövirran yksikkö. Sen suuruus määräytyy kiinnittämällä alkeisvarauksen $e$ lukuarvoksi täsmälleen $1{,}602\ 176\ 634 \cdot 10^{−19}\text{ As}$ $(= \text{C})$.']
+  - ['Kelvin ($\text{K}$) on termodynaamisen lämpötilan yksikkö. Sen suuruus määräytyy kiinnittämällä Boltzmannin vakion $k$ lukuarvoksi täsmälleen $1{,}380\ 649 \cdot 10^{−23} \text{J/K}$ $(=\text{kgm}^2\text{s}^{-2}\text{K}^{-1})$.']
+  - ['Mooli ($\text{mol}$) on ainemäärän yksikkö. Yksi mooli sisältää täsmälleen $6{,}022\ 140\ 76 \cdot 10^{23}$ perusosasta<sup>1)</sup>. Tämä luku on kiinnitetty arvo Avogadron vakiolle $N_\text{A}$, kun yksikkönä on $\text{1/mol}$.']
+  - ['Kandela ($\text{cd}$) on valovoiman yksikkö tiettyyn suuntaan. Sen suuruus määräytyy kiinnittämällä $540 \cdot 10^{12} \text{ Hz}$ taajuisen yksivärisen säteilyn valotehokkuuden $K_\text{cd}$ lukuarvoksi täsmälleen $683\ \text{lm/W}$ $(= \text{cdsr/W} = \text{cdsrkg}^{-1}\text{m}^{-2}\text{s}^{3})$.']

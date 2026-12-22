@@ -1,0 +1,6 @@
+head:
+  - Määritelmä
+  - ''
+rows:
+  - [{v: '$\log_{a}x=y\Leftrightarrow {{a}^{y}}=x$', rowspan: 2}, '$a>0, a \neq 1$']
+  - [$x>0$]

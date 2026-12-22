@@ -1,0 +1,5 @@
+head:
+  - Määritelmä
+  - ''
+rows:
+  - ['$x=\dfrac{b}{r}$', '![Radian](images-unlicensed/math/trig/radian.png)']

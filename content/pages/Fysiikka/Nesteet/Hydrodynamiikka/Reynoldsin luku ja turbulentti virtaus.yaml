@@ -1,0 +1,13 @@
+blocks:
+  - text: |-
+      **Reynoldsin luku** on virtaukseen liittyvä dimensioton luku.
+
+      $Re=\frac{\rho v D}{\eta} = \frac{vD}{\nu}$
+
+      , jossa $D$ on sopiva pituus, ominaispituus (putken tapauksessa halkaisija) ja $v$ keskimääräinen nopeus.
+
+      Reynoldsin luku kuvaa nestekerrosten kiihdyttämiseen liittyvien hitausvoimien (paino, tiheys) suhdetta kitkavoimiin (viskositeetti). Jos kitkavoimat ovat suuria hitausvoimiin verrattuna, virtaus on laminaaria. Jos kitkavoimat ovat pieniä, virtaus on turbulenttia. Reynolds totesi kokeillaan virtauksen olevan laminaaria, jos $Re < 2100$ ja turbulenttia, jos $Re > 3000$. Näiden lukujen välillä virtaus voi olla kumpaa tahansa tai ei oikein kumpaakaan riippuen tapauksesta ja fluidin historiasta. Sopivat järjestelyt voivat mahdollistaa virtausnopeuden kasvaessa laminaarin virtauksen, vaikka $Re \approx 3000$ ylittyisikin. Turbulentin virtauksen saa laminaariksi vasta kun $Re < 2100$.
+
+      Poiseuillen virtauksessa (Laminaari Newtonin nesteen virtaus) keskimääräinen virtausnopeus on $v_k=\frac{1}{2}v_{\max}$ eli puolet maksimiarvosta. Turbulentissa se on noin 80%. Laminaarissa virtauksessa nopeusjakauma reunoja lähestessä lähestyy nollaa. Turbulentissa virtauksessa nopeusjakauma on melko tasainen. Putkiston pesu laminaarissa virtauksessa on siis melko tehotonta.
+
+      Putkessa juoksevan nesteen ulostuloaika

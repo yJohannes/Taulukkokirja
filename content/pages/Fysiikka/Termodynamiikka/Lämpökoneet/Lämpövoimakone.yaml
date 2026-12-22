@@ -1,0 +1,19 @@
+blocks:
+  - text: Lämpövoimakone muuntaa lämpöenergiaa mekaaniseksi työksi toistuvalla kiertoprosessilla. Kone ottaa jokaisella kierrolla lämpöenergian $Q_H$ ns. kuumasäiliöstä. Osan $Q_C$ sieltä otetusta lämmöstä systeemi luovuttaa ns. kylmäsäiliöön, jolloin koneen yhden kierron aikana saama lämpöenergia on $Q = Q_H - Q_C$. Kiertoprosessissa kone palaa alkutilaansa kierron päätteksi ja siten myös alkulämpötilaansa, joten koneen sisäenergia ei kasva. Termodynamiikan 1. pääsäännön mukaan pätee $W + Q = 0$ eli $Q = -W$. Miinusmerkki johtuu siitä, että kaasun tekemä työ sovittiin lain yhteydessä negatiiviseksi. Kone käyttää siis saamansa lämpöenergian $Q$ ulkoisen työn tekemiseen.
+  - image:
+      src: images/physics/thermodynamics/Carnot_cycle.png
+      alt: Carnot cycle
+      caption: Carnot'n kiertoprosessi. [E. Generalic](https://commons.wikimedia.org/wiki/File:Carnot_cycle.png), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons
+  - text: |-
+      Sadi Carnot oli Ranskalainen insinööri. Carnot'n kiertoprosessi on ideaalisen lämpövoimakoneen
+
+      1. Palautuva isoterminen laajeneminen lämpötilassa $T_H$, jolloin systeemiin tuodaan lämpömäärä $Q_H$
+      2. Palautuva adiabaattinen prosessi, jonka aikana lämpötila pienenee $T_H$ :sta $T_C$ :hen.
+      3. Palautuva isoterminen kokoon puristuminen lämpötilassa $T_C$, jolloin systeemistä poistuu lämpömäärä $Q_C$
+      4. Palautuva adiabaattinen prosessi, jonka aikana lämpötila kasvaa $T_C$ :stä $T_H$ :hon
+
+      Jos $Q_C = 0$, niin tällöin hyötysuhde $\eta = 1 = 100 %$ ja kone muuntaisi kaiken tuodun lämmön mekaaniseksi työksi. Tällaista konetta kutsutaan toisen lajin ikiliikkujaksi.
+
+      Maksimihyötysuhteella toimivassa lämpövoimakoneessa $\frac{Q_C}{Q_H} = \frac{T_C}{T_H}$. Kaikilla Carnot'n kiertoprosessin tapaan palautuviin prosesseihin perustuvilla lämpövoimakoneilla, jotka toimivat samalla lämpötilavälillä on sama hyötysuhde.
+
+      Bensiinimoottorin hyötysuhde on n. 20-25 % ja dieselmoottorin n. 25-30 %.

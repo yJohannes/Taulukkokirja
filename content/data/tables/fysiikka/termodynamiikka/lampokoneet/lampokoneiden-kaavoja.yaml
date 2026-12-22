@@ -1,0 +1,14 @@
+head:
+  - Suure
+  - Kaava
+rows:
+  - ['**Lämpövoimakone**', '']
+  - [terminen hyötysuhde, '$\eta =\frac{W}{{{Q}_{H}}}=1 - \frac{Q_C}{Q_H} =\frac{{{Q}_{H}}-{{Q}_{C}}}{{{Q}_{H}}}$']
+  - [Carnot'n hyötysuhde, '${{\eta }_{\max }}=1 - \frac{T_C}{T_H}=\frac{{{T}_{H}}-{{T}_{C}}}{{{T}_{H}}}$']
+  - [työ, $W=Q_H - Q_C$]
+  - ['**Jäähdytyskone**', '']
+  - [suorituskyky, '$\varepsilon =\dfrac{{{Q}_{2}}}{{{Q}_{1}}-{{Q}_{2}}}=\dfrac{1}{\eta }-1$']
+  - [ideaalinen suorituskyky, '${{\varepsilon }_{\max }}=\dfrac{{{T}_{2}}}{{{T}_{1}}-{{T}_{2}}}=\dfrac{1}{{{\eta }_{\max }}}-1$']
+  - ['**Lämpöpumppu**', '']
+  - [suorituskyky, '$\varepsilon =\dfrac{{{Q}_{1}}}{{{Q}_{1}}-{{Q}_{2}}}=\dfrac{1}{\eta }$']
+  - [ideaalinen suorituskyky, '${{\varepsilon }_{\max }}=\dfrac{{{T}_{1}}}{{{T}_{1}}-{{T}_{2}}}=\dfrac{1}{{{\eta }_{\max }}}$']

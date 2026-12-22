@@ -1,0 +1,11 @@
+head:
+  - Metalli tai metalliseos
+  - Lämpötila $°\text{C}$
+rows:
+  - [koboltti, $1\ 130$]
+  - [rauta, $770$]
+  - [nikkeli, $358$]
+  - [gadolinium, $16$]
+  - ['$\text{Co } 50 \text{ Ni } 50$', $980$]
+  - ['$\text{Fe } 99 \text{ Si } 1$', $740$]
+  - ['$\text{Fe } 50 \text{ Ni } 50$', $482$]

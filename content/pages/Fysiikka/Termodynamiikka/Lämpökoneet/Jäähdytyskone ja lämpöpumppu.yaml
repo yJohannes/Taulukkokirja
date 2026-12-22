@@ -1,0 +1,26 @@
+blocks:
+  - text: |-
+      - Jäähdytyskoneen tarkoitus on jäähdyttää kylmäsäiliötä.
+      - Lämpöpumpun tarkoitus on siirtää lämpöä kuumasäiliöön.
+
+      Molemmissa tapauksissa koneeseen tehdyllä ulkoisella työllä
+
+      $W$
+
+      siirretään kylmäsäiliöstä lämpömäärä
+
+      $Q_C$
+
+      pois ja kuumasäiliöön siirretään lämpömäärä
+
+      $Q_H = Q_C + W$
+
+      .
+
+      Jäähdytyskoneen tarkoitus on siirtää kylmäsäiliöstä pois mahdollisimman suuri lämpömäärä $Q_C$ mahdollisimman pienellä ulkoisella työllä $W$. Tämän toiminnan tehokkuutta kuvaa parhaiten suhde $Q_C/W$, jota kutsutaan <b>kylmäkertoimeksi:</b> $\varepsilon_C = \frac{Q_C}{W} = \frac{Q_C}{Q_H - Q_C}$ Kylmäkertoimen ehdoton maksimiarvo on $\varepsilon_{C,\max} = \frac{T_C}{T_H - T_C}$
+
+      Lämpöpumpun tarkoitus on siirtää kuumasäiliöön mahdollisimman suuri lämpömäärä $Q_H$ mahdollisimman pienellä ulkoisella työllä $W$. Tämän toiminnan tehokkuutta kuvaa parhaiten suhde $Q_H/W$, jota kutsutaan **lämpökertoimeksi**: $\varepsilon_H = \frac{Q_H}{W} = \frac{Q_H}{Q_H - Q_C}$ Lämpökertoimen ehdoton maksimiarvo on $\varepsilon_{H,\max} = \frac{T_H}{T_H - T_C}$
+  - callout: insight
+    blocks:
+      - text: Jos lämpöpumpun lämpökerroin on 3, se tarkoittaa, että jokaista sähköverkosta otettua 1 kilowattia kohden saadaan 3 kilowatin verran lämpöä siirrettyä huoneeseen. Jos laite kuluttaa energiaa 300 W, se siirtää sisätiloihin energiaa teholla 900 W. Lämmitysenergiassa säästettäisiin 67%.
+  - text: Jääkaapin jäähdystyskoneessa kiertää jäähdytysnestettä, joka höyrystyy jääkaapin sisäpuolella höyrystimessä sitoen lämpömäärän $Q_C$. Nesteen höyrystyminen sitoo lämpöä jääkaapin sisältä. Tämän jälkeen kompressori tekee kaasuun työn $W$ puristaen höyryn korkeaan paineeseen, jotta se nesteytyy lauhduttimessa ja luovuttaa lämpömäärän $Q_H$. Tämän jälkeen neste virtaa paineenalennusventtiilin kautta takaisin höyrystimeen.

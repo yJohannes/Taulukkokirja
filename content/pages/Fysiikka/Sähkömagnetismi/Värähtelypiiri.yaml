@@ -1,0 +1,5 @@
+blocks:
+  - table: fysiikka/sahkomagnetismi/varahtelypiiri
+  - heading: RLC-piiri
+    level: 2
+  - table: fysiikka/sahkomagnetismi/varahtelypiiri-2

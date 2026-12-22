@@ -1,0 +1,15 @@
+head:
+  - Kaava
+rows:
+  - ['$\text{D}\ {{x}^{n}}=n{{x}^{n-1}}$']
+  - ["$\\text{D}\\ {{(f(x))}^{n}}=n{{(f(x))}^{n-1}}{f}'(x)$"]
+  - ['$\text{D} \sin x = \cos x$']
+  - ['$\text{D} \cos x = -\sin x$']
+  - ['$\text{D}\tan x=\dfrac{1}{{{\cos }^{2}}x}=1+{{\tan }^{2}}x$']
+  - ['$\text{D}\ {{e}^{x}}={{e}^{x}}$']
+  - ['$\text{D}\ {{a}^{x}}={{a}^{x}}\ln a\quad (a>0)$']
+  - ['$\text{D}\ln \left| x \right|=\dfrac{1}{x}$']
+  - ['$\text{D}\ {{\log }_{a}}\left| x \right|=\dfrac{1}{x\ln a}\quad (a>0,a\ne 1)$']
+  - ['$\text{D}\arcsin x=\dfrac{1}{\sqrt{1-{{x}^{2}}}}$']
+  - ['$\text{D}\arccos x=-\dfrac{1}{\sqrt{1-{{x}^{2}}}}$']
+  - ['$\text{D}\arctan x=\dfrac{1}{1+{{x}^{2}}}$']

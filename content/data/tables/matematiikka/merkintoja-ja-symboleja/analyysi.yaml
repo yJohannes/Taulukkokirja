@@ -1,0 +1,19 @@
+head:
+  - Merkintä
+  - Tarkoittaa
+rows:
+  - [$\to$, lähestyy]
+  - ['$\lim_{x \to a} f(x)$', funktion *f* raja-arvo kohdassa $x = a$]
+  - ['$\lim_{x \to a+} f(x)$', oikeanpuoleinen raja-arvo]
+  - ['$\lim_{x \to a-} f(x)$', vasemmanpuoleinen raja-arvo]
+  - [$\Delta x$, muuttujan $x$ muutos]
+  - ['$\mathrm{d}f$', funktion $f$ differentiaali]
+  - ["$\\text{D}f$, $f'$, $\\dfrac{\\text{d}f}{\\text{d}x}$", funktion $f$ derivaatta]
+  - ['$\dfrac{\text{d}f}{\text{d}t}$, $\dot{f}$', funktion $f$ derivaatta ajan suhteen]
+  - ["$f'(a)$, $\\dfrac{\\text{d}f}{\\text{d}x}|_{x=a}$", funktion $f$ derivaatan arvo kohdassa $a$]
+  - ['$\text{D}^p f$, ${{f}^{(p)}}$, $\dfrac{{\text{d}^{p}}f}{\text{d}{{x}^{p}}}$', funktion $f$ *p*:s derivaatta]
+  - ['$\text{D}_i f$, ${{\partial }_{i}}f$, $\dfrac{\partial f}{\partial {{x}_{i}}}$', osittaisderivaatta $i$ :nnen muuttujan suhteen]
+  - ['$\text{D}_{ij}f$, ${{\partial }_{ij}}f$, $\dfrac{{{\partial }^{2}}f}{\partial {{x}_{i}}\partial {{x}_{j}}}$', toisen kertaluvun osittaisderivaatta $i$ :nnen ja $j$ :nnen muuttujan suhteen]
+  - ['$\int_{ }^{ }f(x)\text{d}x$', '$f$ :n integraalifunktio, määräämätön integraali']
+  - ['$\int_a^bf(x)\text{d}x$', '$f$ :n integraali *a*:sta *b*:hen, määrätty integraali']
+  - ['$\bigg/_{\!\!\!\!\!a}^bF(x)$', 'sijoitus *a*:sta *b*:hen , $F(b)-F(a)$']

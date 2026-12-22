@@ -1,0 +1,5 @@
+rows:
+  - [toriumsarja, '$\text{A} = 4n$', '']
+  - [neptuniumsarja, '$\text{A} = 4n + 1$', (jo hävinnyt)]
+  - [uraanisarja, '$\text{A} = 4n + 2$', '']
+  - [aktiniumsarja, '$\text{A} = 4n + 3$', '']

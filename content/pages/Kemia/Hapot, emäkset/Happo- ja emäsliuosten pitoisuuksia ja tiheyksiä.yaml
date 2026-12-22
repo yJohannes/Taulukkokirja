@@ -1,0 +1,16 @@
+blocks:
+  - heading: Rikkihappo $\text{H}_2\text{SO}_4$
+    level: 2
+  - table: kemia/hapot-emakset/happo-ja-emasliuosten-pitoisuuksia-ja-tiheyksia
+  - heading: Typpihappo $\text{HNO}_3$
+    level: 2
+  - table: kemia/hapot-emakset/happo-ja-emasliuosten-pitoisuuksia-ja-tiheyksia-2
+  - heading: Vetykloridihappo $\text{HCI}$
+    level: 2
+  - table: kemia/hapot-emakset/happo-ja-emasliuosten-pitoisuuksia-ja-tiheyksia-3
+  - heading: Natriumhydroksidi $\text{NaOH}$
+    level: 2
+  - table: kemia/hapot-emakset/happo-ja-emasliuosten-pitoisuuksia-ja-tiheyksia-4
+  - heading: Ammoniakki $\text{NH}_3$
+    level: 2
+  - table: kemia/hapot-emakset/happo-ja-emasliuosten-pitoisuuksia-ja-tiheyksia-5

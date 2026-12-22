@@ -1,0 +1,10 @@
+head:
+  - Nimi
+  - Yhtälö
+rows:
+  - [origokeskinen, '$\dfrac{{{x}^{2}}}{{{a}^{2}}}+\dfrac{{{y}^{2}}}{{{b}^{2}}}=1$']
+  - [parametrimuoto, '$\begin{cases} x=a\cos t\\ y=b\sin t \end{cases}$']
+  - ['keskipiste $(x_0, y_0)$', '$\dfrac{{{(x-{{x}_{0}})}^{2}}}{{{a}^{2}}}+\dfrac{{{(y-{{y}_{0}})}^{2}}}{{{b}^{2}}}=1$']
+  - [puoliakselit, $a$ ja $b$]
+  - [isoakseli, $2a$]
+  - [pikkuakseli, $2b$]

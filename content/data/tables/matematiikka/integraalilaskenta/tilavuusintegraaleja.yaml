@@ -1,0 +1,6 @@
+head:
+  - Kaava
+  - Selite
+rows:
+  - ['$V=\int_a^bA(x)\ \text{d}x$', pinta-alafunktion integraali]
+  - ['$V=\pi\int_a^b\left[f(x)\right]^2\ \text{d}x$', pyörähdyskappale]

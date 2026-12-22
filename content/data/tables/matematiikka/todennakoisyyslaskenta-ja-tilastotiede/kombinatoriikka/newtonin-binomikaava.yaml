@@ -1,0 +1,4 @@
+rows:
+  - [$(a+b)^4$, '$=\left(\begin{matrix} 4\\ 0 \end{matrix}\right)a^4+\left(\begin{matrix} 4\\ 1 \end{matrix}\right)a^3b+\left(\begin{matrix} 4\\ 2 \end{matrix}\right)a^2b^2+\left(\begin{matrix} 4\\ 3 \end{matrix}\right)ab^3+\left(\begin{matrix} 4\\ 4 \end{matrix}\right)b^4$']
+  - ['', '$=1{{a}^{4}}+4{{a}^{3}}b+6{{a}^{2}}{{b}^{2}}+4a{{b}^{3}}+1{{b}^{4}}$']
+  - ['', '$={{a}^{4}}+4{{a}^{3}}b+6{{a}^{2}}{{b}^{2}}+4a{{b}^{3}}+{{b}^{4}}$']

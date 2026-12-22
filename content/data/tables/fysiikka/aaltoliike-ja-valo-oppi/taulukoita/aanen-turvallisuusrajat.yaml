@@ -1,0 +1,13 @@
+head:
+  - Melutaso dB
+  - Altistusaika
+rows:
+  - [$85$, '$8\text{ h}$']
+  - [$88$, '$4\text{ h}$']
+  - [$91$, '$2\text{ h}$']
+  - [$94$, '$1\text{ h}$']
+  - [$97$, '$30\text{ min}$']
+  - [$100$, '$15\text{ min}$']
+  - [$103$, '$7\text{ min}$']
+  - [$106$, '$3\text{ min}$']
+  - [$109$, '$1{,}5\text{ min}$']

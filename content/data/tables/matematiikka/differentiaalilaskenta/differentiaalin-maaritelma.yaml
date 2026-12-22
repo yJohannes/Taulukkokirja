@@ -1,0 +1,2 @@
+rows:
+  - [{v: "$\\mathrm{d}y = f'(x) \\Delta x$", head: true}]

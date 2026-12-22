@@ -1,0 +1,6 @@
+blocks:
+  - text: |-
+      <sup>1)</sup> suhteellinen permeabiliteetty $\mu_r = \kappa + 1$
+
+      <sup>2)</sup> vertailumetalli
+  - table: fysiikka/sahkomagnetismi/taulukoita/alkuaineiden-ominaisuuksia

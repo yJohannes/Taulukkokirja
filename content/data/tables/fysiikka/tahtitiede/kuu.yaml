@@ -1,0 +1,16 @@
+head:
+  - Suure
+  - Arvo
+rows:
+  - [pienin etäisyys Maasta, '$363 \ 300 \text{ km}$']
+  - [suurin etäisyys Maasta, '$405 \ 500 \text{ km}$']
+  - [keskietäisyys Maasta, '$384 \ 400 \text{ km}$']
+  - [keskinopeus radalla, '$1{,}022 \text{ km/s}$']
+  - [keskitiheys, '$3 \ 344 \text{ kg/m}^3$ <sup></sup>']
+  - [massa, '$7{,}346 \cdot 10^{22} \text{ kg}$']
+  - [pakonopeus, '$2{,}38 \text{ km/s}$']
+  - [putoamiskiihtyvyys, '$1{,}622 \text{ m/s}^2$ <sup></sup>']
+  - [sideerinen kuukausi, '$27{,}3217 \text{ d}$']
+  - [synodinen kuukausi, '$29{,}5306 \text{ d}$']
+  - [ekvaattorisäde, '$1\ 738{,}1 \text{ km}$']
+  - [tilavuus, '$2{,}1968 \cdot 10^{19} \text{ m}^3$ <sup></sup>']

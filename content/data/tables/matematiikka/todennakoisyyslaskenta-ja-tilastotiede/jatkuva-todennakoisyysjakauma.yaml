@@ -1,0 +1,9 @@
+head:
+  - Nimi
+  - Kaava
+rows:
+  - [kertymäfunktio, '$F(x)=\text{P}(X\le x)=\int_a^xf(t)\text{d}t$']
+  - [todennäköisyys, '$\text{P}(X\in A)=\int_c^df(x)\text{d}x=F(d)-F(c)$']
+  - [odotusarvo, '$\text{E}(X)=\mu =\int_{a}^{b}{xf(x)\text{d}x}$']
+  - [keskihajonta, '$\text{D}(X)=\sigma =\sqrt{\int_{a}^{b}{{{(x-\mu )}^{2}}f(x)\text{d}x}}=\sqrt{\int_{a}^{b}{{{x}^{2}}f(x)\text{d}x-{{\mu }^{2}}}}$']
+  - [varianssi, '${{\sigma }^{2}}$']

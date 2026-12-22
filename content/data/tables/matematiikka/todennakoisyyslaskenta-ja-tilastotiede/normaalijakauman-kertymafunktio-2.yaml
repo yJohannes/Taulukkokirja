@@ -1,0 +1,3 @@
+rows:
+  - ['$\text{P}(X \leq 1 {,} 35) = \Phi (1 {,} 35) \approx 0{,}9115$']
+  - ['Jos $X \sim \text{N}(12,6)$, niin $Z = \dfrac{X-12}{6}\sim \text{N}(0,\ 1)$. Tällöin $\text{P}(X \geq 15) = 1 - \text{P}(X < 15) = 1- \text{P}\left(Z<\dfrac{15-12}{6}\right) = 1 - \Phi (0{,}5) \approx 1 - 0{,}6915 = 0{,}3085$']

@@ -1,0 +1,8 @@
+head:
+  - Nimi
+  - Kaava
+  - Selite
+rows:
+  - [Muuttujien $x$ ja $y$ kovarianssi, '$s_{xy}=\dfrac{\sum_{i=1}^n(x_i-\bar{x})(y_i-\bar{y})}{n}$', '']
+  - [Pearsonin korrelaatiokerroin (tulomomenttikerroin), '$r=\dfrac{\sum_{i=1}^n(x_i-\bar{x})(y_i-\bar{y})}{\sqrt{\sum_{i=1}^n(x_i-\bar{x})^2}\sum_{i=1}^n(y_i-\bar{y})^2}$ $=\dfrac{n\Sigma xy-\Sigma x\Sigma y}{\sqrt{\left[n\Sigma x^2-(\Sigma x)^2\right]\left[n\Sigma y^2-(\Sigma y)^2\right]}}=\dfrac{s_{xy}}{s_xs_y}$', $s_x$ ja $s_y$ ovat muuttujien $x$ ja $y$ keskihajonnat.]
+  - [Spearmanin järjestyskorrelaatiokerroin, '${{r}_{s}}=1-\dfrac{6\sum_{i=1}^n{d_i^{2}}}{n({{n}^{2}}-1)}$', '$d_i =$ parin $(x_i,y_i)$ järjestyslukujen erotus']

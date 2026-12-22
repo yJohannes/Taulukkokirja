@@ -1,0 +1,6 @@
+blocks:
+  - text: >-
+      Säteily voi aineen kohdatessaan heijastua, mennä läpi tai absorboitua aineeseen. Näiden osuutta kuvataan aallonpituudesta riippuvilla suureilla: spektrinen heijastussuhde $\rho \left(\lambda\right)$, spektrinen läpäisysuhde $\tau \left(\lambda\right)$, spektrinen absorptiosuhde $\alpha \left(\lambda\right)$. Pätee $\rho \left(\lambda\right) + \tau \left(\lambda\right) + \alpha \left(\lambda\right) = 1$.
+  - callout: insight
+    blocks:
+      - text: 1 m<sup>2</sup> kokoinen ihminen säteilee 520 W teholla ilman vaatteita. Ihminen absorboi säteilyä noin 420 W teholla, jos ympäristön lämpötila on 20 °C. Nettohäviö on siis noin 100 W eli hehkulampun verran.

@@ -1,0 +1,7 @@
+blocks:
+  - text: |-
+      Perusliikkeet ovat
+
+      1. siirto (yhdensuuntaissiirto, translaatio, engl. translate)
+      2. kierto (rotaatio, engl. rotate)
+      3. peilaus (engl. mirror)

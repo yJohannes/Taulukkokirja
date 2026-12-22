@@ -1,0 +1,9 @@
+head:
+  - Nimi
+  - Kaava
+  - ''
+rows:
+  - [Gaussin laki, '$\nabla \cdot \bar{E}=\dfrac{\rho }{{{\varepsilon }_{0}}}$', '$\int{\bar{E}\cdot \text{d}\bar{S}=\dfrac{1}{{{\varepsilon }_{0}}}\int{\rho \text{d}V}}$']
+  - [Gaussin laki magneettikentille, '$\nabla \cdot \bar{B}=0$', '$\int{\bar{B}\cdot \text{d}\bar{S}=0}$']
+  - [Faradayn laki, '$\nabla \times \bar{E}=-\dfrac{\partial \bar{B}}{\partial t}$', '$\int{\bar{E}\cdot \text{d}\bar{l}=-\dfrac{\text{d}}{\text{d}t}\int{\bar{B}\cdot \text{d}\bar{S}}}$']
+  - [Ampèren laki, '$\nabla \times \bar{B}={{\mu }_{0}}\left( \bar{J}+{{\varepsilon }_{0}}\dfrac{\partial \bar{E}}{\partial t} \right)$', '$\int{\bar{B}\cdot \text{d}\bar{l}={{\mu }_{0}}\left( \int{\bar{J}\cdot \text{d}\bar{S}+{{\varepsilon }_{0}}\dfrac{\text{d}}{\text{d}t}\int{\bar{E}\cdot \text{d}\bar{S}}} \right)}$']

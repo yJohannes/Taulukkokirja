@@ -1,0 +1,6 @@
+head:
+  - Nimi
+  - Selite
+rows:
+  - [diedrikulma, tasojen välinen kulma]
+  - [normaalitaso, 'taso, joka on kohtisuorassa suoraa vastaan']

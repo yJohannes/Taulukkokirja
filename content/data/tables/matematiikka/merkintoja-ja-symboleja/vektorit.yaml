@@ -1,0 +1,17 @@
+head:
+  - Merkintä
+  - Tarkoittaa
+rows:
+  - ['$\overline{AB}$ tai $\overrightarrow{AB}$', 'suuntajana, vektori']
+  - ['$\bar{a}$', 'vektori $\bar{a}$']
+  - ['$\left| \bar{a} \right|$', 'vektorin $\bar{a}$ itseisarvo eli pituus']
+  - ['$\bar{a}\parallel \bar{b}$', 'vektorit $\bar{a}$ ja $\bar{b}$ yhden­suuntaiset']
+  - ['$\bar{a}\uparrow \uparrow \bar{b}$', 'vektorit $\bar{a}$ ja $\bar{b}$ samansuuntaiset']
+  - ['$\bar{a}\uparrow \downarrow \bar{b}$', 'vektorit $\bar{a}$ ja $\bar{b}$ vastakkaissuuntaiset']
+  - ['$\bar{a}\bot \bar{b}$', 'vektorit $\bar{a}$ ja $\bar{b}$ kohtisuorassa toisiaan vastaan']
+  - ['$\bar{a}\nparallel\bar{b}$', 'vektorit $\bar{a}$ ja $\bar{b}$ erisuuntaiset']
+  - ['$\bar{i},\ \bar{j},\ \bar{k}$', yksikkövektorit]
+  - ['$\bar{a}^0$', 'vektorin $\bar{a}$ suuntainen yksikkövektori']
+  - ['$\sphericalangle \ (\bar{a},\ \bar{b})$', 'vektorien $\bar{a}$ ja $\bar{b}$ välinen kulma']
+  - ['$\bar{a}\cdot \bar{b}$', '$\bar{a}$ :n ja $\bar{b}$ :n skalaaritulo eli pistetulo (luetaan $a$ piste $b$)']
+  - ['$\bar{a}\times \bar{b}$', '$\bar{a}$ :n ja $\bar{b}$ :n vektoritulo eli ristitulo (luetaan $a$ risti $b$)']

@@ -1,0 +1,24 @@
+head:
+  - Suure
+  - Arvo
+rows:
+  - [ekvaattorisäde, '$6 \ 378{,}137 \text{ km}$']
+  - [pienin etäisyys Auringosta, '$147{,}09 \cdot 10^9 \text{ m}$']
+  - [suurin etäisyys Auringosta, '$152{,}10 \cdot 10^9 \text{ m}$']
+  - [keskietäisyys Auringosta, '$149{,}60 \cdot 10^9 \text{ m}$']
+  - [ikä, '$4{,}5 \cdot 10^9 \text{ a}$']
+  - [kehänopeus päiväntasaajalla, '$465{,}1 \text{ m/s}$']
+  - [keskinopeus radalla, '$29{,}78 \text{ km/s}$']
+  - [keskimääräinen säde, '$6\ 371 \text{ km}$']
+  - [keskitiheys, '$5 \ 514 \text{ kg/m}^3$ <sup></sup>']
+  - [litistyneisyys, '$1/298{,}257$']
+  - [massa, '$5{,}9723 \cdot 10^{24} \text{ kg}$']
+  - [napasäde, '$6 \ 356{,}752 \text{ km}$']
+  - [normaaliputoamiskiihtyvyys, '$9{,}806 \ 65 \text{ m/s}^2$']
+  - [pakonopeus, '$11{,}186 \text{ km/s}$']
+  - [pinta-ala, '$5{,}101 \cdot 10^{14} \text{ m}^2$ <sup></sup>']
+  - [pyörähdysaika, '$23 \text{ h }56 \text{ min }4{,}10 \text{ s}$']
+  - [pyörähdysakselin kallistuma, '$23{,}44 °$ <s></s>']
+  - [sideerinen vuosi, '$365 \text{ d }6 \text{ h }9 \text{ min }10 \text{ s}=365{,}2564 \text{ d}$']
+  - [tilavuus, '$1{,}083\ 21 \cdot 10^{21} \text{ m}^3$ <sup></sup>']
+  - [trooppinen vuosi, '$365 \text{ d }5 \text{ h }48 \text{ min }46 \text{ s}=365{,}2422\text{ d}$']

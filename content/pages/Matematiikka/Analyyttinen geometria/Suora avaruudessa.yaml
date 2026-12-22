@@ -1,0 +1,3 @@
+blocks:
+  - text: $$\ell \left( \bar u, \bar x_0 \right) = \left\{ r\bar u+\bar x_0 \mid r\in\R \right\}$$
+  - table: matematiikka/analyyttinen-geometria/suora-avaruudessa

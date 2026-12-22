@@ -1,0 +1,9 @@
+blocks:
+  - callout: derivation
+    blocks:
+      - text: |-
+          Tarkastellaan tankoa, jonka päiden välillä on vakiolämpötilaero $\Delta T$ Tilanne on ajasta riippumaton ja lämpöä ei pääse sivuilta karkuun. Tangossa virtaa tällöin vakiolämpövirta $\Phi = \frac{Q}{t}$. Lämpövirta on suoraan verrannollinen tangon poikkipinta-alaan $A$. Lämpötilagradientti $\frac{\Delta T}{\Delta x} = \text{vakio}$, eli lämpötila muuttuu matkaan suoraan verrannollisena. Näin päädytään **Fourierin I lakiin**, jonka mukaan lämpövirta on suoraan verrannollinen tangon poikkipinta-alaan ja lämpötilagradienttiin:
+
+          $\Phi = -\lambda A \frac{\Delta T}{\Delta x}$
+
+          Yhtälössä on miinusmerkki, koska lämpö johtuu korkeammasta lämpötilasta matalampaan lämpötilaan.

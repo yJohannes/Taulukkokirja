@@ -1,0 +1,3 @@
+rows:
+  - [keskipiste, '$M=\left( \dfrac{{{x}_{1}}+{{x}_{2}}}{2},\ \dfrac{{{y}_{1}}+{{y}_{2}}}{2} \right)$', '']
+  - [jakopiste, '$P=\left( \dfrac{p{{x}_{1}}+q{{x}_{2}}}{p+q},\ \dfrac{p{{y}_{1}}+q{{y}_{2}}}{p+q} \right)$', '![Jakopiste](images-unlicensed/math/analytic-geometry/line-segment.png)']

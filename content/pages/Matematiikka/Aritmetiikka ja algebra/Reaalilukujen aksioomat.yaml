@@ -1,0 +1,11 @@
+blocks:
+  - heading: I Laskulait
+    level: 2
+  - table: matematiikka/aritmetiikka-ja-algebra/reaalilukujen-aksioomat
+  - heading: II Järjestysaksioomat
+    level: 2
+  - text: Kaikille reaaliluvuille $a$, $b$ ja $c$ on voimassa
+  - table: matematiikka/aritmetiikka-ja-algebra/reaalilukujen-aksioomat-2
+  - heading: III Täydellisyysaksiooma
+    level: 2
+  - text: Jokaisella ei-tyhjällä, rajoitetulla joukolla on pienin yläraja ja suurin alaraja.

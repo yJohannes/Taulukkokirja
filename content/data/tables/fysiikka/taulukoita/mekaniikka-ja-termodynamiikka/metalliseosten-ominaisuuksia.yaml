@@ -1,0 +1,22 @@
+head:
+  - Aine, <br>koostumus $(\%)$
+  - Tiheys <br>$10^3 \text{ kg/m}^3$
+  - Pituuden <br>lämpötilakerroin <br>$10^{-6}\text{/K}$
+  - Ominaislämpö- <br>kapasiteetti <br>$\frac{\text{kJ}}{\text{kg} \cdot \text{K}}$
+  - Sulamispiste <br>$°\text{C}$
+  - Kimmokerroin <br>$10^{10} \text{ N/m}^2$
+  - Lämmönjohtavuus <br>$\frac{\text{W}}{\text{m} \cdot \text{K}}$
+rows:
+  - ['alumiinipronssi <br>$\text{Cu } 94{,}6 \text{ Al } 5 \text{ Mn } 0{,}4$', '$8{,}1$', $18$, '$0{,}42$', $1 \ 060$, $12$, $84$]
+  - ['duralumiini <br>$\text{Al } 94 \text{ Cu } 4 \text{ Mg } 1$ $\text{Mn } 0{,}5 \text{ Si } 0{,}5$', '$2{,}8$', $24$, '$0{,}93$', $650$, '$7{,}2$', $160$]
+  - ['elektron <br>$\text{Mg } 92 \text{ Al } 5\text{ Zn } 3$', '$1{,}8$', $25$, '$1{,}00$', $630$, '$4{,}4$', $115$]
+  - ['invarteräs <br>$\text{Fe } 64 \text{ Ni } 36$', '$8{,}1$', '$2{,}0$', '$0{,}50$', $1 \ 450$, '$14{,}5$', $16$]
+  - ['kantaali <br>$\text{Fe } 67{,}5 \text{ Cr } 25$ $\text{Al } 5{,}5 \text{ Co } 2$', '$7{,}1$', $17$, –, –, –, $17$]
+  - ['konstantaani <br>$\text{Cu } 58 \text{ Ni } 41\text{ Mn } 1$', '$8{,}9$', $15$, '$0{,}41$', $1 \ 270$, $11$, $22$]
+  - ['manganiini <br>$\text{Cu } 85 \text{ Mn } 12$ $\text{Ni } 2 \text{ Fe } 1$', '$8{,}5$', $16$, '$0{,}41$', $1 \ 000$, '$12{,}6$', $22$]
+  - ['messinki <br>$\text{Cu } 63 \text{ Zn } 37$', '$8{,}4$', $21$, '$0{,}38$', $915$, '$10{,}5$', $120$]
+  - ['silumiini <br>$\text{Al } 87 \text{ Si } 13$', '$2{,}6$', $19$, '$0{,}88$', $570$, '$8{,}5$', $160$]
+  - ['teräs <br>$\text{C } 0{,}25$', '$7{,}8$', $12$, '$0{,}46$', $1 \ 350$, $20$, $45$]
+  - ['tinapronssi <br>$\text{Cu } 91 \text{ Sn } 9\text{ P } 0{,}25$', '$8{,}9$', $19$, '$0{,}38$', $1 \ 010$, $11$, $46$]
+  - ['uushopea <br>$\text{Cu } 60 \text{ Zn } 22\text{ Ni } 18$', '$8{,}7$', $17$, '$0{,}40$', $1 \ 100$, $14$, $23$]
+  - ['Woodin metalli <br>$\text{Bi } 50 \text{ Pb } 25$ $\text{Sn } 12{,}5 \text{ Cd } 12{,}5$', '$9{,}7$', –, '$0{,}15$', $71$, –, $13$]

@@ -1,0 +1,8 @@
+head:
+  - Nimi
+  - Merkintä
+  - Selite
+rows:
+  - [vektori, '$\bar a = [a_1, a_2, a_3]$', '']
+  - [suuntakulmat, '$\alpha, \beta, \gamma$', vektorin ja positiivisten koordinaattiakselien väliset kulmat]
+  - [suuntakosinit, '$\cos \alpha =\frac{a_1}{\left|\bar{a}\right|}{,}\ \cos \beta =\frac{a_2}{\left|\bar{a}\right|}{,}\ \cos \gamma =\frac{a_3}{\left|\bar{a}\right|}$', käytetään mm. avaruuskoordinaatiston kierron yhteydessä]

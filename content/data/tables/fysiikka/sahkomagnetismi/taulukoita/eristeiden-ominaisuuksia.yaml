@@ -1,0 +1,24 @@
+head:
+  - Aine
+  - Resistiivisyys $\Omega \text{m}$
+  - Suhteellinen permittiivisyys
+  - Läpilyönti­kestävyys $\text{kV/mm}$
+rows:
+  - [akryyli, '$10^{15}$', '$3{,}0$', $20$]
+  - [bakeliitti, '$10^{11}$', $7$, $10$]
+  - [eboniitti, '$2 \cdot 10^{13}$', '$2{,}7$', $10$]
+  - [eristyspaperi, '$10^{14}$', $5$, $30$]
+  - [etanoli, '$3 \cdot 10^{3}$', $26$, –]
+  - [ilma (kuiva), –, '$1{,}0006$', '$4{,}7$']
+  - [kiille, '$5 \cdot 10^{14}$', $6$, $80$]
+  - [lasi, '$5 \cdot 10^{11}$', $7$, $25$]
+  - [muuntajaöljy, '$10^{11}$', '$2{,}2$', $20$]
+  - [nailon, '$10^{11}$', '$3{,}8$', $18$]
+  - [paperi, '$10^{10}$', $5$, $15$]
+  - [polyeteeni, '$3 \cdot 10^{15}$', '$2{,}3$', $18$]
+  - [polystyreeni, '$10^{14}$', '$2{,}6$', '$20\text{–}28$']
+  - ['polyvinyylikloridi, PVC', '$10^{12}$', '$4{,}6$', $25$]
+  - [posliini, '$3 \cdot 10^{12}$', $6$, $35$]
+  - [puu (kuiva), '$10^{12}$', '$3\text{–}7$', –]
+  - [teflon, '$10^{13}$', '$2{,}0$', $35$]
+  - [tislattu vesi, '$5 \cdot 10^{3}$', '$81\ (20 \ °\text{C})$', $30$]

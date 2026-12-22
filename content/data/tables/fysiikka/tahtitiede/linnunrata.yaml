@@ -1,0 +1,11 @@
+head:
+  - Suure
+  - Arvo
+rows:
+  - [massa, '$0{,}8 \cdot 10^{12} \text{ – } 1{,}5 \cdot 10^{12} \text{ Auringon massaa}$']
+  - [läpimitta, '$46\text{–}61 \text{ kpc} = 150\text{–}200 \text{ kly}$']
+  - [paksuus keskikohdalta, '$\text{n. } 0{,}6 \text{ kpc} = \text{n. } 2\ 000 \text{ ly}$']
+  - [Auringon etäisyys keskustasta, '$8{,}1 \text{ kpc} = 26 \ 400 \text{ ly}$']
+  - [Auringon ratanopeus, '$220 \text{ km/s}$']
+  - [Auringon kiertoaika, '$226 \cdot 10^6\text{ a}$']
+  - [tähtien lukumäärä, '$100\text{–}400 \text{ miljardia}$']

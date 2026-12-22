@@ -1,0 +1,8 @@
+head:
+  - Suure
+  - Kaava
+rows:
+  - [jännite, '$u={{u}_{0}}\sin (2\pi ft)$']
+  - [virta, '$i={{i}_{0}}\sin (2\pi ft - \varphi )$']
+  - [impedanssi, '$Z=\sqrt{{{R}^{2}}+{{({{X}_{L}}-{{X}_{C}})}^{2}}}$']
+  - [vaihe-ero, '$\tan \varphi =\dfrac{{{X}_{L}}-{{X}_{C}}}{R}$']

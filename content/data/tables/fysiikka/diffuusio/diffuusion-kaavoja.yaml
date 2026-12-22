@@ -1,0 +1,7 @@
+head:
+  - Suure
+  - Tunnus/kaava
+  - Yksikkö
+  - Selite
+rows:
+  - [Fickin I laki, '$q_n = -DA \frac{\Delta c}{\Delta x}$', '', '$D$ on diffuusiokerroin, $[D] = \mathrm{m^2/s}$']

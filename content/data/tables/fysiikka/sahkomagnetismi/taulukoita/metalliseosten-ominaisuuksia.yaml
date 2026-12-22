@@ -1,0 +1,11 @@
+head:
+  - Aine
+  - Resis­tiivisyys $10 ^{-8} \ \Omega \text{m}$
+  - Resistiivisyyden lämpötilakerroin $10^{-3} \text{/K}$
+rows:
+  - [duralumiini, $40$, '$2{,}8$']
+  - [invarteräs, $10$, $2$]
+  - [konstantaani, $49$, '$0{,}01$']
+  - [manganiini, $47$, '$0{,}01$']
+  - [messinki, $7$, '$1{,}5$']
+  - [teräs, $16$, '$3{,}3$']

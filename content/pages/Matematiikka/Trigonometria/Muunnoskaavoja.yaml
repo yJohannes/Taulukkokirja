@@ -1,0 +1,29 @@
+blocks:
+  - text: |-
+      $\sin \alpha \pm \cos \alpha =\sqrt{2}\sin \left(\alpha \pm \frac{\pi }{4}\right)$
+
+      Summakaavoja
+
+      $\sin \left(\theta + \phi\right)=\sin \theta \cos \phi + \cos \theta \sin \phi$
+
+      $\cos \left(\theta + \phi\right)= \cos \theta \cos \phi - \sin \theta \sin \phi$
+
+      Palautuskaavoja
+
+      $\sin \left( 2 \theta \right) = 2 \sin \theta \cos \theta$
+
+      $\cos \left( 2 \theta \right) = \cos^2 \theta - \sin^2 \theta$
+
+      Näistä voidaan johtaa
+
+      $\sin^2 \theta = \frac 1 2 \left(1-\cos 2\theta\right)$
+
+      ja
+
+      $\cos^2 \theta = \frac 1 2 \left(1 + \cos 2 \theta \right)$
+
+      Kulmien
+
+      $\pi/3, \pi/4 \text{ja} \pi/6$
+
+      yhdistelmien sinin ja kosinien tarkkoja arvoja voidaan laskea summakaavojen avulla.

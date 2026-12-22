@@ -1,0 +1,20 @@
+head:
+  - Suure
+  - Tunnus/kaava
+  - Yksikkö
+  - Selite
+rows:
+  - [venymä, '$\Delta l \sim l \cdot \frac{F}{A}$', '', '']
+  - ['normaalijännitys (vetäessä vetojännitys, puristaessa puristusjännitys)', '$\sigma = \frac{F}{A}$', '$\frac{\text{N}}{\text{m}^2} = \text{Pa}$', '']
+  - [kimmokerroin, $E$, '$\frac{\text{N}}{\text{mm}^2}$ tai $\text{Pa}$', 'Kuvaa materiaalin herkkyyttä muodonmuutoksille/jäykkyyttä. Suuri arvo tarkoittaa jäykkää materiaalia, pieni helposti muovautuvaa.']
+  - [(suhteellinen) venymä, $\varepsilon = \Delta l / l$, '', '']
+  - [Hooken laki, '$\varepsilon = \frac{1}{E} \sigma$', '', Hooken lakia noudattavia ideaalisia materiaaleja kutsutaan joskus Hooken aineiksi.]
+  - [leikkausjännitys, '$\tau = \frac{F}{A}$', '$\text{Pa}$', '']
+  - [liukukulma, '$\gamma = \frac{\Delta s}{l}$ <br>$\gamma = \frac{1}{G} \tau$', '', Jos leikkausjännitys ei ole liian suuri liukukulma on suoraan verrannollinen leikkausjännitykseen samalla perusteella kuin Hooken laissa venymä on suoraan verrannollinen normaalijännitykseen. Analogisesti Hooken lain kanssa leikkausjännityksellä ja liukukulmalla on yhteys.]
+  - [liukukerroin, $G$, '$\text{Pa}$', '']
+  - [Poissonin suhde, '$\mu_P = \frac{\Delta D / D}{\Delta l / l}$ <ul><li>isotrooppiseen materiaaliin pätee $\mu_P = \frac{E}{2G} - 1$</li></ul>', '', Umpisylinteri pullistuu kasaan puristettaessa ja kuroutuu vedettäessä. Poissonin suhde on poikittaisen pituuden suhteellisen muutoksen suhde suhteelliseen venymään.]
+  - [puristuvuuskerroin, '$K=\frac{p_y}{\Delta V / V}$', '$\text{Pa}$', Kuvaa miten kiinteä aine tai neste käyttäytyy paineen alaisena. Ylipaine $p_y$ suhteena suhteelliseen tilavuuden muutokseen.]
+  - [Kelvinin mallin venymä, '$\varepsilon\left(t\right) = \frac{\sigma}{E}\left(1-e^{-t/\tau}\right)$', '', 'Aikavakiota $\tau=\frac{\eta}{E}$ kutsutaan **retardaatioajaksi**. Esimerkiksi betoni viruu tähän tapaan']
+  - [Maxwellin mallin jännitys, '$\sigma\left(t\right)=\varepsilon E e^{-t/\tau}$', '', Palautusmisnopeutta kuvaa **relaksaatioaika** $\tau=\eta/E$]
+  - [Brinell-kovuus, $HB$, '', '[Wikipedia](https://fi.wikipedia.org/wiki/Brinell-kovuus)']
+  - [Vickers-kovuus, $HV$, '', '[Wikipedia](https://en.wikipedia.org/wiki/Vickers_hardness_test)']

@@ -1,0 +1,8 @@
+blocks:
+  - text: '- [Maatilakuivurit](https://www.energia.agrotekno.fi/wp-content/uploads/2021/04/Maatilakuivurit.pdf)'
+  - heading: Hydrostatiikka
+    level: 2
+  - table: fysiikka/nesteet/nesteiden-kaavoja
+  - heading: Hydrodynamiikka
+    level: 2
+  - table: fysiikka/nesteet/nesteiden-kaavoja-2

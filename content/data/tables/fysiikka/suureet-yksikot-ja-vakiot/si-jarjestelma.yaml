@@ -1,0 +1,13 @@
+head:
+  - Suure
+  - Tunnus
+  - Yksikkö
+  - Tunnus
+rows:
+  - [pituus, '$l , s$', metri, '$\text{m}$']
+  - [massa, $m$, kilogramma, '$\text{kg}$']
+  - [aika, $t$, sekunti, '$\text{s}$']
+  - [sähkövirta, $I$, ampeeri, '$\text{A}$']
+  - [lämpötila, $T$, kelvin, '$\text{K}$']
+  - [ainemäärä, $n$, mooli, '$\text{mol}$']
+  - [valovoima, $I$, kandela, '$\text{cd}$']
