@@ -263,6 +263,13 @@
     display: block;
   }
 
+  /* The editor panel never scrolls: the editor fills it and its writing area scrolls instead. */
+  :root[data-panel='editor'] .panel {
+    display: flex;
+    flex-direction: column;
+    overflow: clip;
+  }
+
   :root[data-panel='editor'] {
     /* --editor-width is set on <html> once the user has resized the editor panel. */
     --panel-width: min(var(--editor-width, min(520px, 40vw)), 70vw);
