@@ -174,8 +174,11 @@
     padding: 0.35em 0.3em;
     align-items: center;
   }
+  /* The content box hides what overflows it and is only as tall as the formula, which cut off
+     the caret. Padding widens what it shows; the negative margin keeps the layout the same. */
   &::part(content) {
-    padding: 0 0.1em;
+    padding: 0.4em 0.1em;
+    margin: -0.4em 0;
   }
   &::part(menu-toggle) {
     display: none;
