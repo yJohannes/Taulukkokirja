@@ -112,23 +112,50 @@
 }
 
 /* --- Writing area ----------------------------------------------------------------------- */
-.fe-content {
+/* The box: the text on top, the selection drawn behind it (see selection.ts). */
+.fe-writing {
+  position: relative;
   flex: 1;
   min-height: 6rem;
-  overflow-y: auto;
-  padding: 0.75rem 0.9rem;
+  display: flex;
+  overflow: hidden;
   background: var(--_bg);
   border: 1px solid var(--_border);
   border-radius: var(--_radius);
+  &:focus-within {
+    border-color: var(--_focus);
+    box-shadow: 0 0 0 1px var(--_focus);
+  }
+}
+
+.fe-selection {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+/* A selected stretch of a line, or a selected line break at the end of its line. */
+.fe-selection-block {
+  position: absolute;
+  background: var(--_selection);
+}
+
+.fe-content {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 0.75rem 0.9rem;
   white-space: pre-wrap;
   overflow-wrap: anywhere;
   line-height: 1.7;
   caret-color: var(--_text);
   outline: none;
   cursor: text;
-  &:focus-within {
-    border-color: var(--_focus);
-    box-shadow: 0 0 0 1px var(--_focus);
+  /* The selection is drawn behind the text instead (see selection.ts). */
+  &::selection,
+  & *::selection {
+    background: transparent;
   }
   &.is-empty::before {
     content: attr(data-placeholder);

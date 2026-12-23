@@ -16,6 +16,7 @@ import {
   setCaretOffset,
 } from './document.ts';
 import { PALETTE, shownLatex, type PaletteItem } from './palette.ts';
+import { SelectionPainter } from './selection.ts';
 
 // MathLive defaults this editor does not want: font loading from its own folder (fonts come
 // from a stylesheet), sounds on every key press.
@@ -90,7 +91,11 @@ export class FormulaEditor {
   private historyIndex = -1;
   private historyTimer = 0;
   private shortcuts: boolean;
-  private readonly onSelectionChange = () => this.rememberRange();
+  private readonly selectionPainter: SelectionPainter;
+  private readonly onSelectionChange = () => {
+    this.rememberRange();
+    this.selectionPainter.update();
+  };
 
   constructor(host: HTMLElement, options: EditorOptions = {}) {
     this.options = options;
@@ -152,7 +157,16 @@ export class FormulaEditor {
     hint.textContent =
       'Uusi kaava: $ tai Ctrl+E. Kaavasta takaisin tekstiin: Enter, Esc tai nuolinäppäin.';
 
-    this.element.append(toolbar, this.content, hint);
+    // The writing area: the text, and behind it the selection marks (see selection.ts).
+    const writing = document.createElement('div');
+    writing.className = 'fe-writing';
+    const layer = document.createElement('div');
+    layer.className = 'fe-selection';
+    layer.setAttribute('aria-hidden', 'true');
+    writing.append(layer, this.content);
+    this.selectionPainter = new SelectionPainter(this.content, layer);
+
+    this.element.append(toolbar, writing, hint);
     host.append(this.element);
 
     this.showGroup(0);
@@ -223,6 +237,8 @@ export class FormulaEditor {
       }
     });
     c.addEventListener('input', () => this.changed());
+    c.addEventListener('scroll', () => this.selectionPainter.update(), { passive: true });
+    new ResizeObserver(() => this.selectionPainter.update()).observe(c);
     c.addEventListener('click', (e) => {
       const chip = (e.target as Element).closest<HTMLElement>('.fe-math');
       if (chip && chip !== this.editing?.chip) this.openChip(chip, 'end');
