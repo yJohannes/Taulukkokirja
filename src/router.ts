@@ -34,7 +34,10 @@ function fetchFragment(url: URL, signal?: AbortSignal): Promise<string> {
   return promise;
 }
 
-export async function navigate(href: string, { push = true, scrollTop = 0 } = {}): Promise<void> {
+export async function navigate(
+  href: string,
+  { push = true, scrollTop = 0, reloadOnError = true } = {},
+): Promise<void> {
   const url = new URL(href, location.href);
   inflight?.abort();
   inflight = new AbortController();
@@ -42,7 +45,7 @@ export async function navigate(href: string, { push = true, scrollTop = 0 } = {}
   try {
     html = await fetchFragment(url, inflight.signal);
   } catch (err) {
-    if ((err as Error).name === 'AbortError') return;
+    if ((err as Error).name === 'AbortError' || !reloadOnError) return;
     location.assign(url); // Let the server answer (e.g. the 404 page).
     return;
   }
@@ -92,6 +95,17 @@ function redirectLegacyHash(): boolean {
   return true;
 }
 
+/**
+ * Offline, the service worker answers a page it has not stored whole with the home page.
+ * Load the page that was asked for into it, from the stored content.
+ */
+function loadIntoOfflineShell(): void {
+  const slug = slugOf(new URL(location.href));
+  if (slug && main().querySelector(':scope > article.home')) {
+    void navigate(location.href, { push: false, reloadOnError: false });
+  }
+}
+
 export function initRouter(): boolean {
   if (location.pathname.startsWith(BASE) && redirectLegacyHash()) return false;
   history.scrollRestoration = 'manual';
@@ -117,5 +131,6 @@ export function initRouter(): boolean {
       scrollTop: (e.state as { scrollTop?: number })?.scrollTop ?? 0,
     });
   });
+  loadIntoOfflineShell();
   return true;
 }

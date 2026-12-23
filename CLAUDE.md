@@ -40,16 +40,21 @@ build/                              build-time code (Node)
   site.ts                           fills the shell (index.html) per page
   search.ts                         MiniSearch index, built at build time
   related.ts                        "Katso myös" list per page: related pages by text and shared data (TF-IDF)
+  service-worker.ts                 generates sw.js: stores the whole site for offline use (registered by src/ui/offline.ts)
   vite-plugin.ts                    dev middleware, build output, preview server
 src/                                browser code: router, sidebar, panel, search, settings
   shared/                           code used by both build and browser (slugify, search options)
   editor/                           formula editor (MathLive): self-contained module, imports nothing from the site; mounted by ui/editor-panel.ts
-static/                             copied to dist/ as is (favicon)
+static/                             copied to dist/ as is (favicon, web app manifest)
 scripts/convert-legacy.ts           one-time converter from the old HTML site; already run, do not re-run (it would overwrite manual fixes)
 legacy/                             the old site, kept for reference until the rewrite is finished
 ```
 
-Output per page: `dist/<slug>/index.html` (full document) and `dist/<slug>/content.html` (title + article, fetched by the client router so the sidebar stays in place). Also `404.html`, `search-index.json`, `.nojekyll`.
+Output per page: `dist/<slug>/index.html` (full document) and `dist/<slug>/content.html` (title + article, fetched by the client router so the sidebar stays in place). Also `404.html`, `search-index.json`, `sw.js`, `.nojekyll`.
+
+### Offline
+
+In a build, `sw.js` downloads every `content.html`, the home page, the assets, images and the search index on the first visit (about 0.5 MB compressed for the pages). Its cache name is a hash of those files, so every deploy replaces the cache. Offline, a page opens in the home page's shell and the router loads its `content.html` from the cache. No service worker runs in dev.
 
 ### URLs
 

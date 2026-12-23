@@ -1,0 +1,12 @@
+{
+  "name": "Taulukkokirja",
+  "short_name": "Taulukkokirja",
+  "description": "Kaavoja, taulukoita ja vakioita matematiikkaan, fysiikkaan ja kemiaan.",
+  "lang": "fi",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#002f6d",
+  "icons": [{ "src": "favicon.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }]
+}

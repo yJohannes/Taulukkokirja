@@ -3,6 +3,7 @@ import path from 'node:path';
 import type { Plugin, ResolvedConfig, ViteDevServer } from 'vite';
 import { ContentError, loadContent, type Content } from './content/load.ts';
 import { buildSearchIndex } from './search.ts';
+import { SERVICE_WORKER_FILE, serviceWorker } from './service-worker.ts';
 import { FRAGMENT_FILE, Site } from './site.ts';
 
 export const SEARCH_INDEX_FILE = 'search-index.json';
@@ -170,24 +171,31 @@ export function taulukkokirja({ contentDir }: { contentDir: string }): Plugin {
       const template = String(shell.source);
       delete bundle['index.html'];
 
+      // Every file of the build, for the service worker's list. Files emitted in this hook do
+      // not show up in `bundle`, so emit() records them.
+      const files = new Map<string, string | Uint8Array>();
+      for (const [fileName, item] of Object.entries(bundle)) {
+        files.set(fileName, item.type === 'chunk' ? item.code : item.source);
+      }
+      const emit = (fileName: string, source: string | Uint8Array) => {
+        files.set(fileName, source);
+        this.emitFile({ type: 'asset', fileName, source });
+      };
+
       const problems: string[] = [];
       const site = new Site(content, template, config.base, (latex, message, slug) =>
         problems.push(`/${slug}/: ${message}\n      ${latex}`),
       );
       for (const [fileName, source] of site.files()) {
-        this.emitFile({ type: 'asset', fileName, source });
+        emit(fileName, source);
       }
       if (problems.length) {
         this.error(new ContentError(problems.map((p) => `LaTeX error in ${p}`)).message);
       }
 
-      this.emitFile({
-        type: 'asset',
-        fileName: SEARCH_INDEX_FILE,
-        source: buildSearchIndex(content),
-      });
+      emit(SEARCH_INDEX_FILE, buildSearchIndex(content));
       // Keep GitHub Pages from running Jekyll, which would hide files starting with "_".
-      this.emitFile({ type: 'asset', fileName: '.nojekyll', source: '' });
+      emit('.nojekyll', '');
 
       for (const dir of IMAGE_DIRS) {
         const abs = path.join(contentDir, dir);
@@ -196,9 +204,24 @@ export function taulukkokirja({ contentDir }: { contentDir: string }): Plugin {
           if (!entry.isFile()) continue;
           const file = path.join(entry.parentPath, entry.name);
           const fileName = path.relative(contentDir, file).split(path.sep).join('/');
-          this.emitFile({ type: 'asset', fileName, source: fs.readFileSync(file) });
+          emit(fileName, fs.readFileSync(file));
         }
       }
+
+      // Last, so that it can list every other file of the build for offline use. The files of
+      // static/ are copied by Vite, outside this hook.
+      if (config.publicDir && fs.existsSync(config.publicDir)) {
+        for (const entry of fs.readdirSync(config.publicDir, {
+          recursive: true,
+          withFileTypes: true,
+        })) {
+          if (!entry.isFile()) continue;
+          const file = path.join(entry.parentPath, entry.name);
+          const fileName = path.relative(config.publicDir, file).split(path.sep).join('/');
+          files.set(fileName, fs.readFileSync(file));
+        }
+      }
+      emit(SERVICE_WORKER_FILE, serviceWorker(files));
     },
   };
 }
