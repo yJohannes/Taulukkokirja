@@ -116,6 +116,12 @@
       animation: math-flash 700ms var(--ease);
     }
   }
+  /* An inline box's background only covers the line's text height, so a tall formula
+     (fractions, display style in table cells) would highlight as a thin strip. */
+  .math:not(.math-display) {
+    display: inline-block;
+    max-width: 100%;
+  }
   .math-display {
     display: block;
     overflow-x: auto;
