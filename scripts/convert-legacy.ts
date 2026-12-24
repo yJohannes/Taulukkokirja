@@ -1,5 +1,6 @@
 /**
  * One-time conversion of the legacy HTML pages (legacy/public/pages) into the YAML content model.
+ * Already run; the legacy/ folder it reads now lives only on the `legacy` branch.
  *
  *   npx tsx scripts/convert-legacy.ts [--force]
  *
