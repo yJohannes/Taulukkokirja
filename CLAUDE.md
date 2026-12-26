@@ -46,7 +46,6 @@ src/                                browser code: router, sidebar, panel, search
   shared/                           code used by both build and browser (slugify, search options)
   editor/                           formula editor (MathLive): self-contained module, imports nothing from the site; mounted by ui/editor-panel.ts
 static/                             copied to dist/ as is (favicon, web app manifest)
-scripts/convert-legacy.ts           one-time converter from the old HTML site; already run, do not re-run (it would overwrite manual fixes)
 ```
 
 Output per page: `dist/<slug>/index.html` (full document) and `dist/<slug>/content.html` (title + article, fetched by the client router so the sidebar stays in place). Also `404.html`, `search-index.json`, `sw.js`, `.nojekyll`.

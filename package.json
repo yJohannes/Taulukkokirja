@@ -24,7 +24,6 @@
     "@eslint/js": "^10.0.1",
     "@types/node": "^20.19.43",
     "bootstrap-icons": "^1.13.2",
-    "cheerio": "^1.2.0",
     "eslint": "^10.17.0",
     "globals": "^17.15.1",
     "markdown-it": "^15.2.0",
